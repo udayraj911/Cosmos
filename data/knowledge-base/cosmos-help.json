@@ -1,0 +1,3005 @@
+[
+  {
+    "id": "COSMOS-HELP-0001",
+    "question": "What is COSMOS?",
+    "answer": "COSMOS is an interactive, cross-device **scientific exploration, simulation, data visualization, and AI-assisted education platform** uniting 3D astronomy, hand-gesture universe creation, physics simulations, live Earth climate feeds, real-time space weather, Data Studio analytics, a Science Library, and a **permanent 2,000+ Q&A offline AI Knowledge Base**.",
+    "category": "COSMOS Platform",
+    "subcategory": "About COSMOS",
+    "keywords": [
+      "what is cosmos",
+      "scientific platform",
+      "overview"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "worlds",
+      "offline AI",
+      "education"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0002",
+    "question": "Who is COSMOS built for?",
+    "answer": "COSMOS serves **school & university students, teachers, science enthusiasts, and researchers**—adapting explanations seamlessly from beginner analogies and exam strategies to rigorous scientific datasets, SI units, and source citations.",
+    "category": "COSMOS Platform",
+    "subcategory": "About COSMOS",
+    "keywords": [
+      "who is cosmos for",
+      "students teachers",
+      "researchers"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "audience",
+      "education",
+      "platform"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0003",
+    "question": "What are the eight primary worlds in COSMOS — Explore Worlds?",
+    "answer": "In exact sequential order: **01 Cosmic Explorer**, **02 Cosmic Universe** (*Creator & Quiz — Hand Gesture Universe Experience*), **03 Cosmic Builder**, **04 Earth Lab**, **05 Space Lab**, **06 Data Studio**, **07 Science Library**, and **08 AI Science**.",
+    "category": "COSMOS Platform",
+    "subcategory": "About COSMOS",
+    "keywords": [
+      "eight worlds",
+      "cosmos explore worlds",
+      "world list"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "navigation",
+      "homepage",
+      "modules"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0004",
+    "question": "Does COSMOS work across mobile phones, tablets, laptops, and desktops?",
+    "answer": "Yes! COSMOS uses **Universal Responsive Design**—adapting layouts, navigation drawers, touch targets, charts, and 3D worlds smoothly across phones (`360–932 px`), tablets (`768–1180 px`), laptops (`1280–1536 px`), and wide desktops (`1920 px+`) inside one unified app.",
+    "category": "COSMOS Platform",
+    "subcategory": "About COSMOS",
+    "keywords": [
+      "responsive devices",
+      "mobile tablet desktop",
+      "cosmos"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "UI",
+      "viewport",
+      "cross-device"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0005",
+    "question": "What is COSMOS Knowledge Engine 1.0?",
+    "answer": "Knowledge Engine 1.0 is COSMOS's **permanent locally stored scientific & educational Q&A knowledge base** (`2,000+` verified unique questions & answers across 10 categories) powered by a fast zero-API inverted search engine with stemming, synonyms, and typo tolerance—so AI works reliably **even when external AI APIs are completely unavailable**!",
+    "category": "COSMOS Platform",
+    "subcategory": "About COSMOS",
+    "keywords": [
+      "knowledge engine 1.0",
+      "offline ai",
+      "2000 questions"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Jarvis",
+      "AI Science",
+      "Science Library"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0006",
+    "question": "What makes COSMOS scientifically honest compared to generic science apps?",
+    "answer": "COSMOS strictly **labels real observations vs model projections** (e.g., Earth Lab separates NASA/NOAA records from CMIP6 scenarios), never fakes missing data (converting `-999` sentinels to `null`), attaches explicit SI units & sources, checks uncertainty, and uses KB-first AI grounding!",
+    "category": "COSMOS Platform",
+    "subcategory": "About COSMOS",
+    "keywords": [
+      "scientific integrity",
+      "observations vs projections",
+      "units"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data quality",
+      "trust",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0007",
+    "question": "Does COSMOS require an external API key to access basic science Q&A?",
+    "answer": "No! COSMOS's permanent offline Knowledge Base (`data/knowledge-base/*.json`) works with **zero external AI API calls**. External AI keys (like Gemini) stay **strictly server-side**—never entered by users in browser UI and never exposed to client code.",
+    "category": "COSMOS Platform",
+    "subcategory": "About COSMOS",
+    "keywords": [
+      "no api key ui",
+      "offline q&a",
+      "server side security"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "privacy",
+      "Knowledge Engine",
+      "security"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0008",
+    "question": "How does COSMOS handle live data outages or API rate limits?",
+    "answer": "If external NASA, NOAA, USGS, or Gemini endpoints slow down, fail, or hit quota limits, COSMOS degrades gracefully with clear source badges, cached scientific records, and its permanent offline Q&A knowledge engine—never crashing the UI or inventing fake live readings!",
+    "category": "COSMOS Platform",
+    "subcategory": "About COSMOS",
+    "keywords": [
+      "api outage fallback",
+      "rate limiting",
+      "graceful degradation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "offline mode",
+      "honesty",
+      "reliability"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0009",
+    "question": "Is COSMOS a single unified application or separate apps per world?",
+    "answer": "It is one **unified React + TypeScript + Express** application with modular interactive worlds sharing authentication, scientific data engines, responsive shells, Jarvis assistant, and the centralized `CosmosKnowledgeEngine`.",
+    "category": "COSMOS Platform",
+    "subcategory": "About COSMOS",
+    "keywords": [
+      "unified app",
+      "react express",
+      "architecture"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "worlds",
+      "shared engine",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0010",
+    "question": "Where does COSMOS persist user accounts and saved app records?",
+    "answer": "User authentication runs securely via **Firebase Authentication** behind the Neural COSMOS Key Portal, protecting all eight worlds while server-side admin verification protects permanent knowledge base management endpoints.",
+    "category": "COSMOS Platform",
+    "subcategory": "About COSMOS",
+    "keywords": [
+      "firebase auth",
+      "account storage",
+      "security"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Key Portal",
+      "admin auth",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0011",
+    "question": "What can you explore inside **01 — Cosmic Explorer**?",
+    "answer": "Cosmic Explorer is COSMOS's interactive **3D space exploration hub**—journeying across our Solar System, planets, moons, stars, nebulae, and galaxies with interactive camera views, planetary telemetry, and scientific visual context.",
+    "category": "COSMOS Platform",
+    "subcategory": "Cosmic Explorer",
+    "keywords": [
+      "01 cosmic explorer",
+      "3d planets",
+      "solar system"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "world 1",
+      "astronomy",
+      "exploration"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0012",
+    "question": "How do you orbit, zoom, and inspect bodies inside Cosmic Explorer?",
+    "answer": "Drag with mouse/touch to **orbit**, scroll/pinch to **zoom**, click/tap celestial bodies to focus & read properties, and use responsive control panels to switch views or astronomical targets smoothly.",
+    "category": "COSMOS Platform",
+    "subcategory": "Cosmic Explorer",
+    "keywords": [
+      "cosmic explorer controls",
+      "orbit zoom",
+      "touch"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "3D",
+      "navigation",
+      "planets"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0013",
+    "question": "Does Cosmic Explorer distinguish artistic 3D visualization from real telescopic scale?",
+    "answer": "Yes! Because real planetary radii vanish next to orbital distances, 3D scenes prioritize visual legibility while telemetry cards display **true numerical SI/AU distances, masses, and periods** accurately.",
+    "category": "COSMOS Platform",
+    "subcategory": "Cosmic Explorer",
+    "keywords": [
+      "3d scale vs real distance",
+      "cosmic explorer",
+      "au"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "astronomy",
+      "accuracy",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0014",
+    "question": "What is **02 — Cosmic Universe** (*Creator & Quiz*)?",
+    "answer": "Placed directly between Cosmic Explorer and Cosmic Builder, **Cosmic Universe** IS the existing **Creator & Quiz — Hand Gesture Universe Experience** where users sculpt, launch, and interact with a live universe using webcam hand gestures—plus interactive science quizzes!",
+    "category": "COSMOS Platform",
+    "subcategory": "Cosmic Universe",
+    "keywords": [
+      "02 cosmic universe",
+      "creator and quiz",
+      "hand gesture"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "world 2",
+      "interactive",
+      "webcam"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0015",
+    "question": "Are 'Cosmic Universe' and 'Creator & Quiz' two separate modules in COSMOS?",
+    "answer": "**NO**—they are the **exact same single unified experience**! The horizontal world card titled `COSMIC UNIVERSE` (`Creator & Quiz — Hand Gesture Universe Experience`) connects directly to the original Creator & Quiz component, gesture engine, and quizzes without duplication.",
+    "category": "COSMOS Platform",
+    "subcategory": "Cosmic Universe",
+    "keywords": [
+      "cosmic universe vs creator quiz",
+      "same module",
+      "clarification"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "world 2",
+      "navigation",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0016",
+    "question": "How does webcam hand-gesture tracking protect my privacy in Cosmic Universe?",
+    "answer": "Camera frames are processed **locally in your browser** (detecting 21 hand-joint landmarks on your device) to move and interact with particles—video is NOT streamed or stored on remote servers!",
+    "category": "COSMOS Platform",
+    "subcategory": "Cosmic Universe",
+    "keywords": [
+      "cosmic universe privacy",
+      "local webcam",
+      "hand tracking"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "security",
+      "camera",
+      "browser"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0017",
+    "question": "What if my webcam is unavailable or permission is blocked in Cosmic Universe?",
+    "answer": "You can always grant camera access via your browser site settings on HTTPS/localhost, or still explore visual interactions and complete the built-in **Creator & Quiz** science challenges using mouse/keyboard/touch fallback!",
+    "category": "COSMOS Platform",
+    "subcategory": "Cosmic Universe",
+    "keywords": [
+      "no webcam cosmic universe",
+      "permission",
+      "quiz"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "camera",
+      "controls"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0018",
+    "question": "What can you build and test inside **03 — Cosmic Builder**?",
+    "answer": "Cosmic Builder is an interactive **physics & orbital mechanics sandbox**—spawning stars, planets, and black holes, tuning **mass, velocity, gravity, density, radius**, firing collisions, inspecting live energy conservation, and observing orbital trajectories!",
+    "category": "COSMOS Platform",
+    "subcategory": "Cosmic Builder",
+    "keywords": [
+      "03 cosmic builder",
+      "gravity sandbox",
+      "orbital simulation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "world 3",
+      "physics",
+      "black holes"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0019",
+    "question": "Why do spawned bodies in Cosmic Builder sometimes fly offscreen or crash straight into a star?",
+    "answer": "Too **slow** sideways velocity makes gravity pull the body directly inward (**collision**). Too **fast** (above escape velocity `v_esc = √(2GM/r)`) lets it escape forever (**hyperbolic ejection**)! Aim near circular speed `v_orb = √(GM/r)` for stable loops.",
+    "category": "COSMOS Platform",
+    "subcategory": "Cosmic Builder",
+    "keywords": [
+      "cosmic builder unstable orbit",
+      "collision vs escape",
+      "velocity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "orbital mechanics",
+      "sandbox",
+      "troubleshooting"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0020",
+    "question": "How do you create a stable circular orbit inside Cosmic Builder?",
+    "answer": "Place a light planet at radius `r` from a heavier central star, set sideways perpendicular velocity close to **`√(GM/r)`**, pause to fine-tune parameters if needed, and inspect the live path ring while tweaking timestep cleanly!",
+    "category": "COSMOS Platform",
+    "subcategory": "Cosmic Builder",
+    "keywords": [
+      "stable orbit cosmic builder",
+      "circular speed",
+      "sandbox"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "physics",
+      "simulation",
+      "tips"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0021",
+    "question": "What does **04 — Earth Lab** monitor and visualize?",
+    "answer": "Earth Lab transforms COSMOS into a **live planetary climate & geoscience observatory**—featuring a 3D Earth globe (`NASA GIBS` satellite layers), live **USGS earthquakes**, **NOAA atmospheric CO₂**, **NASA POWER solar/weather history**, **Open-Meteo CMIP6 climate projections**, ocean/biodiversity insights, and location inspection!",
+    "category": "COSMOS Platform",
+    "subcategory": "Earth Lab",
+    "keywords": [
+      "04 earth lab",
+      "climate",
+      "nasa power",
+      "usgs"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "world 4",
+      "Earth Science",
+      "globe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0022",
+    "question": "How does Earth Lab separate real historical measurements from future climate models?",
+    "answer": "Every Earth Lab chart and metric transparently badges **Historical Observations** (e.g., NASA GISTEMP, NOAA Mauna Loa CO₂, NASA POWER) separately from **Model Projections** (e.g., Open-Meteo CMIP6 SSP pathways)—never blending guesses as past facts!",
+    "category": "COSMOS Platform",
+    "subcategory": "Earth Lab",
+    "keywords": [
+      "earth lab observations vs projections",
+      "cmip6",
+      "badge"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scientific integrity",
+      "climate",
+      "transparency"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0023",
+    "question": "Can I inspect live satellite layers and earthquakes anywhere on Earth in Earth Lab?",
+    "answer": "Yes! Spin/zoom the interactive 3D Earth globe, switch NASA GIBS imagery layers (clouds, sea surface temp, aerosols, night lights), filter recent USGS tremors, and click locations to query local climate/weather metrics.",
+    "category": "COSMOS Platform",
+    "subcategory": "Earth Lab",
+    "keywords": [
+      "earth lab 3d globe",
+      "nasa gibs",
+      "location query"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "earthquakes",
+      "satellite",
+      "Earth Lab"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0024",
+    "question": "What live space feeds power **05 — Space Lab**?",
+    "answer": "Space Lab connects real-time **NOAA SWPC space-weather feeds** (planetary `Kp` index, solar wind speed/density/IMF `Bz`, GOES X-ray solar flare class, aurora activity alerts) plus **NASA JPL CNEOS / NeoWs Near-Earth Objects** asteroid close approaches!",
+    "category": "COSMOS Platform",
+    "subcategory": "Space Lab",
+    "keywords": [
+      "05 space lab",
+      "noaa swpc",
+      "kp",
+      "nasa neows"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "world 5",
+      "space weather",
+      "asteroids"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0025",
+    "question": "What should I watch first in Space Lab to check if auroras might be visible?",
+    "answer": "Check three quick metrics together: **`Kp` index** (`≥ 5` = G1 storm; `7–9` reaches mid-latitudes!), **IMF `Bz` orientation** (negative **southward** opens Earth's shield!), and high **solar wind speed** (`> 500–700 km/s`).",
+    "category": "COSMOS Platform",
+    "subcategory": "Space Lab",
+    "keywords": [
+      "space lab aurora check",
+      "kp bz wind speed",
+      "tips"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "geomagnetic storm",
+      "space weather",
+      "NOAA"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0026",
+    "question": "What do 'lunar distances (LD)' and 'PHA' mean on Space Lab asteroid tables?",
+    "answer": "`1 LD ≈ 384,400 km` (Earth–Moon gap). **PHA** flags a *Potentially Hazardous Asteroid* (`> 140 m` & passing within `0.05 AU / ~19.5 LD` of Earth's orbit)—**NOT** meaning an impact is imminent!",
+    "category": "COSMOS Platform",
+    "subcategory": "Space Lab",
+    "keywords": [
+      "space lab pha ld",
+      "asteroid table",
+      "miss distance"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "NEO",
+      "CNEOS",
+      "planetary defense"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0027",
+    "question": "What can you do inside **06 — Data Studio**?",
+    "answer": "Data Studio lets learners and researchers **upload/inspect CSV datasets**, explore verified Earth & Space series, compute descriptive stats (**mean, median, min/max, SD, correlation**), render clean labeled charts, filter ranges, and export publication-ready data!",
+    "category": "COSMOS Platform",
+    "subcategory": "Data Studio",
+    "keywords": [
+      "06 data studio",
+      "csv",
+      "charts",
+      "statistics"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "world 6",
+      "visualization",
+      "analysis"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0028",
+    "question": "How does Data Studio prevent missing-data sentinel bugs like `-999`?",
+    "answer": "COSMOS's scientific Data Engine explicitly recognizes common fill sentinels (`-999`, `NaN`, blanks) and normalizes them safely to `null`—never polluting means, regression slopes, or chart axes with fake `-999 °C` lows!",
+    "category": "COSMOS Platform",
+    "subcategory": "Data Studio",
+    "keywords": [
+      "data studio -999",
+      "sentinel cleaning",
+      "null"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data quality",
+      "NASA POWER",
+      "charts"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0029",
+    "question": "What CSV format works smoothest when loading your own lab data into Data Studio?",
+    "answer": "Use **UTF-8 CSV** with a single clean header row (`time,temperature_c,rainfall_mm`), numeric values **only** inside cells (no units inside cells!), ISO dates (`YYYY-MM-DD`), and empty cells for missing readings.",
+    "category": "COSMOS Platform",
+    "subcategory": "Data Studio",
+    "keywords": [
+      "data studio csv format",
+      "utf-8",
+      "headers"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "tidy data",
+      "upload",
+      "troubleshooting"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0030",
+    "question": "What is inside **07 — Science Library**?",
+    "answer": "Science Library brings together COSMOS's curated **scientific monographs and structured reference articles** across Physics, Chemistry, Mathematics, Biology, Earth, Space, and AI—PLUS the searchable **Offline Q&A (`2,000+` verified records)** browser with category and difficulty filters!",
+    "category": "COSMOS Platform",
+    "subcategory": "Science Library",
+    "keywords": [
+      "07 science library",
+      "monographs",
+      "offline qa"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "world 7",
+      "study",
+      "reference"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0031",
+    "question": "Can I search the 2,000+ offline Q&A records inside Science Library without internet/Gemini?",
+    "answer": "YES! The **Offline Q&A** view searches COSMOS's permanent local JSON knowledge base directly on the server with **zero external AI API dependency**, supporting natural questions, typos, synonyms, category tabs, and difficulty filters!",
+    "category": "COSMOS Platform",
+    "subcategory": "Science Library",
+    "keywords": [
+      "science library search offline",
+      "2000 qa",
+      "filters"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Engine",
+      "zero API",
+      "study"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0032",
+    "question": "What is **08 — AI Science** and how does it differ from quick Jarvis chat?",
+    "answer": "AI Science is COSMOS's dedicated **scientific research & reasoning studio**—designed for deeper multi-step explanations, structured study guides, data analysis prompts, and source-grounded scientific synthesis powered by the shared **KB-first `CosmosKnowledgeEngine`** + Gemini when online!",
+    "category": "COSMOS Platform",
+    "subcategory": "AI Science",
+    "keywords": [
+      "08 ai science",
+      "research assistant",
+      "kb first"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "world 8",
+      "Jarvis",
+      "Gemini"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0033",
+    "question": "How does AI Science guarantee verified accuracy when Gemini is online?",
+    "answer": "AI Science ALWAYS queries COSMOS's permanent **2,000+ Q&A Knowledge Engine first**, injecting matching verified records as authoritative priority context into the prompt—displaying matched record IDs and falling back cleanly offline if Gemini is unavailable!",
+    "category": "COSMOS Platform",
+    "subcategory": "AI Science",
+    "keywords": [
+      "ai science kb first",
+      "source ids",
+      "gemini grounding"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Engine",
+      "accuracy",
+      "offline"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0034",
+    "question": "What happens in AI Science if Gemini API is down or has an invalid key?",
+    "answer": "COSMOS's **invalid-key circuit breaker** trips immediately (zero wasteful retry storms!). If a verified match exists locally, you get the exact offline KB answer; otherwise you receive the honest fallback guiding you to rephrase or browse Science Library.",
+    "category": "COSMOS Platform",
+    "subcategory": "AI Science",
+    "keywords": [
+      "ai science offline fallback",
+      "circuit breaker",
+      "honest message"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Gemini down",
+      "Knowledge Engine",
+      "reliability"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0035",
+    "question": "How do you use the main **COSMOS — EXPLORE WORLDS** horizontal world selector?",
+    "answer": "Scroll horizontally, swipe on touchscreens, click side navigation arrows, or use keyboard navigation to glide smoothly across all **8 numbered photographic world cards (`01 / 08` to `08 / 08`)**, then click **ENTER WORLD** to launch!",
+    "category": "COSMOS Platform",
+    "subcategory": "Navigation",
+    "keywords": [
+      "horizontal world selector",
+      "enter world",
+      "navigation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "homepage",
+      "cards",
+      "UX"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0036",
+    "question": "Why does the world selector order place **Cosmic Universe** at `02 / 08`?",
+    "answer": "To guide learners logically from **observing** (`01 Cosmic Explorer`) → **interactive gesture creation & quizzes** (`02 Cosmic Universe`) → **physics simulation** (`03 Cosmic Builder`) → **Earth/Space live labs** (`04–05`) → **data/library/AI mastery** (`06–08`)!",
+    "category": "COSMOS Platform",
+    "subcategory": "Navigation",
+    "keywords": [
+      "world order 02 08",
+      "cosmic universe position",
+      "flow"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "homepage",
+      "design",
+      "navigation"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0037",
+    "question": "How do I jump quickly back to the Explore Worlds hub from inside any world?",
+    "answer": "Use the persistent **top navigation bar / mobile menu / COSMOS home emblem** to return instantly to the horizontal world selector or jump directly between any of the eight worlds!",
+    "category": "COSMOS Platform",
+    "subcategory": "Navigation",
+    "keywords": [
+      "return to explore worlds",
+      "top nav",
+      "home"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "navigation",
+      "mobile menu",
+      "routes"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0038",
+    "question": "How does COSMOS adapt navigation on small mobile screens (`360–430 px`)?",
+    "answer": "Desktop horizontal top links collapse cleanly into a **touch-friendly compact header + drawer/menu**, cards stack or swipe smoothly with ≥44 px tap buttons, and charts reflow without horizontal page clipping!",
+    "category": "COSMOS Platform",
+    "subcategory": "Navigation",
+    "keywords": [
+      "mobile navigation",
+      "drawer",
+      "360px"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "responsive",
+      "touch",
+      "UI"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0039",
+    "question": "Can I bookmark or open a protected COSMOS world URL directly (e.g., Earth Lab)?",
+    "answer": "Yes! If you are **already signed in**, it opens directly. If you are **not signed in**, COSMOS redirects you safely to the **Neural COSMOS Key Portal**, remembers your originally requested world (`returnTo`), and takes you right there after authentication!",
+    "category": "COSMOS Platform",
+    "subcategory": "Navigation",
+    "keywords": [
+      "direct url returnto",
+      "protected routes",
+      "bookmark"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "authentication",
+      "Key Portal",
+      "navigation"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0040",
+    "question": "What are the photographic cards on the COSMOS homepage?",
+    "answer": "Each of the 8 horizontal cards showcases a **unique high-resolution scientific photograph**, world index (`01 / 08`–`08 / 08`), subtitle, concise description, icon, smooth hover/selection motion, and clear **ENTER WORLD** button.",
+    "category": "COSMOS Platform",
+    "subcategory": "Navigation",
+    "keywords": [
+      "world cards photography",
+      "01 to 08",
+      "design"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "homepage",
+      "UI",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0041",
+    "question": "Why doesn't the top-right bar show a separate tiny 'Creator & Quiz' button anymore?",
+    "answer": "Because **Creator & Quiz** was promoted into a full **first-class horizontal world card (`02 — COSMIC UNIVERSE`)** directly between Cosmic Explorer and Cosmic Builder—eliminating duplicate buttons while preserving 100% of original functionality!",
+    "category": "COSMOS Platform",
+    "subcategory": "Navigation",
+    "keywords": [
+      "creator quiz button removed",
+      "promoted card",
+      "world 2"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cosmic Universe",
+      "UI",
+      "navigation"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0042",
+    "question": "Does resizing a laptop browser or rotating a tablet break 3D canvases or charts?",
+    "answer": "COSMOS listens responsively to viewport/container resize events so charts, globe canvases, and horizontal world tracks re-measure dynamically across portrait and landscape orientations.",
+    "category": "COSMOS Platform",
+    "subcategory": "Navigation",
+    "keywords": [
+      "resize rotation tablet",
+      "responsive canvas",
+      "charts"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "UI",
+      "landscape",
+      "mobile"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0043",
+    "question": "What does the floating **Jarvis** icon in the corner let me do?",
+    "answer": "Jarvis is COSMOS's always-accessible **floating scientific assistant** available across worlds—answering quick questions, explaining phenomena, guiding COSMOS navigation, and tapping the **exact same KB-first `CosmosKnowledgeEngine`** as AI Science!",
+    "category": "COSMOS Platform",
+    "subcategory": "Navigation",
+    "keywords": [
+      "floating jarvis icon",
+      "assistant",
+      "always available"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Jarvis",
+      "navigation",
+      "Knowledge Engine"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0044",
+    "question": "Why can I see subtle source badges like `Offline Verified KB` on Jarvis & AI Science replies?",
+    "answer": "Transparency! Badges instantly show whether an answer came from **permanent offline verified COSMOS Q&A records** (`COSMOS-ASTRO-xxxx`), **KB + Gemini synthesis**, **general online Gemini**, or the **honest offline fallback**.",
+    "category": "COSMOS Platform",
+    "subcategory": "Navigation",
+    "keywords": [
+      "source badges",
+      "offline verified kb",
+      "transparency"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Jarvis",
+      "AI Science",
+      "trust"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0045",
+    "question": "How does COSMOS ensure readable contrast on dark cosmic interfaces?",
+    "answer": "Cards pair deep nebula dark backgrounds with crisp high-contrast white/slate typography, subtle glass borders, luminous accent highlights, and clear hover/focus states—keeping scientific text effortless to scan.",
+    "category": "COSMOS Platform",
+    "subcategory": "UI & Accessibility",
+    "keywords": [
+      "dark mode contrast",
+      "readability",
+      "glass ui"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "accessibility",
+      "design",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0046",
+    "question": "Are keyboard shortcuts and focus outlines supported for navigation?",
+    "answer": "Yes—buttons, links, modals, and inputs support standard `Tab`/`Enter`/`Escape` keyboard interaction so laptop and assistive-tech users can navigate cleanly without requiring a mouse.",
+    "category": "COSMOS Platform",
+    "subcategory": "UI & Accessibility",
+    "keywords": [
+      "keyboard navigation",
+      "tab enter",
+      "accessibility"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "UI",
+      "a11y",
+      "controls"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0047",
+    "question": "Why shouldn't browser zoom (`Ctrl + / Ctrl −`) break COSMOS pages?",
+    "answer": "COSMOS relies on flexible CSS Grid, Flexbox, responsive units (`rem`, `clamp()`, `dvh`), and scrollable containers rather than rigid fixed pixel widths—keeping controls accessible even at 125–150% zoom!",
+    "category": "COSMOS Platform",
+    "subcategory": "UI & Accessibility",
+    "keywords": [
+      "browser zoom",
+      "flexible layout",
+      "clamp"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "responsive",
+      "accessibility",
+      "UI"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0048",
+    "question": "Why do COSMOS modals and drawers avoid native browser `alert()` popups?",
+    "answer": "Native blocking `alert()` dialogs break embedded iframes and mobile UX. COSMOS uses crisp styled in-app notifications, modals, and confirmation banners (`Sign up first to access COSMOS!`, error banners, etc.)!",
+    "category": "COSMOS Platform",
+    "subcategory": "UI & Accessibility",
+    "keywords": [
+      "no native alerts",
+      "in-app modals",
+      "iframe"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "UX",
+      "notifications",
+      "UI"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0049",
+    "question": "Why might an animation look calmer if my device enables 'Reduce Motion'?",
+    "answer": "Respecting user accessibility preferences (`prefers-reduced-motion`) avoids motion sickness and battery drain while keeping all scientific visuals and interactive controls fully functional.",
+    "category": "COSMOS Platform",
+    "subcategory": "UI & Accessibility",
+    "keywords": [
+      "reduced motion",
+      "accessibility",
+      "animations"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "UX",
+      "mobile",
+      "comfort"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0050",
+    "question": "Who is **Jarvis** in COSMOS?",
+    "answer": "Jarvis is COSMOS's built-in **conversational science guide** accessible from any world via the floating assistant button—answering astronomy, physics, chemistry, math, biology, Earth/Space, AI, and COSMOS platform questions concisely!",
+    "category": "COSMOS Platform",
+    "subcategory": "Jarvis",
+    "keywords": [
+      "who is jarvis",
+      "science guide",
+      "chatbot"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "floating assistant",
+      "AI",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0051",
+    "question": "Does Jarvis use the *same* 2,000+ offline knowledge base as AI Science?",
+    "answer": "**YES!** Both `POST /api/chat` (Jarvis) and `POST /api/ai/science` (AI Science) share the **single authoritative `CosmosKnowledgeEngine`** service (`src/server/knowledgeEngine/`), keeping answers consistent across the whole platform!",
+    "category": "COSMOS Platform",
+    "subcategory": "Jarvis",
+    "keywords": [
+      "jarvis same kb",
+      "shared engine",
+      "ai science"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "architecture",
+      "consistency",
+      "offline"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0052",
+    "question": "What happens if I ask Jarvis a question with a spelling typo (like `'blak holes'`)?",
+    "answer": "COSMOS's local search engine combines **light stemming, scientific synonym expansion, and bounded Damerau–Levenshtein typo tolerance**—matching `'blak holes'` smoothly to verified black-hole Q&A records even offline!",
+    "category": "COSMOS Platform",
+    "subcategory": "Jarvis",
+    "keywords": [
+      "jarvis typo tolerance",
+      "fuzzy search",
+      "blak holes"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Engine",
+      "search",
+      "NLP"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0053",
+    "question": "What exact message does Jarvis show if offline AND no local KB record matches?",
+    "answer": "COSMOS never invents fake answers offline! It honestly replies: *\"I couldn't find a verified answer in the offline COSMOS knowledge base, and the AI service is currently unavailable. Please try rephrasing your question or explore the relevant Science Library topic.\"*",
+    "category": "COSMOS Platform",
+    "subcategory": "Jarvis",
+    "keywords": [
+      "exact offline fallback message",
+      "no hallucination",
+      "jarvis"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI Science",
+      "honesty",
+      "Knowledge Engine"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0054",
+    "question": "Can Jarvis still answer questions about NASA Earth Lab or Space Lab feeds offline?",
+    "answer": "Yes! Foundational concepts (how `Kp`, `Bz`, `NDVI`, `NASA POWER`, `-999` sentinels, `CMIP6`, and `NeoWs` work) live permanently inside the offline knowledge base—only live *today's-minute* readings require internet feeds!",
+    "category": "COSMOS Platform",
+    "subcategory": "Jarvis",
+    "keywords": [
+      "jarvis offline earth space",
+      "concepts vs live",
+      "api"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Engine",
+      "Space Lab",
+      "Earth Lab"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0055",
+    "question": "How can I get better answers from Jarvis on tricky homework numericals?",
+    "answer": "Include: (1) **exact known numbers + units**, (2) **what variable you need**, and (3) **your grade/depth** (e.g., `'beginner analogy'` vs `'derive step-by-step'`). When online Gemini is available, Jarvis walks through custom numericals cleanly!",
+    "category": "COSMOS Platform",
+    "subcategory": "Jarvis",
+    "keywords": [
+      "better jarvis prompts",
+      "units",
+      "depth"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "education",
+      "numericals",
+      "tips"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0056",
+    "question": "Does Jarvis keep conversation history forever on public servers?",
+    "answer": "Chat history lives in your session view so you can follow up naturally—never exposing personal passwords or API keys—and clears cleanly when you reset/sign out.",
+    "category": "COSMOS Platform",
+    "subcategory": "Jarvis",
+    "keywords": [
+      "jarvis chat privacy",
+      "session",
+      "security"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "authentication",
+      "privacy",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0057",
+    "question": "Can Jarvis distinguish between asking about **COSMOS help** and asking **pure science**?",
+    "answer": "Yes! Platform questions (`'How do I open Space Lab?'`, `'Why did Telemetry Deck ask me to sign up?'`) match the dedicated **`COSMOS Platform`** category (`COSMOS-HELP-xxxx`), while physics/bio/space questions route straight to their scientific categories!",
+    "category": "COSMOS Platform",
+    "subcategory": "Jarvis",
+    "keywords": [
+      "cosmos help category",
+      "routing",
+      "jarvis"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "search",
+      "categories",
+      "platform"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0058",
+    "question": "Why does Jarvis prioritize verified Knowledge Base records even when Gemini *is* online?",
+    "answer": "To curb LLM hallucinations and preserve **consistent, accurate, peer-aligned scientific definitions**! When Gemini is online, verified matching Q&A records are injected into its prompt as the **primary authoritative reference**.",
+    "category": "COSMOS Platform",
+    "subcategory": "Jarvis",
+    "keywords": [
+      "kb first even online",
+      "grounding",
+      "hallucination"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Gemini",
+      "RAG",
+      "Jarvis"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0059",
+    "question": "Can Jarvis generate fake live Kp index numbers when offline?",
+    "answer": "**NO!** Neither Jarvis nor Space Lab ever invents fake live solar-wind or earthquake telemetry offline—missing live feeds are clearly disclosed as unavailable while scientific concepts stay fully accessible.",
+    "category": "COSMOS Platform",
+    "subcategory": "Jarvis",
+    "keywords": [
+      "no fake live telemetry",
+      "honesty",
+      "jarvis"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Space Lab",
+      "integrity",
+      "offline"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0060",
+    "question": "What is the **Neural COSMOS Key Portal**?",
+    "answer": "The **Neural COSMOS Key Portal** is COSMOS's official **authentication-first entry screen**! Opening the root URL while unauthenticated always presents the Key Portal where users sign in or sign up before entering protected worlds.",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "neural cosmos key portal",
+      "entry point",
+      "sign in"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "authentication",
+      "Firebase",
+      "security"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0061",
+    "question": "Why does COSMOS redirect me to the Key Portal when I paste a world URL while signed out?",
+    "answer": "All eight worlds (**Cosmic Explorer, Cosmic Universe, Cosmic Builder, Earth Lab, Space Lab, Data Studio, Science Library, AI Science**) are **auth-protected routes**. Unauthenticated visits redirect safely to the Key Portal while saving your destination (`returnTo`) so you land there automatically after signing in!",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "protected routes redirect",
+      "returnto",
+      "signed out"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "authentication",
+      "security",
+      "Key Portal"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0062",
+    "question": "What is the example email placeholder shown in the Key Portal email field?",
+    "answer": "The Key Portal email input displays the neutral placeholder **`abc@mail.com`** (purely illustrative hint text—enter your own real registered email address to sign in or create an account!).",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "abc@mail.com placeholder",
+      "key portal email",
+      "hint"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "sign in",
+      "UI",
+      "account"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0063",
+    "question": "What happens if an unregistered visitor long-presses the **Telemetry Deck**?",
+    "answer": "To **prevent authentication bypass**, COSMOS blocks access immediately, shows the popup **\"Sign up first to access COSMOS!\"** (*\"Create your COSMOS account to unlock the Telemetry Deck and explore the universe.\"*), and clicking **CONTINUE** opens the Key Portal directly on its **SIGN UP** screen!",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "telemetry deck bypass fix",
+      "sign up first",
+      "continue"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Key Portal",
+      "security",
+      "signup"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0064",
+    "question": "Why did COSMOS fix long-pressing the Telemetry Deck for unregistered IDs?",
+    "answer": "Previously an unregistered ID could slip past login straight into world selection. Now **valid Firebase registration & authentication** is strictly required *before* the Telemetry Deck unlocks any protected COSMOS world!",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "telemetry deck auth guard",
+      "prevent bypass",
+      "firebase"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "security",
+      "Key Portal",
+      "account"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0065",
+    "question": "How do I create a brand-new COSMOS account?",
+    "answer": "Open the **Neural COSMOS Key Portal**, switch to the **SIGN UP** screen (or click `CONTINUE` from the Telemetry Deck prompt), enter your valid email address and strong password, complete registration, and sign in to unlock all worlds!",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "create cosmos account",
+      "sign up",
+      "registration"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Key Portal",
+      "Firebase",
+      "onboarding"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0066",
+    "question": "What if I forget my COSMOS password or get an invalid-credentials error?",
+    "answer": "Check for accidental typos/spaces or Caps Lock on your email/password, verify you signed up with that exact address (or switch between **Sign In** vs **Sign Up**), and use the portal's password reset flow if available.",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "forgot password",
+      "invalid credentials",
+      "login help"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Key Portal",
+      "account",
+      "troubleshooting"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0067",
+    "question": "How do I stay securely signed out on a shared school/library computer?",
+    "answer": "Always click **Sign Out** when finishing your COSMOS session on a shared computer so the next student cannot view your authenticated session or protected world routes.",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "sign out shared pc",
+      "school computer",
+      "security"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "account",
+      "privacy",
+      "Firebase"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0068",
+    "question": "Who can add, edit, delete, import, or deduplicate records in the permanent Knowledge Base?",
+    "answer": "**Only verified server-side Knowledge Admins!** All mutation endpoints (`/api/admin/knowledge/*`) enforce valid Firebase authentication **plus** either an `admin` custom claim OR a verified email listed in server-side `COSMOS_ADMIN_EMAILS`. Regular visitors only have **read-only search**!",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "admin knowledge security",
+      "401 403",
+      "rbac"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "COSMOS_ADMIN_EMAILS",
+      "security",
+      "API"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0069",
+    "question": "Why does `/api/admin/knowledge/stats` return `401 AUTH_REQUIRED` in a browser without a token?",
+    "answer": "By security design! Admin CRUD, deduplication, import, and export routes never allow unauthenticated or non-admin public edits—protecting the permanent 2,000+ scientific dataset from tampering.",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "401 auth_required",
+      "admin endpoint",
+      "protection"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "security",
+      "RBAC",
+      "API"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0070",
+    "question": "How are user sessions verified securely on the COSMOS Express backend?",
+    "answer": "Requests to protected routes send Firebase **ID tokens** in the `Authorization: Bearer <token>` header; Express verifies signatures cryptographically server-side (`requireAuth`) before executing sensitive AI or admin actions.",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "bearer id token",
+      "requireauth",
+      "firebase admin"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "security",
+      "backend",
+      "API"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0071",
+    "question": "Why does COSMOS rate-limit AI and data endpoints?",
+    "answer": "Per-user and per-IP rate limiters protect external Gemini, NASA, NOAA, and server resources from accidental request storms, infinite loops, or abusive scraping—keeping COSMOS responsive for every learner!",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "rate limiting",
+      "api protection",
+      "stability"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "backend",
+      "security",
+      "performance"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0072",
+    "question": "Does COSMOS ever ask me to paste a Gemini API key into a webpage box?",
+    "answer": "**NO!** API keys must live strictly inside server-side environment variables (`GEMINI_API_KEY`). Exposing secret keys in frontend UI or browser bundles leaks billing quotas and violates security best practices.",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "never ask api key ui",
+      "gemini_api_key",
+      "server env"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "security",
+      "privacy",
+      "architecture"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0073",
+    "question": "What happens if `returnTo` contains a malicious external URL like `https://evil.example`?",
+    "answer": "COSMOS validates `returnTo` redirects to permit **strictly safe internal relative paths**—blocking open-redirect phishing attacks after sign-in!",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "safe returnto",
+      "open redirect",
+      "security"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Key Portal",
+      "auth",
+      "hardening"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0074",
+    "question": "Can I switch accounts cleanly inside COSMOS?",
+    "answer": "Sign out of the current account cleanly from the profile/header control, return to the **Neural COSMOS Key Portal**, and authenticate with the second registered Firebase email account.",
+    "category": "COSMOS Platform",
+    "subcategory": "Key Portal & Auth",
+    "keywords": [
+      "switch accounts",
+      "sign out",
+      "key portal"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "account",
+      "Firebase",
+      "session"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0075",
+    "question": "Which official scientific agencies supply live/reference data in COSMOS?",
+    "answer": "COSMOS integrates official open APIs and reference frameworks from **NASA** (GIBS, POWER, JPL CNEOS/NeoWs, GISTEMP), **NOAA** (SWPC space weather, Mauna Loa CO₂), **USGS** (Earthquakes GeoJSON), **Open-Meteo** (weather & CMIP6 projections), and **NIST/OpenStax/IPCC/ESA/ISRO** scientific references.",
+    "category": "COSMOS Platform",
+    "subcategory": "Scientific Data Features",
+    "keywords": [
+      "official data sources",
+      "nasa noaa usgs",
+      "open-meteo"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Earth Lab",
+      "Space Lab",
+      "integrity"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0076",
+    "question": "Why does COSMOS show explicit **units** and **source attribution** on charts and KPIs?",
+    "answer": "Numbers without units (`28.4`—°C? °F? K? mm?) or sources (`who measured this?`) are scientifically meaningless! Explicit units + retrieval timestamps keep Earth Lab, Space Lab, and Data Studio auditable for homework and research.",
+    "category": "COSMOS Platform",
+    "subcategory": "Scientific Data Features",
+    "keywords": [
+      "units source attribution",
+      "timestamps",
+      "charts"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scientific integrity",
+      "Data Studio",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0077",
+    "question": "What read-only API endpoints expose the permanent 2,000+ Q&A knowledge base?",
+    "answer": "Apps and Science Library query **`GET /api/knowledge/qa/stats`** (dataset version, total count, category breakdowns) and **`GET /api/knowledge/qa/search?q=...&category=...&difficulty=...&limit=...`** (zero-API ranked search!).",
+    "category": "COSMOS Platform",
+    "subcategory": "Scientific Data Features",
+    "keywords": [
+      "knowledge qa endpoints",
+      "stats search api",
+      "read only"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "backend",
+      "Science Library",
+      "integration"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0078",
+    "question": "Where are the permanent knowledge base JSON files stored safely?",
+    "answer": "Inside **`data/knowledge-base/`** on the server—split cleanly across 10 category files (`astronomy.json`, `earth-science.json`, `space-science.json`, etc.) plus **`manifest.json`** containing counts, version `1.0.0`, timestamps, and SHA-256 checksums!",
+    "category": "COSMOS Platform",
+    "subcategory": "Scientific Data Features",
+    "keywords": [
+      "data knowledge-base folder",
+      "manifest.json",
+      "sha-256"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "persistence",
+      "checksums",
+      "architecture"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0079",
+    "question": "How does COSMOS detect accidental corruption or editing mistakes in the JSON knowledge base?",
+    "answer": "Every file write uses **atomic temp-file-then-rename**, validates records strictly with **Zod schemas**, checks duplicate normalized questions, and recomputes **`SHA-256` file checksums + `integrityHash`** inside `manifest.json`!",
+    "category": "COSMOS Platform",
+    "subcategory": "Scientific Data Features",
+    "keywords": [
+      "atomic write",
+      "zod validation",
+      "integrityhash"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "manifest",
+      "persistence",
+      "reliability"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0080",
+    "question": "Does the COSMOS knowledge base survive backend restarts and offline mode?",
+    "answer": "**Yes!** Because all 2,000+ validated records live permanently on disk inside `data/knowledge-base/*.json`, every server restart reloads them cleanly, rebuilds the fast in-memory inverted index, and serves answers instantly with zero internet!",
+    "category": "COSMOS Platform",
+    "subcategory": "Scientific Data Features",
+    "keywords": [
+      "restart persistence",
+      "disk json",
+      "reload"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Engine",
+      "offline",
+      "reliability"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0081",
+    "question": "What categories are included in COSMOS Knowledge Engine 1.0?",
+    "answer": "Ten balanced domains totaling `2,000+` unique Q&As: **Astronomy**, **Cosmic Universe**, **Cosmic Builder**, **Earth Science**, **Space Science**, **Data Science**, **Science Library**, **Artificial Intelligence**, **Education**, and **COSMOS Platform**.",
+    "category": "COSMOS Platform",
+    "subcategory": "Scientific Data Features",
+    "keywords": [
+      "10 categories",
+      "kb domains",
+      "2000+"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Science Library",
+      "Jarvis",
+      "AI Science"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0082",
+    "question": "What is the difference between `strong`, `partial`, and `none` search matches in COSMOS?",
+    "answer": "**`strong`**: exact question or high multi-keyword/concept match (returned confidently as verified answer!). **`partial`**: related concept or single-keyword overlap (returned transparently with cautious framing/supporting records!). **`none`**: no trustworthy local match (hands off to online Gemini or honest offline fallback!).",
+    "category": "COSMOS Platform",
+    "subcategory": "Scientific Data Features",
+    "keywords": [
+      "strong partial none match",
+      "confidence grading",
+      "search"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Engine",
+      "transparency",
+      "accuracy"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0083",
+    "question": "Does COSMOS inject all 2,000+ Q&As into Gemini every time I ask one question?",
+    "answer": "**NO**—that would waste tokens and hurt accuracy! COSMOS retrieves only the **top 4 most relevant verified matches** and injects a crisp compact context block (`formatVerifiedQaContextBlock`) into Gemini's prompt!",
+    "category": "COSMOS Platform",
+    "subcategory": "Scientific Data Features",
+    "keywords": [
+      "top 4 context injection",
+      "token efficiency",
+      "rag"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Gemini",
+      "Knowledge Engine",
+      "architecture"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0084",
+    "question": "Can Science Library browse existing monographs AND the new offline Q&A dataset together?",
+    "answer": "Yes! COSMOS preserves all original Science Library curated reference monographs alongside the new searchable **Offline Q&A (`2,000+`)** explorer—nothing was removed or replaced!",
+    "category": "COSMOS Platform",
+    "subcategory": "Scientific Data Features",
+    "keywords": [
+      "monographs preserved",
+      "science library qa",
+      "both"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "no removal",
+      "library",
+      "upgrade"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0085",
+    "question": "What should I do if live **Space Lab** or **Earth Lab** data temporarily shows an API error banner?",
+    "answer": "External government APIs (NASA, NOAA, USGS) occasionally undergo brief maintenance or rate-limit bursts. Wait 30–60 seconds and click Retry—or keep learning concepts uninterrupted via **Science Library**, **Jarvis**, and **Cosmic Builder** offline!",
+    "category": "COSMOS Platform",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "api error banner",
+      "retry",
+      "nasa noaa down"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "Space Lab",
+      "Earth Lab"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0086",
+    "question": "Why is my **Cosmic Builder** or **3D globe** running slowly on an older phone or laptop?",
+    "answer": "3D WebGL shaders tax older GPUs and battery-saver modes. Try closing extra heavy browser tabs, disabling battery-saver throttling, enabling browser **Hardware Acceleration**, or pausing simulation particle counts briefly!",
+    "category": "COSMOS Platform",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "slow 3d webgl",
+      "hardware acceleration",
+      "lag"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "Cosmic Builder",
+      "performance"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0087",
+    "question": "Why does **Cosmic Universe** say camera permission denied?",
+    "answer": "Click the **padlock / camera icon** in your browser address bar, set Camera to **Allow**, and reload the tab. Make sure no other video app (Zoom/Meet) holds exclusive camera lock!",
+    "category": "COSMOS Platform",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "camera permission denied",
+      "unlock camera",
+      "cosmic universe"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "webcam",
+      "browser"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0088",
+    "question": "What should I do if my **Key Portal** login looks stuck after a long idle tab?",
+    "answer": "Refresh the page cleanly so Firebase refreshes expired session tokens, confirm your internet connection is active for login verification, and sign in again with your registered email and password.",
+    "category": "COSMOS Platform",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "stuck login",
+      "refresh token",
+      "idle tab"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "Key Portal",
+      "Firebase"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0089",
+    "question": "Why do **Jarvis** or **AI Science** reply with `Offline Verified KB` even though my Wi-Fi works?",
+    "answer": "Either the server's external Gemini API key is unconfigured/invalid (tripping the protective **circuit breaker**), quota is temporarily exhausted, or network access to Gemini is blocked—while COSMOS smoothly serves verified answers from its **2,000+ local Knowledge Base**!",
+    "category": "COSMOS Platform",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "why offline verified kb online",
+      "circuit breaker",
+      "quota"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "Jarvis",
+      "AI Science"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0090",
+    "question": "Why did **Jarvis** say it couldn't find a verified answer when I typed a very vague 1-word prompt?",
+    "answer": "Ultra-short vague inputs (like `'why?'` or `'help'`) lack scientific keywords! Rephrase with **1–2 concrete concepts** (e.g., `'Why is Venus hotter than Mercury?'` or `'How does PCA work?'`)—or explore the **Science Library** category tabs!",
+    "category": "COSMOS Platform",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "vague prompt",
+      "rephrase question",
+      "no match"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "search",
+      "tips"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0091",
+    "question": "What should I check if an uploaded **CSV fails to parse** in Data Studio?",
+    "answer": "Check four culprits: (1) Saved as **UTF-8 CSV** (not `.xlsx` Excel binary!), (2) Commas used as delimiters (not European `;`), (3) No stray merged title rows above headers, (4) Units kept inside column headers, never inside numeric cells!",
+    "category": "COSMOS Platform",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "csv parse failed",
+      "utf-8 xlsx",
+      "data studio"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "CSV",
+      "formatting"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0092",
+    "question": "Why do some **WebSocket HMR errors** occasionally show in browser DevTools during preview?",
+    "answer": "In managed preview containers, live hot-module-reload WebSockets are intentionally disabled—console HMR notices are completely **harmless** and do not break COSMOS science features, authentication, or API routes!",
+    "category": "COSMOS Platform",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "websocket hmr notice",
+      "devtools harmless",
+      "preview"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "console",
+      "environment"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0093",
+    "question": "Why might a freshly published **admin import** not appear in search if I edit files manually on disk?",
+    "answer": "COSMOS caches its inverted search index in memory for speed! Always use the official **`/api/admin/knowledge/*` endpoints** (which automatically reload & re-index atomically)—or restart the backend server after manual script rebuilds.",
+    "category": "COSMOS Platform",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "index reload",
+      "manual json edit",
+      "admin api"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "Knowledge Engine",
+      "cache"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0094",
+    "question": "What does **`COSMOS_ADMIN_EMAILS`** control on the server?",
+    "answer": "It is an optional comma-separated server-side environment variable listing verified email addresses granted **Knowledge Base Admin** permissions (`POST/PUT/DELETE/import/export/deduplicate`) alongside Firebase `admin` custom claims. Leave blank to rely strictly on custom claims!",
+    "category": "COSMOS Platform",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "cosmos_admin_emails",
+      "env var",
+      "admin rbac"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "configuration",
+      "security",
+      "backend"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0095",
+    "question": "Does COSMOS **preserve** all existing modules, APIs, Firebase Auth, and Gemini integrations?",
+    "answer": "**YES!** Phase updates and Knowledge Engine 1.0 strictly **enhance** COSMOS without deleting routes, rebuilding from scratch, altering existing Firebase Auth rules, or stripping original Earth/Space/3D/Quiz features.",
+    "category": "COSMOS Platform",
+    "subcategory": "Capabilities",
+    "keywords": [
+      "preserve existing features",
+      "no rebuild",
+      "upgrade"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "COSMOS",
+      "continuity",
+      "architecture"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0096",
+    "question": "Can I use COSMOS **Knowledge Engine 1.0** inside school computer labs with spotty internet?",
+    "answer": "**YES!** Once the COSMOS server runs locally or on campus LAN, students can search all `2,000+` Astronomy, Physics, Chemistry, Math, Biology, Earth, Space, Data Science, AI, and Education Q&As completely **offline with zero external AI dependency**!",
+    "category": "COSMOS Platform",
+    "subcategory": "Capabilities",
+    "keywords": [
+      "school lab offline",
+      "lan",
+      "zero api"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "education",
+      "reliability",
+      "Knowledge Engine"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0097",
+    "question": "How does COSMOS support **exam revision** right before Physics, Chemistry, or Math tests?",
+    "answer": "Filter **Science Library → Offline Q&A** by category & difficulty (`beginner` / `intermediate` / `advanced`), ask Jarvis for analogies or formulas, check **Education** exam strategies (`active recall`, `Feynman`, `5-step numerical`), and visualize concepts live in Cosmic Builder!",
+    "category": "COSMOS Platform",
+    "subcategory": "Capabilities",
+    "keywords": [
+      "exam revision cosmos",
+      "difficulty filter",
+      "science library"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "education",
+      "study",
+      "students"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0098",
+    "question": "Does COSMOS distinguish **verified established facts** from **active scientific uncertainties**?",
+    "answer": "Yes! Topics representing ongoing scientific frontiers or open debates (e.g., exact cloud feedback ECS spread, Hycean ocean interiors, exact Carrington cable risk, aurora crackling physics) are tagged transparently (`uncertain: true`) with nuanced honest explanations!",
+    "category": "COSMOS Platform",
+    "subcategory": "Capabilities",
+    "keywords": [
+      "active uncertainty tag",
+      "scientific frontiers",
+      "honesty"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "integrity",
+      "Knowledge Engine",
+      "research"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0099",
+    "question": "How can administrators safely **export and back up** the entire COSMOS Knowledge Base?",
+    "answer": "Authenticated Knowledge Admins call **`GET /api/admin/knowledge/export`** to download the full structured JSON dataset + manifest checksums, and **`POST /api/admin/knowledge/import`** (Zod-validated & deduplicated!) to restore or merge curated expansions safely.",
+    "category": "COSMOS Platform",
+    "subcategory": "Capabilities",
+    "keywords": [
+      "export backup kb",
+      "admin import",
+      "deduplicate"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Engine",
+      "admin",
+      "persistence"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-HELP-0100",
+    "question": "How does COSMOS ensure fast sub-millisecond **search latency** across 2,000+ Q&As?",
+    "answer": "At startup (and after any admin update), `LocalKnowledgeSearchEngine` builds an **in-memory inverted index** with precomputed normalized exact-question maps, IDF term weights, scientific synonym rings, stemming, and bounded edit-distance fallback—answering queries in milliseconds without scanning APIs!",
+    "category": "COSMOS Platform",
+    "subcategory": "Capabilities",
+    "keywords": [
+      "fast local search",
+      "in-memory index",
+      "milliseconds"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Engine",
+      "performance",
+      "NLP"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  }
+]

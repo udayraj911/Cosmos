@@ -1,0 +1,11 @@
+{
+  "name": "COSMOS",
+  "description": "Explore. Understand. Discover. An AI-powered multidisciplinary scientific exploration platform combining 3D universe exploration with live Earth, climate, and space datasets, Data Studio, Science Library, and AI Science explanations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

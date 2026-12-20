@@ -1,0 +1,4657 @@
+[
+  {
+    "id": "COSMOS-DATA-0001",
+    "question": "What is a scientific dataset?",
+    "answer": "A scientific dataset is a structured, documented collection of systematic observations, measurements, or simulation outputs—recorded with explicit **units**, timestamps, spatial coordinates, methodology, and quality flags so results can be audited and reproduced.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "scientific dataset",
+      "metadata",
+      "units",
+      "reproducible"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Data Studio",
+      "FAIR data",
+      "observations"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0002",
+    "question": "What are the FAIR principles for scientific data?",
+    "answer": "FAIR stands for **Findable** (persistent IDs/DOIs, searchable catalogs), **Accessible** (open APIs/standard formats), **Interoperable** (shared schemas/units like SI & NetCDF), and **Reusable** (clear licenses, provenance, and metadata).",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "fair principles",
+      "open science",
+      "metadata"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "DOI",
+      "interoperability",
+      "Data Studio"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0003",
+    "question": "What is metadata and why is a dataset useless without it?",
+    "answer": "Metadata is 'data about data'—who collected it, instrument calibration, exact measurement units (°C vs °F vs K), time zone (UTC!), missing-value sentinel codes (`-999`), and license. Without metadata, numbers risk dangerous misinterpretation.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "metadata",
+      "units",
+      "utc",
+      "calibration"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data quality",
+      "FAIR",
+      "reproducibility"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0004",
+    "question": "What is the difference between observational data, experimental data, and simulated data?",
+    "answer": "*Observational*: passively measured real nature (weather stations, telescopes). *Experimental*: collected inside controlled trials changing variables (lab drug tests). *Simulated*: generated mathematically by physics/computer models (CMIP6 climate projections).",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "observational experimental simulated",
+      "data types",
+      "cmip6"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Earth Lab",
+      "scientific method",
+      "modeling"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0005",
+    "question": "What is the difference between raw data and processed (Level 2/3/4) satellite data?",
+    "answer": "NASA grades datasets by processing: **Level 0** (unprocessed telemetry), **Level 1** (calibrated radiances), **Level 2** (derived geophysical quantities like sea temperature along swaths), **Level 3** (cleanly gridded global maps), and **Level 4** (model-assimilated gap-free syntheses).",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "nasa data levels",
+      "level 0 to 4",
+      "raw vs processed"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Earthdata",
+      "calibration",
+      "remote sensing"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0006",
+    "question": "What is a time series dataset?",
+    "answer": "A time series tracks repeated measurements of the same variable ordered chronologically (e.g., hourly Kp index, monthly Mauna Loa CO₂, yearly global temperature anomaly)—ideal for revealing trends, seasonality, cycles, and sudden shocks.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "time series",
+      "chronological",
+      "seasonality"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "trend",
+      "anomaly",
+      "Data Studio"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0007",
+    "question": "What is spatial (geospatial) data?",
+    "answer": "Geospatial data ties measurements directly to Earth coordinates (latitude, longitude, elevation)—stored either as **vector** points/lines/polygons (GeoJSON, Shapefiles) or pixel **raster** grids (GeoTIFF, NetCDF satellite tiles).",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "geospatial data",
+      "vector vs raster",
+      "geojson",
+      "netcdf"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "mapping",
+      "GIS",
+      "satellite"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0008",
+    "question": "What is the difference between quantitative and qualitative data?",
+    "answer": "*Quantitative* data uses numerical measurements (mass in kg, temperature in K, count of craters). *Qualitative* data captures non-numeric descriptive categories or attributes (cloud texture, rock color, habitat biome, galaxy spiral vs elliptical class).",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "quantitative vs qualitative",
+      "data types",
+      "categorical"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "statistics",
+      "variables",
+      "classification"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0009",
+    "question": "What is the difference between discrete and continuous variables?",
+    "answer": "*Discrete* variables take countable whole steps (number of sunspots, moons, or earthquake events). *Continuous* variables can take any fractional value across a range limited only by instrument precision (mass, voltage, temperature, distance).",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "discrete vs continuous",
+      "variables",
+      "data types"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "histogram",
+      "measurement",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0010",
+    "question": "What is a primary dataset versus a secondary dataset?",
+    "answer": "*Primary* data is gathered firsthand specifically for your study (your lab pendulum timings or telescope frames). *Secondary* data reuses existing verified datasets gathered earlier by agencies or researchers (NASA GISTEMP, NOAA, USGS).",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "primary vs secondary data",
+      "research",
+      "agencies"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Data Studio",
+      "citation",
+      "science fair"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0011",
+    "question": "What is data provenance (lineage)?",
+    "answer": "Provenance records the complete traceable chain of custody—original source URL, retrieval date, cleaning scripts, outlier removals, conversions, and versions—letting other scientists verify conclusions and catch accidental errors.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "data provenance",
+      "lineage",
+      "reproducibility"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "audit",
+      "open science",
+      "metadata"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0012",
+    "question": "Why should timestamps in scientific datasets almost always be saved in ISO 8601 UTC?",
+    "answer": "Formats like `2026-12-20T14:30:00Z` eliminate regional day/month confusion (`03/04/2026`!) and Daylight Saving Time jumps—letting international observatories align space-weather hits and earthquake arrivals unambiguously.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "iso 8601",
+      "utc timestamp",
+      "time zone"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data cleaning",
+      "Data Studio",
+      "interoperability"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0013",
+    "question": "What is NetCDF / HDF5 and why do climate/space scientists prefer it over plain CSV?",
+    "answer": "Unlike flat text CSV tables, NetCDF and HDF5 store compact compressed multidimensional arrays (e.g., latitude × longitude × altitude × time) *together* with embedded variable units, descriptions, and coordinates inside one self-describing file.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "netcdf",
+      "hdf5",
+      "multidimensional data"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "climate data",
+      "NASA",
+      "CSV"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0014",
+    "question": "What is a JSON or GeoJSON API dataset?",
+    "answer": "JSON formats structured key-value records cleanly for web apps (e.g., NASA NeoWs asteroid feeds). GeoJSON extends JSON with standardized geographic geometry (`Point`, `Polygon`, coordinates) for instant map plotting like USGS earthquakes.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "json",
+      "geojson",
+      "api dataset"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "USGS",
+      "web science",
+      "mapping"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0015",
+    "question": "Why is data normalization or standardization important when comparing different features?",
+    "answer": "If one column ranges 0–1 (humidity fraction) and another ranges 0–100,000 (atmospheric pressure in Pa), raw math weights pressure excessively. Min-max scaling (`[0, 1]`) or z-score standardization (`(x − μ) / σ`) places variables on fair comparable scales.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "normalization",
+      "standardization",
+      "z-score"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "machine learning",
+      "Data Studio",
+      "scaling"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0016",
+    "question": "What is sampling bias in a dataset?",
+    "answer": "Sampling bias happens when collected records fail to represent the real population fairly—for instance, averaging temperatures using *only* coastal cities or running an online science poll that misses offline rural schools.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "sampling bias",
+      "representative sample",
+      "survey"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "statistics",
+      "error",
+      "data quality"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0017",
+    "question": "What is survivorship bias?",
+    "answer": "Survivorship bias draws conclusions only from items that *passed* selection while ignoring those that vanished—like examining bullet holes only on planes that returned safely (ignoring fatal hit spots on planes that crashed) or only tracking successful startups.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "survivorship bias",
+      "abraham wald",
+      "missing data"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "bias",
+      "logic",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0018",
+    "question": "What is cross-sectional vs longitudinal data?",
+    "answer": "*Cross-sectional* captures a snapshot of many subjects at *one single time* (global CO₂ by country in 2025). *Longitudinal* tracks the *same* subjects repeatedly *over time* (one glacier's mass from 1980–2025).",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "cross-sectional vs longitudinal",
+      "study design",
+      "snapshot"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "time series",
+      "panel data",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0019",
+    "question": "What is a 'data dictionary' (schema)?",
+    "answer": "A data dictionary documents every column/field name, data type (float, integer, string, date), valid range, allowed categories, unit, and null meaning—preventing silent software bugs and confusion across research teams.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "data dictionary",
+      "schema",
+      "columns"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "metadata",
+      "CSV",
+      "Data Studio"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0020",
+    "question": "Why is anonymization critical in human-health or school datasets?",
+    "answer": "Removing names, emails, IDs, and quasi-identifiers protects participant privacy legally and ethically so individuals cannot be re-identified from aggregate scientific tables or charts.",
+    "category": "Data Science",
+    "subcategory": "Scientific Datasets",
+    "keywords": [
+      "anonymization",
+      "privacy",
+      "research ethics"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "de-identification",
+      "datasets",
+      "safety"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0021",
+    "question": "When should you choose a line chart instead of a bar chart?",
+    "answer": "Use a **line chart** for continuous ordered trends—especially *time series* showing rise/fall rate across months or years. Use a **bar chart** to compare discrete separate categories (planet diameters, country emissions, crop yields).",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "line chart vs bar chart",
+      "time series",
+      "categories"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "visualization",
+      "Data Studio",
+      "graphs"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0022",
+    "question": "What is a scatter plot best used to reveal?",
+    "answer": "A scatter plot graphs pairs of numerical variables (`x` vs `y`) as individual dots—immediately revealing linear/curved relationships, correlation strength, distinct clusters, gaps, and glaring outliers.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "scatter plot",
+      "correlation",
+      "outliers"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "xy graph",
+      "regression",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0023",
+    "question": "What is the difference between a histogram and a bar chart?",
+    "answer": "A **bar chart** compares *separate named categories* with gaps between bars. A **histogram** groups *one continuous numerical variable* into touching equal-width bins to show distribution shape (bell curve, skew, or multiple peaks).",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "histogram vs bar chart",
+      "distribution",
+      "bins"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "bell curve",
+      "skewness",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0024",
+    "question": "What does a box plot (box-and-whisker plot) summarize?",
+    "answer": "A box plot displays five key distribution numbers cleanly side by side: minimum (whisker), first quartile **Q1** (25%), **median** line (50%), third quartile **Q3** (75%), maximum, plus individual plotted outlier dots beyond `1.5 × IQR`.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "box plot",
+      "iqr",
+      "quartiles",
+      "median"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "outliers",
+      "whisker",
+      "distribution"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0025",
+    "question": "Why are pie charts often discouraged in scientific publications?",
+    "answer": "Human eyes judge *lengths and vertical heights* far more accurately than curved *slice angles and areas*. Past 3–4 simple proportions, sorted horizontal bar charts communicate differences much more cleanly and honestly.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "pie chart limits",
+      "bar chart better",
+      "perception"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data visualization",
+      "design",
+      "clarity"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0026",
+    "question": "When is a logarithmic (log) axis necessary on a scientific graph?",
+    "answer": "When values span **multiple orders of magnitude** (e.g., planet distances from 0.4 to 30 AU, earthquake energy, flare X-ray flux, or exponential bacteria growth), a linear axis squashes small values invisible—a log scale steps evenly in ×10 powers!",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "logarithmic scale",
+      "log axis",
+      "orders of magnitude"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "exponential",
+      "Richter",
+      "X-ray"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0027",
+    "question": "How can a truncated y-axis mislead readers on a bar chart?",
+    "answer": "Bar height visually encodes ratio to zero; starting a bar chart y-axis at 95 instead of 0 exaggerates a tiny 2% change into looking 10× taller! Bar charts must almost always start at **zero** (line charts of temperature anomalies may frame relevant bounds clearly labeled).",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "truncated y-axis",
+      "misleading chart",
+      "zero baseline"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data literacy",
+      "integrity",
+      "bar chart"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0028",
+    "question": "What are error bars on a scientific graph?",
+    "answer": "Error bars draw vertical/horizontal whiskers around each plotted point showing measurement uncertainty, standard deviation, standard error, or a 95% confidence interval—always check the figure caption to see *which* definition is plotted!",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "error bars",
+      "uncertainty",
+      "confidence interval"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "standard error",
+      "reliability",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0029",
+    "question": "What is a heatmap visualization?",
+    "answer": "A heatmap arranges two variables along rows and columns, coloring each cell by value intensity—making complex correlations, global climate anomaly timelines ('warming stripes'), or seasonal peak patterns pop visually at a glance.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "heatmap",
+      "warming stripes",
+      "matrix"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "correlation",
+      "visualization",
+      "color scale"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0030",
+    "question": "Why should scientific charts use colorblind-safe palettes like Viridis or Cividis instead of rainbow ('jet')?",
+    "answer": "Classic rainbow palettes create fake visual brightness bands that fool human eyes *and* become unreadable to ~8% of men with red-green color vision deficiency. Perceptually uniform palettes (**Viridis, Plasma, Cividis**) stay honest in brightness and accessible to everyone.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "colorblind safe",
+      "viridis",
+      "rainbow jet myth"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "accessibility",
+      "perceptual uniformity",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0031",
+    "question": "What is a Hertzsprung–Russell (H–R) diagram an example of?",
+    "answer": "The H–R diagram is astronomy's iconic scientific **scatter plot** mapping star surface temperature (running *backward* hot→cool!) against intrinsic luminosity on log scales—revealing the main sequence, red giants, and white dwarfs instantly.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "hr diagram",
+      "scientific scatter plot",
+      "log scale"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "astronomy",
+      "temperature",
+      "luminosity"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0032",
+    "question": "What is a violin plot compared to a box plot?",
+    "answer": "A violin plot upgrades a standard box plot by adding smooth mirrored density curves along both sides—revealing *bimodal* (two-humped) data distributions that an ordinary box plot hides completely!",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "violin plot",
+      "bimodal",
+      "density"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "box plot",
+      "distribution",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0033",
+    "question": "What is a stacked area chart good for—and what is its weakness?",
+    "answer": "Stacked area charts show *both* total sum over time *and* changing component shares (e.g., total electricity split across coal, solar, wind, hydro). However, middle wedges float unevenly, making exact comparison of individual non-bottom layers tricky.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "stacked area chart",
+      "part to whole",
+      "time series"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "energy mix",
+      "visualization",
+      "limits"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0034",
+    "question": "What is a regression trendline (line of best fit)?",
+    "answer": "A trendline fits a mathematical curve (most commonly ordinary least-squares straight line `y = mx + b`) minimizing squared vertical distances to data points—summarizing average slope direction and enabling cautious short-range interpolation.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "line of best fit",
+      "trendline",
+      "least squares"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "regression",
+      "slope",
+      "scatter plot"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0035",
+    "question": "Why are 'dual-axis' (two separate y-axes) line charts risky?",
+    "answer": "By stretching or shifting the second vertical axis scale independently, almost *any two unrelated rising curves* can be made to overlap dramatically—easily implying fake causal ties unless clearly justified and carefully labeled.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "dual axis chart",
+      "misleading overlay",
+      "scales"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "correlation",
+      "data literacy",
+      "design"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0036",
+    "question": "What is a bubble chart?",
+    "answer": "A bubble chart extends a 2D scatter plot (`x` and `y`) to display a *third* quantitative variable encoded by marker **area** (remember: scale radius as `√value` so area stays honest, never radius directly!).",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "bubble chart",
+      "area scaling",
+      "three variables"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scatter plot",
+      "perception",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0037",
+    "question": "Why should circle sizes in bubble charts scale by *area* rather than *diameter/radius*?",
+    "answer": "If one data value is `4×` bigger and you double the radius, the circle area grows `π(2r)² = 4×`. If you instead quadruple the radius, area balloons **16×**—massively distorting visual honesty!",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "area vs radius",
+      "circle scaling",
+      "visualization error"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "bubble chart",
+      "geometry",
+      "perception"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0038",
+    "question": "What is a choropleth map?",
+    "answer": "A choropleth map shades defined geographic regions (countries, states, districts) by a statistical metric—and should almost always plot **rates/per-capita ratios** (e.g., cases per 100k) rather than raw totals, otherwise big populations dominate misleadingly!",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "choropleth map",
+      "per capita",
+      "rates not totals"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "GIS",
+      "mapping",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0039",
+    "question": "What is overplotting in dense scatter plots and how do you fix it?",
+    "answer": "When 50,000 dots pile atop each other, they fuse into one solid unreadable blob hiding true density. Solutions include partial transparency (`alpha`), smaller dots, jittering discrete stacks, or **2D hexbin/density heatmaps**.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "overplotting",
+      "alpha transparency",
+      "hexbin"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scatter plot",
+      "large data",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0040",
+    "question": "What makes a 'publication-grade' chart title and axis label?",
+    "answer": "State *what* is measured, *where/when*, and explicit **SI units** inside axes (e.g., `Atmospheric CO₂ (ppm)`), include source citation & baseline notes, clearly separate observations from projections, and state the main takeaway cleanly in the caption.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "good chart labels",
+      "units",
+      "axes",
+      "caption"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scientific writing",
+      "Data Studio",
+      "clarity"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0041",
+    "question": "What are Ed Hawkins' 'Warming Stripes'?",
+    "answer": "A minimalist climate graphic condensing over 170 years of annual global (or local country) temperature anomalies into vertical blue-to-red bands with zero axes or text—making long-term warming unmistakably intuitive for students and the public.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "warming stripes",
+      "ed hawkins",
+      "climate visual"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "temperature anomaly",
+      "communication",
+      "NOAA"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0042",
+    "question": "What is a residual plot used for in data analysis?",
+    "answer": "A residual plot graphs *errors* (`observed − predicted`) against `x` or fitted values. Randomly scattered flat noise around zero means your model fits well; a U-shaped curve or widening fan reveals missing nonlinear physics or uneven variance!",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "residual plot",
+      "observed minus predicted",
+      "regression check"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "heteroscedasticity",
+      "curve fit",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0043",
+    "question": "What is a Q-Q (quantile-quantile) plot?",
+    "answer": "A Q-Q plot compares your dataset's sorted values directly against theoretical bell-curve quantiles. Points hugging a straight 45° diagonal confirm approximate **normality**; curved S-tails expose heavy tails or skewness.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "qq plot",
+      "normality test",
+      "quantiles"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "normal distribution",
+      "statistics",
+      "diagnostics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0044",
+    "question": "What is a rolling (moving) average on a noisy chart?",
+    "answer": "A rolling average replaces each point with the mean of its surrounding window (e.g., 12-month or 30-year climate window), smoothing jagged short-term noise so underlying long-term direction jumps out clearly without erasing raw points behind it.",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "rolling average",
+      "moving average",
+      "smoothing"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "time series",
+      "noise",
+      "trend"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0045",
+    "question": "What is a 'spaghetti plot' in ensemble weather or climate charts?",
+    "answer": "Plotting dozens of individual forecast model trajectories simultaneously as thin overlapping colored lines—revealing where runs tightly agree (high confidence!) versus where tracks fan wildly apart (high uncertainty!).",
+    "category": "Data Science",
+    "subcategory": "Charts & Visualization",
+    "keywords": [
+      "spaghetti plot",
+      "ensemble spread",
+      "forecast"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "hurricanes",
+      "climate model",
+      "uncertainty"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0046",
+    "question": "What is the difference between mean, median, and mode?",
+    "answer": "*Mean*: arithmetic average (sum ÷ count). *Median*: exact middle value when sorted. *Mode*: most frequently occurring value. For symmetric bell curves they sit close; for skewed data or outliers, **median** tells a far truer typical story!",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "mean median mode",
+      "central tendency",
+      "skew"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "outliers",
+      "averages",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0047",
+    "question": "Why is median preferred over mean for salaries or house prices?",
+    "answer": "One single billionaire moving onto a street of 10 teachers sends the *mean* soaring into tens of millions—representing nobody accurately—while the *median* barely nudges, reflecting the typical resident honestly.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "median vs mean",
+      "outliers",
+      "skewed data"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "income",
+      "robust statistic",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0048",
+    "question": "What is a trimmed mean and why do labs sometimes use it?",
+    "answer": "A trimmed mean drops a fixed small percentage (e.g., top 5% and bottom 5%) of extreme measurements before averaging—combining the smoothness of a mean with protection against occasional sensor glitches.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "trimmed mean",
+      "robust average",
+      "outliers"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "sensor glitch",
+      "statistics",
+      "NIST"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0049",
+    "question": "What is a weighted average (weighted mean)?",
+    "answer": "When groups have unequal sizes or reliabilities (e.g., grades worth 70% exam + 30% lab, or global temperature grids smaller near poles), each value multiplies its importance weight before summing and dividing by total weights.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "weighted mean",
+      "cos latitude",
+      "grades"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "averaging",
+      "GIS",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0050",
+    "question": "What is Simpson's Paradox?",
+    "answer": "Simpson's Paradox happens when a clear trend appears inside *every separate subgroup* yet completely **reverses** once subgroups are pooled carelessly together—driven by unequal hidden sample sizes (confounding variables)!",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "simpsons paradox",
+      "confounding",
+      "subgroup reversal"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "statistics",
+      "data literacy",
+      "causation"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0051",
+    "question": "What is variance and standard deviation (σ / s)?",
+    "answer": "Variance measures average squared distance of points from the mean (`units²`). **Standard deviation** takes its square root to return to the *original data units*—telling you how tightly clustered (small SD) or wildly spread out (large SD) values are.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "standard deviation",
+      "variance",
+      "spread"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "bell curve",
+      "dispersion",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0052",
+    "question": "What is the Empirical Rule (68–95–99.7 rule) for a normal distribution?",
+    "answer": "In a clean symmetric bell curve: **~68%** of values fall within ±1 SD of the mean, **~95%** within ±2 SD, and **~99.7%** within ±3 SD—making values beyond 3 SD rare ~0.3% anomalies!",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "68 95 99.7 rule",
+      "empirical rule",
+      "normal distribution"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "standard deviation",
+      "z-score",
+      "bell curve"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0053",
+    "question": "What is the difference between *sample* standard deviation (`n−1`) and *population* standard deviation (`n`)?",
+    "answer": "When estimating spread from a limited *sample* rather than measuring every member in existence, dividing by **`n − 1`** (Bessel's correction) fixes the slight systematic underestimate caused by centering on the sample's own average.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "bessel correction",
+      "n minus 1",
+      "sample vs population"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "standard deviation",
+      "variance",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0054",
+    "question": "What is the Interquartile Range (IQR)?",
+    "answer": "IQR = `Q3 − Q1`, measuring the spread of the **middle 50%** of sorted data. Because it ignores the extreme top 25% and bottom 25%, IQR pairs with median as a rock-solid outlier-resistant measure of variability.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "iqr",
+      "interquartile range",
+      "q3 minus q1"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "box plot",
+      "robust spread",
+      "outliers"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0055",
+    "question": "What is a percentile (e.g., 90th percentile rainfall)?",
+    "answer": "The `p`-th percentile is the threshold below which `p%` of observations fall. A 90th-percentile heatwave means that day is hotter than 90% of historical days recorded for that location and season!",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "percentile",
+      "90th percentile",
+      "ranking"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "extremes",
+      "heatwave",
+      "distribution"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0056",
+    "question": "What is a z-score and how do scientists compare different units with it?",
+    "answer": "`z = (x − mean) / SD` expresses how many standard deviations a measurement sits above (+) or below (−) its baseline average—dimensionless so you can fairly compare a drought anomaly (`z = −2.4`) with a heatwave anomaly (`z = +3.1`).",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "z-score",
+      "standardized anomaly",
+      "standard deviations"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "units",
+      "comparison",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0057",
+    "question": "What is skewness (positive/right vs negative/left)?",
+    "answer": "*Right-skewed* (positive): a long tail stretches toward high values (e.g., meteoroid sizes, income), pushing `mean > median`. *Left-skewed* (negative): a long tail stretches toward low values (e.g., easy test scores), pulling `mean < median`.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "skewness",
+      "right vs left skew",
+      "tail"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "median",
+      "mean",
+      "distribution"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0058",
+    "question": "What is kurtosis in statistics?",
+    "answer": "Kurtosis measures tail heaviness / outlier frequency relative to a normal bell curve: high kurtosis (**heavy tails** like stock crashes or solar flare sizes) delivers extreme rare outliers far more often than standard Gaussian models assume!",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "kurtosis",
+      "heavy tails",
+      "outliers"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "extreme events",
+      "distribution",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0059",
+    "question": "What is a bimodal distribution?",
+    "answer": "A distribution showing **two distinct peaks** instead of one—often hinting your combined dataset quietly mixes two separate populations (e.g., daytime vs nighttime temperatures, or high-mass vs low-mass stars) that should be analyzed separately!",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "bimodal distribution",
+      "two peaks",
+      "mixed populations"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "histogram",
+      "clusters",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0060",
+    "question": "What is the difference between standard deviation (SD) and standard error of the mean (SEM)?",
+    "answer": "**SD** describes how widely *individual measurements* scatter around the mean (stays steady as you sample more). **SEM** (`SD / √n`) describes how precisely your *estimated sample mean* pins down the true population mean (shrinks tighter with more samples!).",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "sd vs sem",
+      "standard error",
+      "sample size"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "error bars",
+      "precision",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0061",
+    "question": "What is the Central Limit Theorem (CLT)?",
+    "answer": "Even if individual raw measurements look weirdly skewed or flat, the distribution of averages (`means`) taken from repeated sufficiently large random samples (`n ≳ 30`) approaches a smooth **normal bell curve**—powering confidence intervals and p-values!",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "central limit theorem",
+      "clt",
+      "sampling distribution"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "bell curve",
+      "inference",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0062",
+    "question": "What is a 95% confidence interval—and what is its common misinterpretation?",
+    "answer": "A 95% CI means: *if you repeated this exact experiment infinitely, 95% of computed intervals would capture the true parameter*. It does **not** mean a single specific fixed coin has a 95% probability of jumping around inside it; practically, narrower CIs mean higher precision.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "95 confidence interval",
+      "precision",
+      "error bars"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "statistics",
+      "uncertainty",
+      "p-value"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0063",
+    "question": "What is the range of a dataset and why is it fragile?",
+    "answer": "Range = `maximum − minimum`. It is quick to compute yet extremely sensitive to a *single bad typo or outlier*—turning a clean cluster `[10, 11, 12]` into range `990` if one reading accidentally logs `1000`.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "range",
+      "max minus min",
+      "outlier sensitive"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "dispersion",
+      "IQR",
+      "SD"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0064",
+    "question": "What is a coefficient of variation (CV)?",
+    "answer": "`CV = (SD / mean) × 100%` expresses relative spread as a unitless percentage—useful for comparing variability between totally different scales (e.g., annual variability of rainfall in deserts vs rainforests).",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "coefficient of variation",
+      "cv",
+      "relative spread"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "percentage",
+      "comparison",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0065",
+    "question": "What is a frequency table?",
+    "answer": "A frequency table tallies counts and relative percentages of observations falling inside each category or numerical bin—the direct building block behind histograms, bar charts, and chi-square tests.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "frequency table",
+      "counts",
+      "bins"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "histogram",
+      "categorical",
+      "summary"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0066",
+    "question": "What is cumulative frequency?",
+    "answer": "A running sum adding each category or bin's count to all preceding bins up to 100%—making it effortless to read off medians, quartiles, and 'percentage of storms weaker than X' directly.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "cumulative frequency",
+      "running total",
+      "ogive"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "percentiles",
+      "median",
+      "distribution"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0067",
+    "question": "Why should you *always* inspect Anscombe's Quartet before trusting summary numbers alone?",
+    "answer": "Statistician Francis Anscombe constructed **four completely different scatter plots** (smooth line, curved arc, sharp outlier, vertical cluster) that all share nearly *identical* mean, variance, correlation (`r = 0.816`), and regression line! Always **plot your data visually first**.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "anscombes quartet",
+      "plot your data",
+      "summary trap"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "visualization",
+      "correlation",
+      "outlier"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0068",
+    "question": "What is the geometric mean and when does science prefer it?",
+    "answer": "Multiplying `n` positive values and taking the `n`-th root (`(x₁·x₂…xₙ)^(1/n)`) gives the geometric mean—ideal for *multiplicative rates*, growth factors, ratios, and exponential scales where arithmetic means skew artificially high.",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "geometric mean",
+      "growth rates",
+      "ratios"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "average",
+      "logarithm",
+      "compound"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0069",
+    "question": "What is the harmonic mean (used for average speeds)?",
+    "answer": "If you drive 100 km at 50 km/h and back 100 km at 100 km/h, your true average speed is **66.7 km/h** (harmonic mean `2ab/(a+b)`), NOT 75 km/h—because you spent *twice as long* going slow!",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "harmonic mean",
+      "average speed",
+      "rates"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "physics",
+      "math",
+      "ratios"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0070",
+    "question": "What is degrees of freedom (`df`) in statistics?",
+    "answer": "Degrees of freedom count how many values remain free to vary independently once sample constraints (like computing the sample mean) are fixed—e.g., if 5 numbers average 10, picking 4 freely forces the 5th (`df = n − 1 = 4`).",
+    "category": "Data Science",
+    "subcategory": "Descriptive Statistics",
+    "keywords": [
+      "degrees of freedom",
+      "df",
+      "n minus 1"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "t-test",
+      "variance",
+      "chi-square"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0071",
+    "question": "What does correlation measure (Pearson's `r`)?",
+    "answer": "Pearson's `r` measures the strength and direction of a **straight-line (linear)** relationship between two numeric variables from **−1** (perfect negative slope), through **0** (no linear tie), to **+1** (perfect positive upward slope).",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "pearson correlation",
+      "r value",
+      "-1 to +1"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "linear relationship",
+      "scatter plot",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0072",
+    "question": "Why does 'correlation does not imply causation' matter so much?",
+    "answer": "Two metrics can march together strictly by **coincidence** (spurious correlation), **reverse direction**, or a hidden **third confounding variable** (ice-cream sales and drownings both peak because *summer heat* drives both!). Controlled experiments or physical mechanisms prove causation.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "correlation vs causation",
+      "confounding variable",
+      "spurious"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ice cream drowning",
+      "statistics",
+      "logic"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0073",
+    "question": "Can two variables have `r = 0` correlation yet still obey a crisp physical equation?",
+    "answer": "YES! A symmetric **U-shaped parabola** (`y = x²` centered around zero) has Pearson `r = 0` even though `y` is 100% determined by `x`—because Pearson *only* detects straight-line tilts! Always visualize your scatter plot.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "r equals 0 nonlinear",
+      "parabola",
+      "pearson limit"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Spearman",
+      "scatter plot",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0074",
+    "question": "What is Spearman's rank correlation (`ρ`) compared to Pearson's `r`?",
+    "answer": "Spearman replaces raw numbers with sorted *ranks* first—detecting any smooth monotonic trend (even curved exponentials or skewed outliers) cleanly without requiring straight-line geometry or bell-curve distributions.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "spearman vs pearson",
+      "rank correlation",
+      "monotonic"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "outliers",
+      "nonparametric",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0075",
+    "question": "What does `R²` (coefficient of determination) tell you in regression?",
+    "answer": "`R²` (0 to 1, or 0%–100%) estimates the fraction of variation in your outcome variable `y` captured by your fitted model—e.g., `R² = 0.85` means 85% of variance aligns with the line while 15% remains unexplained noise or unmodeled factors.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "r squared",
+      "coefficient of determination",
+      "variance explained"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "regression",
+      "goodness of fit",
+      "model"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0076",
+    "question": "What is the danger of *extrapolating* a regression line far beyond your measured data?",
+    "answer": "Inside your observed range (*interpolation*), trendlines often hold well. Projecting straight lines blindly decades forward (*extrapolation*) ignores physical ceilings, tipping points, or curvature—leading to absurd claims (like negative mass or infinite speed!).",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "extrapolation vs interpolation",
+      "regression danger",
+      "limits"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "prediction",
+      "modeling",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0077",
+    "question": "What is a p-value in scientific hypothesis testing?",
+    "answer": "A p-value asks: *assuming the null hypothesis (no real effect) were true, how likely is seeing a result at least this extreme by pure chance alone?* Small p (`< 0.05`) signals unusual surprise—it does **not** measure effect size or prove 95% truth!",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "p-value",
+      "null hypothesis",
+      "0.05"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "statistical significance",
+      "chance",
+      "inference"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0078",
+    "question": "What is the difference between statistical significance and practical (scientific) significance?",
+    "answer": "With a giant sample of 1 million people, a tiny meaningless `0.02 °C` or `0.1 mm` difference can yield `p < 0.0001` (*statistically significant*) yet matter zero in reality (*practically insignificant*). Always inspect **effect size** and confidence intervals alongside p-values!",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "statistical vs practical significance",
+      "effect size",
+      "large sample"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "p-value",
+      "science",
+      "honesty"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0079",
+    "question": "What is p-hacking (data dredging)?",
+    "answer": "Testing 20 random hypotheses quietly and reporting *only* the one lucky `p < 0.05` coincidence guarantees fake 'discoveries' purely from random noise (1 in 20 false positives by chance!). Pre-registering hypotheses and applying multiple-testing corrections prevents it.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "p-hacking",
+      "multiple testing",
+      "false positive"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "reproducibility",
+      "Bonferroni",
+      "ethics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0080",
+    "question": "What are Type I (false positive) and Type II (false negative) errors?",
+    "answer": "*Type I (`α`)*: crying wolf—claiming a real effect exists when it's actually just noise (false alarm). *Type II (`β`)*: missing a genuine effect that truly exists—often due to too tiny a sample size (*low statistical power*).",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "type i vs type ii error",
+      "false positive",
+      "false negative"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "statistical power",
+      "alpha beta",
+      "testing"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0081",
+    "question": "What is a confounding variable?",
+    "answer": "An unmeasured outside factor linked to *both* predictor `x` and outcome `y` that creates a misleading illusion of direct connection—like altitude affecting both air temperature and atmospheric pressure.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "confounding variable",
+      "third variable",
+      "causation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "experiment",
+      "control",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0082",
+    "question": "What is a spurious correlation?",
+    "answer": "Two totally unrelated series tracking together strictly by blind chance or shared upward drift over time (e.g., global cheese consumption correlating with engineering doctorates)—highlighting why domain physics must back up statistics!",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "spurious correlation",
+      "coincidence",
+      "shared trend"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "causation",
+      "time series",
+      "data literacy"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0083",
+    "question": "What is linear regression vs multiple regression?",
+    "answer": "*Simple linear regression* predicts `y` from **one** feature (`y = mx + b`). *Multiple regression* models `y` from **several simultaneous features** (`CO₂, solar output, aerosols, ENSO`) to isolate each factor's independent partial contribution.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "multiple regression",
+      "partial effect",
+      "predictors"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "linear model",
+      "climate attribution",
+      "Data Studio"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0084",
+    "question": "What is multicollinearity in multiple regression?",
+    "answer": "When two input predictors correlate tightly with *each other* (e.g., height in cm and height in inches), regression struggles to split credit cleanly—blowing up coefficient uncertainty and flipping signs unpredictably.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "multicollinearity",
+      "vif",
+      "correlated predictors"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "regression",
+      "stability",
+      "modeling"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0085",
+    "question": "What is overfitting vs underfitting when fitting curves?",
+    "answer": "*Underfitting*: model is too rigid (straight line through curved orbit), missing genuine pattern. *Overfitting*: wiggly high-degree curve chases every random noise bump—scoring 100% on old data yet failing horribly on fresh predictions!",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "overfitting vs underfitting",
+      "bias variance",
+      "polynomial"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "curve fit",
+      "generalization",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0086",
+    "question": "What is a 'null hypothesis' (`H₀`) vs 'alternative hypothesis' (`H₁`)?",
+    "answer": "`H₀` represents the baseline skeptical status quo ('zero difference / no real relationship'). `H₁` proposes the specific effect you are testing. Scientists collect evidence to test whether data convincingly *rejects* `H₀`.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "null hypothesis",
+      "alternative hypothesis",
+      "h0 h1"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "hypothesis test",
+      "p-value",
+      "method"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0087",
+    "question": "What is a t-test used for?",
+    "answer": "Student's t-test compares whether the means of **two groups** (e.g., control vs fertilized plants, or morning vs evening temperatures) differ more than expected from ordinary random sampling scatter.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "t-test",
+      "compare two means",
+      "groups"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "p-value",
+      "ANOVA",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0088",
+    "question": "When do you use ANOVA instead of running many separate t-tests?",
+    "answer": "When comparing means across **three or more groups** simultaneously, ANOVA checks whether *at least one* group stands out—avoiding inflated false-positive rates caused by juggling multiple pairwise t-tests.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "anova",
+      "three groups",
+      "f-test"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "t-test",
+      "multiple testing",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0089",
+    "question": "What is a chi-square (`χ²`) test used for?",
+    "answer": "Chi-square evaluates *categorical count tables*—checking whether observed group proportions (e.g., eye colors, asteroid types by zone) match expected independence ratios or deviate beyond random chance.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "chi-square test",
+      "categorical counts",
+      "contingency"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "expected vs observed",
+      "statistics",
+      "inference"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0090",
+    "question": "What is 'statistical power' in designing an experiment?",
+    "answer": "Power (`1 − β`, commonly targeted at 80%+) is your study's probability of successfully detecting a genuine effect of meaningful size *if it truly exists*—improved by larger sample sizes, cleaner instruments, or less noise.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "statistical power",
+      "sample size",
+      "type ii"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "experiment design",
+      "sensitivity",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0091",
+    "question": "What is *regression to the mean*?",
+    "answer": "If an athlete or weather station logs an extraordinarily extreme score (e.g., hottest freak day on record), the very next reading naturally drifts closer back toward average by plain randomness—without necessarily proving any new intervention worked!",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "regression to the mean",
+      "extreme follow-up",
+      "randomness"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "bias",
+      "statistics",
+      "experiments"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0092",
+    "question": "What is cross-correlation (lag correlation) in time series?",
+    "answer": "Lag correlation shifts one time series slightly ahead or behind another to detect **delayed physical responses**—like measuring how many hours after a southward CME (`Bz`) arrives that geomagnetic `Kp` peaks!",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "lag correlation",
+      "cross-correlation",
+      "time delay"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "space weather",
+      "climate",
+      "time series"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0093",
+    "question": "What is detrending and deseasonalizing a time series?",
+    "answer": "Removing repeating annual swings (like Earth's plant breathing zigzag on Mauna Loa CO₂) or long-term linear slope lets researchers spot subtle sudden anomalies, solar cycles, or El Niño pulses underneath cleanly.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "deseasonalize",
+      "detrend",
+      "seasonal adjustment"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Keeling curve",
+      "anomaly",
+      "time series"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0094",
+    "question": "What is a randomized controlled trial (RCT)?",
+    "answer": "Assigning subjects randomly to treatment vs placebo/control groups (often *double-blind* so neither subject nor measurer knows who got which) cancels out hidden confounders and bias—serving as the gold standard for proving causation.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "randomized controlled trial",
+      "rct",
+      "double blind"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "placebo",
+      "causation",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0095",
+    "question": "What is a 'meta-analysis'?",
+    "answer": "A meta-analysis combines quantitative results mathematically across dozens of independent published studies on the same question—increasing total sample power dramatically and checking whether small single studies agree overall.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "meta-analysis",
+      "systematic review",
+      "pooled studies"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "evidence",
+      "reproducibility",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0096",
+    "question": "What is Bayesian reasoning in plain English?",
+    "answer": "Bayesian thinking updates an honest starting belief (*prior probability*) rationally using the strength of *new measured evidence* (likelihood) to produce an updated belief (*posterior probability*)—naturally handling rare-disease false positives!",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "bayes theorem",
+      "prior posterior",
+      "evidence update"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "probability",
+      "rare event",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0097",
+    "question": "What is the base-rate fallacy?",
+    "answer": "Forgetting how rare a condition is overall! Even a 99% accurate test run on a 1-in-1,000 rare event produces ~10 false alarms for every 1 genuine hit—a classic probability trap solved cleanly by Bayes' theorem.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "base rate fallacy",
+      "false positive",
+      "rare disease"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Bayes theorem",
+      "probability",
+      "test accuracy"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0098",
+    "question": "What is bootstrap resampling?",
+    "answer": "With modern computers, scientists draw thousands of repeated random samples *with replacement* directly from their own dataset to estimate honest confidence intervals and standard errors—without assuming a tidy bell curve!",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "bootstrap resampling",
+      "with replacement",
+      "confidence interval"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "computation",
+      "nonparametric",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0099",
+    "question": "What is a 'false discovery rate' (FDR) correction?",
+    "answer": "In astronomy or genomics testing 10,000 stars/genes simultaneously, Benjamini–Hochberg FDR limits the expected share of fluke false hits among published discoveries—less harsh than Bonferroni while keeping science rigorous.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "false discovery rate",
+      "fdr",
+      "multiple testing"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "genomics",
+      "astronomy",
+      "p-value"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0100",
+    "question": "What is 'reproducibility crisis' and how do scientists address it?",
+    "answer": "Many published findings failed independent replication due to tiny samples, p-hacking, missing code/data, and publication bias. Modern fixes include open datasets, shared analysis notebooks, pre-registration, negative-result publishing, and transparent uncertainty.",
+    "category": "Data Science",
+    "subcategory": "Correlation & Regression",
+    "keywords": [
+      "reproducibility crisis",
+      "open data",
+      "pre-registration"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "peer review",
+      "science integrity",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST Engineering Statistics",
+        "url": "https://www.itl.nist.gov/div898/handbook/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0101",
+    "question": "Why did mixing metric and imperial units destroy NASA's Mars Climate Orbiter in 1999?",
+    "answer": "One contractor software module outputted thruster impulse in *pound-force seconds* while NASA's navigation software expected SI *newton-seconds* (a factor of 4.45× error!). The probe plunged too low into Mars's atmosphere and burned up—a textbook lesson in explicit unit metadata!",
+    "category": "Data Science",
+    "subcategory": "Trends & Units",
+    "keywords": [
+      "mars climate orbiter",
+      "unit error",
+      "newton pound"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "SI units",
+      "metadata",
+      "engineering"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0102",
+    "question": "What is the difference between a linear trend, an exponential trend, and a logarithmic trend?",
+    "answer": "*Linear*: adds a constant amount per step (`+5/yr`, straight line). *Exponential*: multiplies by a constant factor (`×1.05/yr`, compounding curve). *Logarithmic*: climbs rapidly early then flattens slowly (`log x`, diminishing returns).",
+    "category": "Data Science",
+    "subcategory": "Trends & Units",
+    "keywords": [
+      "linear exponential logarithmic",
+      "trend shapes",
+      "growth"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "curves",
+      "modeling",
+      "Data Studio"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0103",
+    "question": "What is 'percent change' versus 'percentage-point change'?",
+    "answer": "If approval rises from **10% to 15%**, that is a **+5 percentage-point** rise, NOT a +5% rise—relative percent change is `(15 − 10)/10 = +50%`! Confusing the two routinely misleads science and news reports.",
+    "category": "Data Science",
+    "subcategory": "Trends & Units",
+    "keywords": [
+      "percent vs percentage point",
+      "relative change",
+      "data literacy"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "percentages",
+      "reporting",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0104",
+    "question": "What is dimensional analysis and how does it catch physics/data errors immediately?",
+    "answer": "Tracking units algebraically (`m/s × s = m`, `kg·m/s² = N`) verifies equations before plugging numbers in! If your final result comes out in `seconds²` when you asked for `velocity (m/s)`, the formula is guaranteed wrong.",
+    "category": "Data Science",
+    "subcategory": "Trends & Units",
+    "keywords": [
+      "dimensional analysis",
+      "unit check",
+      "equation validation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "SI units",
+      "physics",
+      "error detection"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0105",
+    "question": "Why must temperature *differences* (e.g. +1.5 °C warming) convert differently than absolute temperatures?",
+    "answer": "A **1 °C step equals exactly 1 K step** (never add 273.15 to a warming delta!). In Fahrenheit, a +1.5 °C warming delta equals `1.5 × 9/5 = +2.7 °F` (never add 32 to a change!).",
+    "category": "Data Science",
+    "subcategory": "Trends & Units",
+    "keywords": [
+      "temperature delta conversion",
+      "celsius kelvin fahrenheit",
+      "anomaly"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "climate",
+      "units",
+      "mistakes"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0106",
+    "question": "What is the rule of 70 (doubling time) for exponential growth?",
+    "answer": "Divide `70` by the annual percentage growth rate to estimate doubling time quickly: e.g., at **2% per year**, a quantity doubles roughly every **35 years** (`70 / 2`); at 7%/yr, every ~10 years!",
+    "category": "Data Science",
+    "subcategory": "Trends & Units",
+    "keywords": [
+      "doubling time",
+      "rule of 70",
+      "exponential growth"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "growth rate",
+      "solar adoption",
+      "compound"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0107",
+    "question": "What is the difference between `ppm`, `ppb`, and `%` when reporting atmospheric gases?",
+    "answer": "`1% = 10,000 ppm` (parts per million). `1 ppm = 1,000 ppb` (parts per billion). Thus ~425 ppm CO₂ equals **0.0425%** of dry air, and ~1,930 ppb methane equals ~1.93 ppm—still radiatively powerful despite tiny mole fractions!",
+    "category": "Data Science",
+    "subcategory": "Trends & Units",
+    "keywords": [
+      "ppm ppb percent",
+      "concentration units",
+      "atmospheric gas"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "CO2",
+      "methane",
+      "units"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0108",
+    "question": "What is scientific notation and why does science rely on it?",
+    "answer": "Writing very tiny or colossal values as `a × 10^n` (e.g., speed of light `3.00 × 10⁸ m/s`, Planck constant `6.626 × 10⁻³⁴ J·s`) removes error-prone zero counting and displays **significant figures** unambiguously!",
+    "category": "Data Science",
+    "subcategory": "Trends & Units",
+    "keywords": [
+      "scientific notation",
+      "powers of ten",
+      "significant figures"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "orders of magnitude",
+      "units",
+      "math"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0109",
+    "question": "What is a 'seasonality' component in a trend chart?",
+    "answer": "Repeating predictable calendar cycles (winter heating spikes, summer Arctic ice retreats, northern hemisphere leaf-out CO₂ dips) that oscillate yearly atop any longer multi-decade upward or downward secular trend.",
+    "category": "Data Science",
+    "subcategory": "Trends & Units",
+    "keywords": [
+      "seasonality",
+      "secular trend",
+      "decomposition"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "time series",
+      "Keeling curve",
+      "cycles"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0110",
+    "question": "What is an 'inflection point' on a growth curve?",
+    "answer": "The point where a curve switches curvature from accelerating upward (concave up) to slowing growth toward a plateau (concave down)—key in logistic S-curves tracking technology adoption or epidemics.",
+    "category": "Data Science",
+    "subcategory": "Trends & Units",
+    "keywords": [
+      "inflection point",
+      "s-curve",
+      "logistic growth"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "plateau",
+      "acceleration",
+      "calculus"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0111",
+    "question": "What is a CSV (Comma-Separated Values) file?",
+    "answer": "CSV is a universal plain-text tabular format where each line is one row and commas separate column values (with a header row naming fields & units). Every spreadsheet, Python/R script, and COSMOS Data Studio reads CSV cleanly!",
+    "category": "Data Science",
+    "subcategory": "CSV & Data Files",
+    "keywords": [
+      "csv format",
+      "plain text table",
+      "headers"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Data Studio",
+      "spreadsheets",
+      "export"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0112",
+    "question": "What character encoding should you always save CSV files in to avoid garbled symbols like `Â°C`?",
+    "answer": "Always use **UTF-8** encoding! Legacy Windows/Latin-1 encodings corrupt degree signs (`°`), Greek letters (`μ, σ, Δ`), subscripts (`CO₂`), and international city names into gibberish mojibake.",
+    "category": "Data Science",
+    "subcategory": "CSV & Data Files",
+    "keywords": [
+      "utf-8 csv",
+      "encoding",
+      "garbled degree sign"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data hygiene",
+      "units",
+      "international"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0113",
+    "question": "What is CSV formula injection and how do safe apps prevent it?",
+    "answer": "When spreadsheet cells start with `=`, `+`, `-`, or `@`, Excel/Sheets may evaluate untrusted text as executable formulas! Safe CSV exporters sanitize or neutralize dangerous prefixes cleanly so exported scientific reports stay safe.",
+    "category": "Data Science",
+    "subcategory": "CSV & Data Files",
+    "keywords": [
+      "csv injection",
+      "spreadsheet security",
+      "sanitization"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Data Studio",
+      "export",
+      "security"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0114",
+    "question": "Why should raw source CSV files never be overwritten directly during analysis?",
+    "answer": "Always keep the original downloaded raw dataset **immutable (read-only)** and run reproducible cleaning scripts to save a separate `processed/` file—ensuring you can always retrace mistakes and verify original observations.",
+    "category": "Data Science",
+    "subcategory": "CSV & Data Files",
+    "keywords": [
+      "immutable raw data",
+      "processed folder",
+      "workflow"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "reproducibility",
+      "data hygiene",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0115",
+    "question": "What is 'tidy data' structure (Hadley Wickham)?",
+    "answer": "Tidy tables follow three clean rules: (1) each **variable** forms one column, (2) each **observation** forms one row, and (3) each **value** sits in one single cell—avoiding merged spreadsheet headers and mixed text+units inside numeric cells!",
+    "category": "Data Science",
+    "subcategory": "CSV & Data Files",
+    "keywords": [
+      "tidy data",
+      "one row per observation",
+      "columns"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "CSV",
+      "data cleaning",
+      "analysis"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0116",
+    "question": "Why shouldn't you type units like `'23.5 °C'` inside numeric CSV cells?",
+    "answer": "Putting text `' °C'` inside every data cell converts numbers into *strings*, breaking math, averages, sorting (`'9' > '100'`), and charts! Put units once inside the column header (`temperature_c`) and keep cells purely numeric (`23.5`).",
+    "category": "Data Science",
+    "subcategory": "CSV & Data Files",
+    "keywords": [
+      "units in header",
+      "numeric csv cells",
+      "sorting bug"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "tidy data",
+      "spreadsheets",
+      "Data Studio"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0117",
+    "question": "What is the difference between wide format and long (tidy) format tables?",
+    "answer": "*Wide* format spreads years across dozens of columns (`1990, 1991, 1992...`). *Long* format stacks rows (`year, value`)—vastly easier to filter, group, merge, and feed into visualization libraries and Data Studio!",
+    "category": "Data Science",
+    "subcategory": "CSV & Data Files",
+    "keywords": [
+      "wide vs long data",
+      "reshape",
+      "tidy"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "CSV",
+      "plotting",
+      "database"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0118",
+    "question": "What are Parquet and Feather files compared to CSV?",
+    "answer": "Parquet is a modern compressed *columnar binary* format storing data types strictly (integers, timestamps, floats) and reading 10–50× faster with 5–10× smaller disk footprint than plain CSV for large scientific archives.",
+    "category": "Data Science",
+    "subcategory": "CSV & Data Files",
+    "keywords": [
+      "parquet",
+      "columnar format",
+      "fast csv alternative"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "big data",
+      "Data Science",
+      "types"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0119",
+    "question": "How can a European semicolon CSV (`;`) with decimal commas (`3,14`) break naive parsers?",
+    "answer": "Many European locales use `,` as the decimal point and `;` as the column delimiter—turning `3,14` into two columns `3` and `14` unless the parser explicitly specifies delimiter and decimal locale!",
+    "category": "Data Science",
+    "subcategory": "CSV & Data Files",
+    "keywords": [
+      "european csv",
+      "semicolon delimiter",
+      "decimal comma"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "parsing",
+      "localization",
+      "data bugs"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0120",
+    "question": "What is a delimiter-safe way to quote text containing commas inside CSV?",
+    "answer": "Standard RFC 4180 CSV wraps any field containing commas, newlines, or quotes inside double quotes—e.g. `\"Mumbai, India\",28.4`—and escapes literal inner quotes by doubling them (`\"\"`).",
+    "category": "Data Science",
+    "subcategory": "CSV & Data Files",
+    "keywords": [
+      "rfc 4180",
+      "quoted csv",
+      "commas in text"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "parsing",
+      "data integrity",
+      "format"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0121",
+    "question": "What are the core dimensions of scientific data quality?",
+    "answer": "Key dimensions include **accuracy** (closeness to true value), **completeness** (few missing gaps), **consistency** (uniform units/schemas), **timeliness** (up to date), **validity** (physically possible ranges), and **traceability** (known source).",
+    "category": "Data Science",
+    "subcategory": "Data Quality",
+    "keywords": [
+      "data quality dimensions",
+      "accuracy completeness",
+      "validity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Data Studio",
+      "governance",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0122",
+    "question": "How should you handle missing values (`NaN`, `null`, `-999`)—never just replace everything with `0`?",
+    "answer": "Replacing missing rainfall or temperature with `0` invents fake freezing days or fake dry years! Depending on cause, either exclude nulls cleanly, flag/interpolate short gaps transparently, or use statistical multiple imputation—always documenting what you did.",
+    "category": "Data Science",
+    "subcategory": "Data Quality",
+    "keywords": [
+      "missing data",
+      "do not fill zero",
+      "imputation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "null",
+      "-999",
+      "data cleaning"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0123",
+    "question": "What is the difference between MCAR, MAR, and MNAR missing data?",
+    "answer": "*MCAR* (random outage). *MAR* (depends on another observed variable, e.g., coastal buoys skip stormy readings recorded by wind sensor). *MNAR* (depends on the missing value itself—e.g., sensor maxed out and failed right during peak heat!).",
+    "category": "Data Science",
+    "subcategory": "Data Quality",
+    "keywords": [
+      "mcar mar mnar",
+      "missingness",
+      "bias"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "statistics",
+      "data quality",
+      "imputation"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0124",
+    "question": "Why is duplicate record detection essential before analyzing merged datasets?",
+    "answer": "Double-counting identical earthquake events, patient rows, or sensor pings biases counts, artificially shrinks error bars, and inflates totals—requiring unique keys (ID + timestamp) and deduplication audits before plotting.",
+    "category": "Data Science",
+    "subcategory": "Data Quality",
+    "keywords": [
+      "deduplication",
+      "duplicate rows",
+      "primary key"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data cleaning",
+      "integrity",
+      "database"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0125",
+    "question": "What is 'range validation' (sanity checking) for sensor datasets?",
+    "answer": "Automated checks flag physically impossible numbers instantly: e.g., relative humidity `> 100%` or `< 0%`, latitude outside `[-90, 90]`, negative Kelvin temperature, or future birth dates—catching corrupted transmissions before publication.",
+    "category": "Data Science",
+    "subcategory": "Data Quality",
+    "keywords": [
+      "range validation",
+      "sanity check",
+      "impossible values"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data cleaning",
+      "units",
+      "sensors"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0126",
+    "question": "What is instrument drift and calibration?",
+    "answer": "Over months, aging thermometers, solar radiometers, or CO₂ sensors gradually shift upward or downward away from true values (*drift*). Regular comparison against certified physical reference standards (**calibration**) corrects drift cleanly.",
+    "category": "Data Science",
+    "subcategory": "Data Quality",
+    "keywords": [
+      "instrument drift",
+      "calibration",
+      "reference standard"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "accuracy",
+      "NIST",
+      "sensors"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0127",
+    "question": "What is the difference between homogenization and fabrication in historical climate records?",
+    "answer": "*Homogenization* transparently corrects documented artificial step-jumps (e.g., when a weather station moves from a windy rooftop to an airport, or switches mercury thermometer to electronic sensor). Adjustments are archived openly alongside raw untouched records!",
+    "category": "Data Science",
+    "subcategory": "Data Quality",
+    "keywords": [
+      "homogenization",
+      "weather station move",
+      "raw vs adjusted"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "NOAA",
+      "climate records",
+      "transparency"
+    ],
+    "source": [
+      {
+        "name": "NOAA NCEI",
+        "url": "https://www.ncei.noaa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0128",
+    "question": "Why is version control (like Git + data checksums/SHA-256) vital for research datasets?",
+    "answer": "SHA-256 hashes verify instantly whether a single byte changed accidentally or maliciously in transit, while semantic dataset versioning (`v1.0.0`) lets papers cite the exact snapshot used to generate every published chart.",
+    "category": "Data Science",
+    "subcategory": "Data Quality",
+    "keywords": [
+      "sha-256 checksum",
+      "dataset version",
+      "integrity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "provenance",
+      "reproducibility",
+      "Git"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0129",
+    "question": "What is 'data leakage' in machine learning and forecasting?",
+    "answer": "Accidentally feeding future information or test-set target clues into training features (e.g., normalizing across the *entire* dataset before splitting train/test!) produces fake dazzling accuracy that collapses completely on real unseen future events.",
+    "category": "Data Science",
+    "subcategory": "Data Quality",
+    "keywords": [
+      "data leakage",
+      "train test split",
+      "forecasting"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "overfitting",
+      "ML",
+      "validation"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0130",
+    "question": "What is a 'unit test' for a scientific data pipeline?",
+    "answer": "Small automated checks verifying core math on known toy cases (e.g., known triangle area, `0 °C === 273.15 K`, empty CSV handling, `-999 -> null`) so code edits never introduce silent wrong answers!",
+    "category": "Data Science",
+    "subcategory": "Data Quality",
+    "keywords": [
+      "data pipeline testing",
+      "unit test",
+      "verification"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "software science",
+      "reproducibility",
+      "integrity"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0131",
+    "question": "What is an outlier in a dataset?",
+    "answer": "An outlier is an observation sitting unusually far outside the main cluster of values—either a **data error** (typo, broken sensor, unit glitch) OR a **genuine rare extreme discovery** (record hurricane, supernova, Carrington flare!).",
+    "category": "Data Science",
+    "subcategory": "Outliers",
+    "keywords": [
+      "outlier definition",
+      "error vs rare event",
+      "anomaly"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "IQR",
+      "z-score",
+      "discovery"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0132",
+    "question": "How do you detect outliers objectively using the IQR rule (Tukey fences)?",
+    "answer": "Compute `IQR = Q3 − Q1`. Flag mild outliers below `Q1 − 1.5 × IQR` or above `Q3 + 1.5 × IQR`, and extreme outliers beyond `±3 × IQR`—resistant to extreme skew unlike plain SD.",
+    "category": "Data Science",
+    "subcategory": "Outliers",
+    "keywords": [
+      "tukey fence",
+      "1.5 iqr",
+      "outlier detection"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "box plot",
+      "quartiles",
+      "robust"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0133",
+    "question": "How does the z-score / Modified z-score flag outliers?",
+    "answer": "Classical z-score flags points beyond `|z| > 3` on bell curves. Because extreme outliers inflate mean and SD, the **Modified z-score** swaps in *median* and **MAD** (Median Absolute Deviation) for far cleaner detection!",
+    "category": "Data Science",
+    "subcategory": "Outliers",
+    "keywords": [
+      "modified z-score",
+      "mad",
+      "outlier"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "robust statistics",
+      "z-score",
+      "anomaly"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0134",
+    "question": "Should you *automatically delete* every outlier you spot?",
+    "answer": "NO! Never silently throw away outliers! First investigate root cause: fix/remove verified typos or broken sensor pings openly; **keep** genuine extreme natural events (like ozone hole drops that satellites first dismissed as 'bad outliers'!).",
+    "category": "Data Science",
+    "subcategory": "Outliers",
+    "keywords": [
+      "never auto delete outliers",
+      "ozone hole lesson",
+      "investigation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scientific integrity",
+      "ethics",
+      "anomaly"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0135",
+    "question": "How did dismissing 'outliers' almost delay discovering the Antarctic ozone hole?",
+    "answer": "In the early 1980s, NASA's TOMS satellite software automatically flagged ultra-low ozone readings over Antarctica as faulty sensor spikes and excluded them—until British ground stations proved the dramatic ozone hole was alarmingly real!",
+    "category": "Data Science",
+    "subcategory": "Outliers",
+    "keywords": [
+      "ozone hole outlier bug",
+      "toms satellite",
+      "lesson"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data quality",
+      "discovery",
+      "science history"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0136",
+    "question": "What is Winsorization?",
+    "answer": "Instead of deleting extreme values entirely, Winsorization gently caps extreme tails at specified percentiles (e.g., 1st and 99th) to prevent runaway influence on averages while preserving sample size transparently.",
+    "category": "Data Science",
+    "subcategory": "Outliers",
+    "keywords": [
+      "winsorization",
+      "capping outliers",
+      "percentile"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "robust statistics",
+      "data cleaning",
+      "bias"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0137",
+    "question": "What is a 'leverage point' vs an 'influential point' in regression?",
+    "answer": "A *leverage point* sits far out horizontally along the x-axis. It becomes *influential* (measured by **Cook's distance**) if its y-value also tugs the entire regression line tilt sharply toward itself!",
+    "category": "Data Science",
+    "subcategory": "Outliers",
+    "keywords": [
+      "cooks distance",
+      "leverage point",
+      "influential outlier"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "regression",
+      "diagnostics",
+      "slope"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0138",
+    "question": "How does Huber loss or quantile regression resist outliers?",
+    "answer": "Standard least squares squares errors (`e²`), so one big outlier dominates `100×` harder! Robust methods (Huber loss, L1 median regression) penalize big deviations linearly rather than quadratically.",
+    "category": "Data Science",
+    "subcategory": "Outliers",
+    "keywords": [
+      "robust regression",
+      "huber loss",
+      "l1"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "outliers",
+      "statistics",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0139",
+    "question": "What is anomaly detection in streaming space-weather or Earth sensors?",
+    "answer": "Automated monitors compare live readings (e.g., X-ray flux, seismic tremor, ocean buoy temp) against rolling seasonal baselines, firing alerts instantly when spikes cross statistically verified thresholds.",
+    "category": "Data Science",
+    "subcategory": "Outliers",
+    "keywords": [
+      "anomaly detection",
+      "streaming sensors",
+      "threshold"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "space weather",
+      "Earth Lab",
+      "alerts"
+    ],
+    "source": [
+      {
+        "name": "NASA Earthdata",
+        "url": "https://www.earthdata.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0140",
+    "question": "Why should scientists report analyses *both with and without* disputed outliers?",
+    "answer": "Running a quick **sensitivity analysis**—showing results with and without the contested extreme point—proves honestly whether your headline conclusion stands rock-solid or hinges precariously on a single data point!",
+    "category": "Data Science",
+    "subcategory": "Outliers",
+    "keywords": [
+      "sensitivity analysis",
+      "with without outlier",
+      "transparency"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "reproducibility",
+      "honesty",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0141",
+    "question": "What is the difference between *accuracy* and *precision*?",
+    "answer": "Think of a dartboard: **Precision** means darts cluster tightly together (repeatable measurements, low random noise). **Accuracy** means darts center on the *true bullseye* (low systematic bias). You want both!",
+    "category": "Data Science",
+    "subcategory": "Scientific Uncertainty",
+    "keywords": [
+      "accuracy vs precision",
+      "dartboard",
+      "bias noise"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "measurement",
+      "calibration",
+      "error"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0142",
+    "question": "What is the difference between random error and systematic error?",
+    "answer": "*Random error* scatters unpredictable ups/downs around the true value—shrinking by averaging many repeated trials. *Systematic error* pushes *every* reading consistently off in one direction (uncalibrated zero offset!)—requiring recalibration, NOT just more repeats!",
+    "category": "Data Science",
+    "subcategory": "Scientific Uncertainty",
+    "keywords": [
+      "random vs systematic error",
+      "bias",
+      "averaging"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "calibration",
+      "measurement",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0143",
+    "question": "Why does reporting `9.81 ± 0.04 m/s²` mean better science than writing `9.81234567`?",
+    "answer": "Fake excess decimal digits imply impossible precision! Honest **significant figures + uncertainty bounds** tell engineers and peers exactly how much real confidence the experiment earned.",
+    "category": "Data Science",
+    "subcategory": "Scientific Uncertainty",
+    "keywords": [
+      "significant figures",
+      "uncertainty bounds",
+      "honesty"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "measurement",
+      "physics",
+      "NIST"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0144",
+    "question": "What is the difference between *epistemic* and *aleatoric* uncertainty?",
+    "answer": "*Aleatoric* uncertainty is irreducible built-in natural randomness (coin flip, quantum decay, chaotic weather day). *Epistemic* uncertainty stems from *lack of knowledge or data* (cloud parameterizations, unmeasured deep sea)—reducible through better research!",
+    "category": "Data Science",
+    "subcategory": "Scientific Uncertainty",
+    "keywords": [
+      "epistemic vs aleatoric",
+      "uncertainty types",
+      "models"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "climate models",
+      "AI",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0145",
+    "question": "What does `5-sigma` (99.99994%) discovery confidence mean in particle physics?",
+    "answer": "At CERN (e.g., Higgs boson 2012), claiming a landmark discovery requires odds smaller than **~1 in 3.5 million** that random background noise mimicked the bump—guarding tightly against chasing fluke illusions!",
+    "category": "Data Science",
+    "subcategory": "Scientific Uncertainty",
+    "keywords": [
+      "5 sigma",
+      "higgs boson",
+      "cern"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "particle physics",
+      "statistical significance",
+      "p-value"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0146",
+    "question": "How does error propagation work when adding or multiplying uncertain measurements?",
+    "answer": "When adding independent quantities (`A + B`), absolute uncertainties combine in *quadrature*: `√(δA² + δB²)`. When multiplying/dividing (`A × B`), *relative percentage* uncertainties combine in quadrature—never simply shrink!",
+    "category": "Data Science",
+    "subcategory": "Scientific Uncertainty",
+    "keywords": [
+      "error propagation",
+      "quadrature",
+      "uncertainty"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "physics lab",
+      "math",
+      "measurement"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0147",
+    "question": "What is 'parallax error' when reading analog lab scales?",
+    "answer": "Viewing a thermometer meniscus or meter needle from an angle rather than straight perpendicular eye-level shifts the apparent tick position—always read scales straight-on at eye level!",
+    "category": "Data Science",
+    "subcategory": "Scientific Uncertainty",
+    "keywords": [
+      "parallax error",
+      "meniscus",
+      "lab reading"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "measurement",
+      "precision",
+      "experiment"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0148",
+    "question": "Why does 'uncertain' in science NOT mean 'we know nothing'?",
+    "answer": "Every real measurement carries finite limits: saying Earth warmed `+1.2 ± 0.1 °C` means we know *precisely* it warmed strongly between ~1.1 and 1.3 °C—far more trustworthy than pretending exact zero uncertainty exists!",
+    "category": "Data Science",
+    "subcategory": "Scientific Uncertainty",
+    "keywords": [
+      "scientific uncertainty meaning",
+      "confidence bounds",
+      "climate"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "communication",
+      "precision",
+      "trust"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0149",
+    "question": "What is a 'sensitivity analysis' in scientific modeling?",
+    "answer": "Systematically nudging input assumptions slightly upward and downward to inspect how strongly model output changes—highlighting which uncertain inputs drive the widest risk!",
+    "category": "Data Science",
+    "subcategory": "Scientific Uncertainty",
+    "keywords": [
+      "sensitivity analysis",
+      "model assumptions",
+      "robustness"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "uncertainty",
+      "climate",
+      "policy"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-DATA-0150",
+    "question": "What is a 'blind' or 'double-blind' measurement protocol?",
+    "answer": "Keeping analysts unaware of which samples belong to treatment vs control prevents subtle unconscious human expectation bias (**confirmation bias**) from skewing delicate edge-case readings.",
+    "category": "Data Science",
+    "subcategory": "Scientific Uncertainty",
+    "keywords": [
+      "double blind",
+      "confirmation bias",
+      "protocol"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "RCT",
+      "experimental design",
+      "integrity"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  }
+]

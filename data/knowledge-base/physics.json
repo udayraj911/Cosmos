@@ -1,0 +1,4644 @@
+[
+  {
+    "id": "COSMOS-PHYS-0001",
+    "question": "What is Newton's law of universal gravitation?",
+    "answer": "Every two point masses attract each other with a force proportional to the product of their masses and inversely proportional to the square of the distance between their centers: F = G m₁ m₂ / r², where G ≈ 6.674 × 10⁻¹¹ N·m²/kg².",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "newton gravitation",
+      "f=gm1m2/r2",
+      "inverse square law"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "gravity",
+      "mass",
+      "distance"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0002",
+    "question": "What happens to gravitational force if you double the distance between two planets?",
+    "answer": "Because gravity obeys an inverse-square law (1/r²), doubling the distance reduces gravitational force to one-quarter (1/4) of its original strength. Tripling the distance cuts it to one-ninth (1/9).",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "double distance",
+      "inverse square",
+      "quarter force"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "gravity",
+      "formula",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0003",
+    "question": "What happens to gravitational force if you double both planets' masses?",
+    "answer": "Doubling m₁ and doubling m₂ multiplies the numerator by 2 × 2 = 4, making the mutual gravitational attraction four times stronger at the same separation distance.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "double mass",
+      "four times gravity",
+      "newton"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "gravity",
+      "proportion",
+      "equation"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0004",
+    "question": "What is the difference between mass and weight?",
+    "answer": "Mass (measured in kilograms) is the intrinsic amount of matter in an object and stays identical everywhere in the universe. Weight (measured in newtons) is the gravitational force acting on that mass (W = m g), so your weight is ~1/6 on the Moon while your mass stays unchanged.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "mass vs weight",
+      "kilograms",
+      "newtons",
+      "w=mg"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "gravity",
+      "Moon",
+      "inertia"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0005",
+    "question": "How do you calculate surface gravity on a planet?",
+    "answer": "Surface gravity is g = G M / R², where M is the planet's mass and R is its radius. On Earth, plugging in M = 5.972 × 10²⁴ kg and R = 6.371 × 10⁶ m yields g ≈ 9.81 m/s².",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "surface gravity formula",
+      "gm/r2",
+      "9.81 m/s2"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "mass",
+      "radius",
+      "planet"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0006",
+    "question": "If a planet has twice Earth's mass and twice Earth's radius, what is its surface gravity?",
+    "answer": "Using g = GM/R²: multiplying M by 2 and R by 2 changes g by 2 / 2² = 2 / 4 = 0.5. So its surface gravity would be only half of Earth's (~4.9 m/s²), because distance squared beats mass!",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "twice mass twice radius",
+      "surface gravity problem",
+      "0.5g"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "proportional reasoning",
+      "gravity",
+      "GM/R2"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0007",
+    "question": "Is there zero gravity on the International Space Station?",
+    "answer": "No! At ~400 km altitude, Earth's gravity is still ~89% as strong as at the surface. Astronauts float in 'microgravity' because both they and the station are continuously *falling* around Earth at the exact same rate—free fall.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "microgravity",
+      "iss zero gravity myth",
+      "free fall"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "orbit",
+      "weightlessness",
+      "89 percent"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0008",
+    "question": "How does Einstein's view of gravity differ from Newton's?",
+    "answer": "Newton treated gravity as an instantaneous invisible force acting across space. Einstein's general relativity describes gravity geometrically: mass and energy curve four-dimensional spacetime, and free-falling objects follow the straightest possible paths (geodesics) through that curved spacetime.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "newton vs einstein",
+      "general relativity",
+      "geodesics"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "curved spacetime",
+      "gravity",
+      "Mercury perihelion"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0009",
+    "question": "Why does a bowling ball and a feather fall at the same rate in a vacuum?",
+    "answer": "In F = ma and F = GMm/r², the falling object's own mass m appears on both sides and cancels out (a = GM/r²). Without air drag, all objects accelerate identically under gravity regardless of mass—famously demonstrated on the Moon during Apollo 15.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "feather hammer vacuum",
+      "equivalence principle",
+      "apollo 15"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "free fall",
+      "air resistance",
+      "Galileo"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0010",
+    "question": "What is gravitational potential energy far from a planet?",
+    "answer": "Using zero energy at infinite separation, gravitational potential energy is U = -G M m / r. The negative sign reflects that the system is gravitationally bound—you must *add* positive energy to lift the object upward or escape to infinity.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "gravitational potential energy",
+      "-gmm/r",
+      "bound system"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "escape velocity",
+      "conservation of energy",
+      "infinity"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0011",
+    "question": "What is Newton's first law of motion (inertia) in space?",
+    "answer": "An object stays at rest or moves at constant velocity in a straight line unless acted upon by a net external force. In the near-vacuum of space, a spacecraft with engines off coasts indefinitely without needing fuel to keep moving.",
+    "category": "Cosmic Builder",
+    "subcategory": "Newton's Laws",
+    "keywords": [
+      "newton first law",
+      "inertia",
+      "spacecraft coasting"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "velocity",
+      "friction",
+      "vacuum"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0012",
+    "question": "What is Newton's second law of motion?",
+    "answer": "Acceleration equals net force divided by mass: F_net = m a (or more generally, F_net = dp/dt, rate of change of momentum). In Cosmic Builder, heavier planets accelerate much less under the same gravitational tug than tiny moons.",
+    "category": "Cosmic Builder",
+    "subcategory": "Newton's Laws",
+    "keywords": [
+      "newton second law",
+      "f=ma",
+      "momentum"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "acceleration",
+      "mass",
+      "force"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0013",
+    "question": "What is Newton's third law and how do rockets work in vacuum?",
+    "answer": "Every force has an equal and opposite reaction force (F_AB = -F_BA). Rockets do NOT push against air; they hurl high-speed hot exhaust mass backward, and the exhaust pushes the rocket forward with equal and opposite momentum.",
+    "category": "Cosmic Builder",
+    "subcategory": "Newton's Laws",
+    "keywords": [
+      "newton third law",
+      "rockets in vacuum",
+      "exhaust"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "action reaction",
+      "momentum",
+      "thrust"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0014",
+    "question": "When a planet orbits the Sun, does the planet also pull on the Sun?",
+    "answer": "Yes—by Newton's third law the force magnitudes are exactly equal. Because the Sun is ~333,000 times more massive than Earth, its acceleration is 333,000 times smaller, producing only a tiny wobble around the system barycenter.",
+    "category": "Cosmic Builder",
+    "subcategory": "Newton's Laws",
+    "keywords": [
+      "earth pulls sun",
+      "equal and opposite",
+      "barycenter"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Newton third law",
+      "mass",
+      "exoplanet wobble"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0015",
+    "question": "Why do astronauts feel pushed backward during rocket launch?",
+    "answer": "That sensation comes from inertia: as rocket engines accelerate the spacecraft upward, the seat must push upward forcefully against the astronaut's body (normal force) to accelerate them along with it.",
+    "category": "Cosmic Builder",
+    "subcategory": "Newton's Laws",
+    "keywords": [
+      "rocket launch g-force",
+      "inertia",
+      "normal force"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Newton laws",
+      "acceleration",
+      "astronaut"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0016",
+    "question": "What is the rocket equation (Tsiolkovsky equation)?",
+    "answer": "It governs spacecraft velocity change: Δv = v_e ln(m₀ / m_f), where v_e is effective exhaust velocity, m₀ is initial fueled mass, and m_f is final dry mass. Because fuel itself has mass that must be accelerated first, required propellant grows exponentially with Δv.",
+    "category": "Cosmic Builder",
+    "subcategory": "Newton's Laws",
+    "keywords": [
+      "tsiolkovsky rocket equation",
+      "delta-v",
+      "mass ratio"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "propellant",
+      "exhaust velocity",
+      "spaceflight"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0017",
+    "question": "What is specific impulse (Isp) in rocketry?",
+    "answer": "Specific impulse (in seconds) measures rocket engine efficiency—how many seconds one pound of propellant can produce one pound of thrust (v_e = Isp × g₀). Chemical rockets reach ~300–450 s; ion thrusters exceed 3,000 s at low thrust.",
+    "category": "Cosmic Builder",
+    "subcategory": "Newton's Laws",
+    "keywords": [
+      "specific impulse",
+      "isp",
+      "rocket efficiency",
+      "ion drive"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "exhaust velocity",
+      "thrust",
+      "delta-v"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0018",
+    "question": "What is the difference between speed, velocity, and acceleration?",
+    "answer": "Speed is a scalar (how fast you move, e.g., 30 km/s). Velocity is a vector (speed *plus direction*). Acceleration is any change in velocity—speeding up, slowing down, *or* curving in direction (like a planet orbiting at constant speed in a circle!).",
+    "category": "Cosmic Builder",
+    "subcategory": "Newton's Laws",
+    "keywords": [
+      "speed vs velocity",
+      "acceleration",
+      "vector",
+      "scalar"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "circular orbit",
+      "centripetal",
+      "kinematics"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0019",
+    "question": "Why is an object in a circular orbit constantly accelerating even at constant speed?",
+    "answer": "Because its velocity *direction* turns continuously inward toward the central body. That inward centripetal acceleration (a_c = v²/r) is supplied precisely by gravity.",
+    "category": "Cosmic Builder",
+    "subcategory": "Newton's Laws",
+    "keywords": [
+      "circular orbit acceleration",
+      "centripetal",
+      "direction change"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "velocity",
+      "gravity",
+      "orbit"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0020",
+    "question": "What is 'centrifugal force'—is it a real outward force in space?",
+    "answer": "In an inertial (non-rotating) frame there is no outward centrifugal force throwing a planet away; there is only inward gravity curving its straight-line inertia into an orbit. Centrifugal force is a convenient 'fictitious' apparent force experienced inside rotating frames.",
+    "category": "Cosmic Builder",
+    "subcategory": "Newton's Laws",
+    "keywords": [
+      "centrifugal force",
+      "centripetal",
+      "inertial frame"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "inertia",
+      "orbit",
+      "rotating frame"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0021",
+    "question": "What is an orbit in simple terms?",
+    "answer": "An orbit is a continuous free fall where an object moves sideways fast enough that as gravity bends its path downward, the curved surface of the planet or star drops away beneath it at the exact same rate.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "orbit definition",
+      "newton cannonball",
+      "free fall"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "sideways velocity",
+      "gravity",
+      "curvature"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0022",
+    "question": "What is Kepler's first law of planetary motion?",
+    "answer": "Every planet moves along an elliptical orbit with the Sun located at one of the two foci of the ellipse—not at the geometric center. A circle is simply a special ellipse with zero eccentricity (e = 0).",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "kepler first law",
+      "ellipse",
+      "focus",
+      "eccentricity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "planetary motion",
+      "perihelion",
+      "aphelion"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0023",
+    "question": "What is Kepler's second law (equal areas in equal times)?",
+    "answer": "A line connecting a planet to the Sun sweeps out equal areas during equal intervals of time. Practically, this means a planet moves *fastest* at perihelion (closest to the Sun) and *slowest* at aphelion (farthest)—a direct consequence of conservation of angular momentum.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "kepler second law",
+      "equal areas",
+      "angular momentum"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "perihelion",
+      "aphelion",
+      "speed"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0024",
+    "question": "What is Kepler's third law (harmonic law)?",
+    "answer": "The square of a planet's orbital period is proportional to the cube of its orbit's semi-major axis: T² ∝ a³. In Solar System units (years and AU), T² = a³! Newton generalized it to T² = (4π² / G(M₁+M₂)) a³.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "kepler third law",
+      "t2=a3",
+      "semi-major axis",
+      "period"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "orbital period",
+      "Newton",
+      "AU"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0025",
+    "question": "A planet orbits a Sun-like star at 4 AU. What is its orbital period?",
+    "answer": "Using Kepler's third law T² = a³ (for 1 solar mass): a³ = 4³ = 64. Taking the square root gives T = √64 = 8 Earth years.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "kepler calculation",
+      "4 au",
+      "8 years",
+      "t2=a3"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "numerical",
+      "orbital period",
+      "semi-major axis"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0026",
+    "question": "What does orbital eccentricity (e) measure?",
+    "answer": "Eccentricity measures how stretched an orbit is from a perfect circle: e = 0 is a circle, 0 < e < 1 is a closed ellipse (Earth ≈ 0.017, Mercury ≈ 0.206), e = 1 is an escape parabola, and e > 1 is an unbound open hyperbola.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "orbital eccentricity",
+      "circle",
+      "ellipse",
+      "parabola",
+      "hyperbola"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "conic sections",
+      "orbit shape",
+      "Earth"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0027",
+    "question": "What is orbital inclination?",
+    "answer": "Inclination is the tilt angle between an object's orbital plane and a reference plane (the ecliptic for Solar System orbits, or Earth's equator for satellites). An equatorial orbit has 0° tilt; a polar orbit passes over both poles at 90°.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "orbital inclination",
+      "polar orbit",
+      "equatorial"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ecliptic",
+      "reference plane",
+      "satellite"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0028",
+    "question": "What is a geostationary orbit (GEO)?",
+    "answer": "A geostationary orbit lies directly above Earth's equator at ~35,786 km altitude with a period matching Earth's sidereal rotation (23h 56m 4s). To a ground observer, the satellite appears frozen in one spot—ideal for weather imaging and communications.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "geostationary orbit",
+      "geo",
+      "35786 km",
+      "equator"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "weather satellite",
+      "period",
+      "telecommunications"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0029",
+    "question": "What is Low Earth Orbit (LEO)?",
+    "answer": "LEO covers altitudes roughly between 160 km and 2,000 km above Earth. Satellites there zip around the planet every ~90 to 125 minutes at ~7.5–7.8 km/s—home to the ISS, Hubble, Starlink, and Earth-observation satellites.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "low earth orbit",
+      "leo",
+      "iss",
+      "90 minutes"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "altitude",
+      "speed",
+      "atmospheric drag"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0030",
+    "question": "What is a Hohmann transfer orbit?",
+    "answer": "A Hohmann transfer is the classic two-burn fuel-efficient elliptical orbit joining two coplanar circular orbits (such as Earth to Mars). One burn enters the transfer ellipse; a second burn at the opposite side circularizes at the target altitude.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "hohmann transfer",
+      "two burns",
+      "fuel efficient",
+      "mars"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ellipse",
+      "delta-v",
+      "orbital maneuver"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0031",
+    "question": "What is a gravitational slingshot (gravity assist)?",
+    "answer": "A spacecraft whips closely behind a moving planet so the planet's gravity bends its path and transfers a tiny fraction of the planet's orbital momentum to the spacecraft—boosting heliocentric speed dramatically without burning fuel (used by Voyager, Cassini, and Juno).",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "gravity assist",
+      "slingshot",
+      "voyager",
+      "momentum"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "orbital maneuver",
+      "trajectory",
+      "delta-v"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0032",
+    "question": "How do you reverse an orbit's speed: does firing forward make a satellite catch up to another satellite ahead?",
+    "answer": "Counterintuitively, NO! Firing forward (prograde) boosts energy and lifts you into a *higher, slower* orbit, making you fall farther behind. To catch up, a chasing craft briefly brakes (retrograde) to drop into a lower, faster orbit until it closes the gap, then rises back up.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "orbital rendezvous",
+      "counterintuitive",
+      "prograde retrograde"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "phasing orbit",
+      "Kepler",
+      "docking"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0033",
+    "question": "What is the vis-viva equation in orbital mechanics?",
+    "answer": "The vis-viva equation gives exact orbital speed at any point r along an ellipse with semi-major axis a: v² = μ (2/r - 1/a), where μ = GM is the central body's gravitational parameter. It is simply conservation of specific mechanical energy written cleanly.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "vis-viva equation",
+      "orbital speed",
+      "semi-major axis"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "conservation of energy",
+      "ellipse",
+      "GM"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0034",
+    "question": "What are prograde, retrograde, normal, and radial burns?",
+    "answer": "Prograde pushes along your velocity vector (raises opposite side of orbit); retrograde pushes opposite (lowers opposite side). Normal/anti-normal tilt orbital inclination sideways. Radial-in/out shift the orbit's orientation within its plane.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "prograde",
+      "retrograde",
+      "normal burn",
+      "radial burn"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "orbital maneuvers",
+      "delta-v",
+      "spacecraft"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0035",
+    "question": "What is a Sun-synchronous orbit (SSO)?",
+    "answer": "A near-polar Low Earth Orbit whose orbital plane precesses eastward by ~1° per day due to Earth's equatorial bulge—matching Earth's motion around the Sun so the satellite passes over any latitude at the exact same local solar time every day for consistent lighting.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "sun-synchronous orbit",
+      "sso",
+      "earth observation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "J2 perturbation",
+      "polar orbit",
+      "lighting"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0036",
+    "question": "What is a Molniya orbit?",
+    "answer": "A Molniya orbit is a highly eccentric (~e=0.74), 63.4°-inclined 12-hour orbit designed to linger high over high-latitude northern regions (where geostationary satellites sit near the horizon), used historically for high-latitude communications.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "molniya orbit",
+      "high latitude",
+      "eccentric orbit"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "apogee",
+      "communications",
+      "Russia"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0037",
+    "question": "What is periapsis and apoapsis?",
+    "answer": "Generic orbital terms for the closest and farthest points of any orbit: periapsis/apoapsis (general), perigee/apogee (Earth), perihelion/aphelion (Sun), and perilune/apolune (Moon).",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "periapsis",
+      "apoapsis",
+      "perigee",
+      "apogee"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "terminology",
+      "ellipse",
+      "orbit"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0038",
+    "question": "What is the Oberth effect?",
+    "answer": "A rocket engine imparts far more useful kinetic energy when fired at the *fastest* point of an orbit (periapsis) rather than at slow apoapsis, because ΔKE = v Δv + ½(Δv)² grows with existing speed v.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "oberth effect",
+      "periapsis burn",
+      "kinetic energy"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "delta-v",
+      "gravity assist",
+      "rocket"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0039",
+    "question": "What is the three-body problem in physics?",
+    "answer": "While two mutually gravitating bodies have a clean exact analytical orbit (Kepler ellipses), adding a third body introduces nonlinear chaotic dynamics with no general closed-form algebraic solution—requiring numerical simulation (like COSMOS's physics engine!) or special restricted cases like Lagrange points.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "three-body problem",
+      "chaos",
+      "numerical integration"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Lagrange points",
+      "n-body",
+      "simulation"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0040",
+    "question": "What is the difference between a synodic period and a sidereal period?",
+    "answer": "The sidereal period is a body's true 360° orbit relative to distant stars (e.g., 27.3 days for the Moon). The synodic period is the time to return to the same alignment with the Sun as seen from moving Earth (e.g., 29.5 days between Full Moons).",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "synodic period",
+      "sidereal period",
+      "alignment"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Moon phases",
+      "opposition",
+      "orbit"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0041",
+    "question": "What happens if an orbiting planet loses speed completely?",
+    "answer": "Without sideways tangential velocity, gravity pulls the planet straight downward into a radial free-fall plunge directly toward the star.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "zero tangential velocity",
+      "crash into star",
+      "free fall"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "orbit",
+      "gravity",
+      "Cosmic Builder"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0042",
+    "question": "What is a resonance chain (like TRAPPIST-1 or the Galilean moons)?",
+    "answer": "When neighboring planets or moons have orbital periods in simple integer ratios (such as 1:2:4 for Io, Europa, and Ganymede), periodic gravitational tugs repeat at the same spots—either locking the system into long-term rhythmic stability or clearing unstable gaps.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "orbital resonance",
+      "integer ratio",
+      "laplace",
+      "trappist-1"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "stability",
+      "Kirkwood gaps",
+      "tidal heating"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0043",
+    "question": "What is a retrograde orbit around Earth and why is launching into one harder?",
+    "answer": "A retrograde orbit moves opposite Earth's west-to-east spin. Launching eastward gives a free speed boost (~465 m/s at the equator); launching westward must first cancel that spin and overcome it, costing substantially more rocket fuel.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "retrograde launch",
+      "earth rotation boost",
+      "equator"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "eastward launch",
+      "delta-v",
+      "spaceport"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0044",
+    "question": "What is orbital decay from atmospheric drag?",
+    "answer": "Even at 400 km altitude (ISS height), wispy outer atmosphere molecules collide with satellites, sapping kinetic energy slowly and pulling them into lower, hotter layers until they burn up on reentry—requiring periodic reboost burns.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "orbital decay",
+      "atmospheric drag",
+      "iss reboost"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "thermosphere",
+      "LEO",
+      "space debris"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0045",
+    "question": "Why is Earth's orbital speed nearly constant throughout the year?",
+    "answer": "Earth's orbit has a tiny eccentricity (e ≈ 0.0167), making it very close to a circle. Its speed shifts slightly from ~30.3 km/s at January perihelion to ~29.3 km/s at July aphelion.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "earth orbital speed",
+      "30 km/s",
+      "eccentricity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "perihelion",
+      "aphelion",
+      "Kepler second law"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0046",
+    "question": "What is the Kozai-Lidov mechanism?",
+    "answer": "In a hierarchical three-body system with high mutual inclination, long-term gravitational perturbations trade a smaller body's orbital eccentricity back and forth against its inclination—potentially pushing comets or exoplanets into plunging star-grazing orbits.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "kozai-lidov",
+      "eccentricity",
+      "inclination"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "three-body",
+      "perturbation",
+      "hot Jupiter"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0047",
+    "question": "Can a moon have its own moon ('submoon' or 'moonmoon')?",
+    "answer": "In theory yes, if the moon is massive enough and far enough from its host planet that its Hill sphere stays large enough to survive tidal stripping. None have been confirmed stably in our Solar System yet, though Kepler-1625b-i sparked discussion.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "submoon",
+      "moonmoon",
+      "hill sphere"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "tidal force",
+      "stability",
+      "exomoon"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "uncertain": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0048",
+    "question": "What is the difference between a transfer window and a launch window?",
+    "answer": "A launch window is the brief daily period (minutes to hours) when Earth's rotation lines the pad up with the desired orbital plane. A transfer window (e.g., Earth-to-Mars every ~26 months) occurs when two planets reach the optimal phase alignment for a low-energy trajectory.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "launch window",
+      "transfer window",
+      "mars 26 months"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "synodic period",
+      "Hohmann",
+      "azimuth"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0049",
+    "question": "Why do rockets tilt sideways shortly after liftoff (gravity turn)?",
+    "answer": "Going straight up fights gravity without building orbit. Soon after clearing the thickest lower air, rockets execute a smooth pitch-over 'gravity turn' to convert thrust efficiently into the tremendous sideways velocity (~7.8 km/s) needed to stay in orbit.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "gravity turn",
+      "pitch over",
+      "orbital velocity"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "rocket launch",
+      "LEO",
+      "horizontal speed"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0050",
+    "question": "What is a 'frozen orbit'?",
+    "answer": "A frozen orbit carefully selects inclination, eccentricity, and argument of perigee so gravitational bumps from Earth's slight non-spherical shape cancel out net drift—keeping a satellite's altitude over each latitude virtually constant for years.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "frozen orbit",
+      "j2 harmonics",
+      "constant altitude"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Earth oblateness",
+      "satellite",
+      "mission design"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0051",
+    "question": "What is circular orbital velocity and its formula?",
+    "answer": "Circular orbital velocity is the exact sideways speed needed to maintain a round orbit at radius r from central mass M: v_orb = √(GM / r). Near Earth's surface (ignoring air), v_orb ≈ 7.91 km/s.",
+    "category": "Cosmic Builder",
+    "subcategory": "Escape & Orbital Velocity",
+    "keywords": [
+      "orbital velocity",
+      "sqrt(gm/r)",
+      "7.9 km/s"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "orbit",
+      "gravity",
+      "circular motion"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0052",
+    "question": "What is escape velocity and its formula?",
+    "answer": "Escape velocity is the minimum unpowered launch speed needed to escape a body's gravitational well completely to infinity: v_esc = √(2GM / r). Notice it is always exactly √2 (≈1.414×) times circular orbital velocity at the same radius.",
+    "category": "Cosmic Builder",
+    "subcategory": "Escape & Orbital Velocity",
+    "keywords": [
+      "escape velocity",
+      "sqrt(2gm/r)",
+      "11.2 km/s"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "gravity well",
+      "orbital velocity",
+      "Earth"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0053",
+    "question": "What is Earth's escape velocity?",
+    "answer": "At Earth's surface (ignoring atmospheric drag), escape velocity is about 11.19 km/s (~40,270 km/h). Rockets reach orbit incrementally using powered stages rather than one instantaneous cannon shot.",
+    "category": "Cosmic Builder",
+    "subcategory": "Escape & Orbital Velocity",
+    "keywords": [
+      "earth escape velocity",
+      "11.2 km/s",
+      "surface"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "rocket",
+      "kinetic energy",
+      "gravity"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0054",
+    "question": "Why doesn't escape velocity depend on the escaping object's mass?",
+    "answer": "Setting kinetic energy equal to gravitational binding energy gives ½ m v² = G M m / r. The spacecraft's mass m cancels cleanly out, so a pebble and a giant spaceship require the exact same escape velocity (ignoring air resistance).",
+    "category": "Cosmic Builder",
+    "subcategory": "Escape & Orbital Velocity",
+    "keywords": [
+      "escape velocity mass",
+      "cancel out",
+      "kinetic energy"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "conservation of energy",
+      "gravity",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0055",
+    "question": "If a planet has 4× Earth's mass and the same radius, what is its escape velocity?",
+    "answer": "Since v_esc = √(2GM/r), quadrupling M multiplies the quantity inside the square root by 4, so escape velocity doubles (√4 = 2×), becoming ~22.4 km/s.",
+    "category": "Cosmic Builder",
+    "subcategory": "Escape & Orbital Velocity",
+    "keywords": [
+      "escape velocity scaling",
+      "4x mass",
+      "double"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "numerical",
+      "square root",
+      "gravity"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0056",
+    "question": "Why can't Earth hold light hydrogen and helium gas easily over billions of years?",
+    "answer": "Thermal molecules move at average speeds inversely proportional to √(molar mass). In Earth's warm upper atmosphere, fast lightweight hydrogen and helium atoms frequently exceed Earth's 11.2 km/s escape velocity (Jeans escape) and leak into space, while heavier N₂ and O₂ stay bound.",
+    "category": "Cosmic Builder",
+    "subcategory": "Escape & Orbital Velocity",
+    "keywords": [
+      "jeans escape",
+      "hydrogen loss",
+      "atmosphere retention"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "thermal speed",
+      "escape velocity",
+      "gas giants"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0057",
+    "question": "Compare the escape velocity of the Moon, Earth, and Jupiter.",
+    "answer": "Approximate surface/cloud-top escape velocities are ~2.38 km/s on the Moon, ~11.19 km/s on Earth, ~59.5 km/s on Jupiter, and ~617.7 km/s on the Sun—showing why massive giants trap thick hydrogen envelopes effortlessly.",
+    "category": "Cosmic Builder",
+    "subcategory": "Escape & Orbital Velocity",
+    "keywords": [
+      "moon earth jupiter sun",
+      "escape velocity comparison"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "gravity",
+      "atmosphere",
+      "mass"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0058",
+    "question": "What happens when a body's escape velocity reaches the speed of light?",
+    "answer": "Setting √(2GM/r) = c and solving for r yields the Schwarzschild radius Rs = 2GM/c². Inside that radius, no physical object or photon can move fast enough to escape—forming a black hole event horizon.",
+    "category": "Cosmic Builder",
+    "subcategory": "Escape & Orbital Velocity",
+    "keywords": [
+      "escape velocity speed of light",
+      "schwarzschild",
+      "event horizon"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "black hole",
+      "general relativity",
+      "Rs"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0059",
+    "question": "Does a rocket need to reach 11.2 km/s to leave Earth slowly with continuous thrust?",
+    "answer": "No! Escape velocity applies strictly to *unpowered ballistic* projectiles after launch. A theoretical spacecraft with continuous upward thrust could ascend calmly at 10 km/h and eventually leave Earth's gravity well—though fighting gravity slowly wastes massive fuel ('gravity loss').",
+    "category": "Cosmic Builder",
+    "subcategory": "Escape & Orbital Velocity",
+    "keywords": [
+      "continuous thrust",
+      "escape velocity myth",
+      "gravity loss"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ballistic",
+      "rocket",
+      "fuel efficiency"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0060",
+    "question": "How does orbital velocity change as a satellite moves higher from Earth?",
+    "answer": "Higher orbits feel weaker gravity and travel *slower*: LEO (~400 km) moves ~7.67 km/s, geostationary (~35,786 km) moves ~3.07 km/s, and the Moon (~384,400 km) drifts at just ~1.02 km/s.",
+    "category": "Cosmic Builder",
+    "subcategory": "Escape & Orbital Velocity",
+    "keywords": [
+      "orbital speed altitude",
+      "leo geo moon",
+      "weaker gravity"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Kepler",
+      "inverse square",
+      "velocity"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0061",
+    "question": "What is bulk density and why does it reveal a planet's interior?",
+    "answer": "Density is mass divided by volume (ρ = M / V, with sphere V = 4/3 π R³). Earth's high bulk density (5.51 g/cm³) compared to surface rocks (~2.7 g/cm³) proves Earth hides a heavy metallic iron-nickel core, whereas Saturn's 0.69 g/cm³ reveals light compressed gases.",
+    "category": "Cosmic Builder",
+    "subcategory": "Mass & Density",
+    "keywords": [
+      "bulk density",
+      "m/v",
+      "earth 5.51",
+      "saturn 0.69"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "core",
+      "composition",
+      "planet"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0062",
+    "question": "If you double a rocky planet's radius at constant density, how does its mass change?",
+    "answer": "Volume scales as the *cube* of radius (R³). Doubling radius multiplies volume and mass by 2³ = 8 times! Surface gravity (g = GM/R²) then increases by 8 / 4 = 2×.",
+    "category": "Cosmic Builder",
+    "subcategory": "Mass & Density",
+    "keywords": [
+      "double radius",
+      "cube law",
+      "mass scales r3"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "density",
+      "surface gravity",
+      "geometry"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0063",
+    "question": "Why are larger stars and planets rarely simple uniform spheres of constant density?",
+    "answer": "Gravity compresses deeper layers intensely, raising central pressure and density far above surface layers (self-compression). A rocky super-Earth's iron core squeezes tighter under colossal weight than Earth's.",
+    "category": "Cosmic Builder",
+    "subcategory": "Mass & Density",
+    "keywords": [
+      "self-compression",
+      "non-uniform density",
+      "core pressure"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "super-Earth",
+      "interior",
+      "hydrostatic"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0064",
+    "question": "What is the densest planet in our Solar System?",
+    "answer": "Earth is the densest planet at ~5.514 g/cm³, slightly edging out Mercury (5.427 g/cm³) because Earth's much larger gravity compresses its interior rock and iron core tightly.",
+    "category": "Cosmic Builder",
+    "subcategory": "Mass & Density",
+    "keywords": [
+      "densest planet",
+      "earth",
+      "mercury",
+      "5.51 g/cm3"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "self-compression",
+      "iron core",
+      "bulk density"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0065",
+    "question": "How does the mass-radius relationship help classify exoplanets?",
+    "answer": "Plotting an exoplanet's measured mass (from radial velocity or TTVs) against its radius (from transits) gives bulk density, letting astronomers distinguish dense iron-rich rocky worlds, water-rich ocean worlds, and puffy hydrogen-envelope mini-Neptunes.",
+    "category": "Cosmic Builder",
+    "subcategory": "Mass & Density",
+    "keywords": [
+      "mass-radius diagram",
+      "exoplanet composition",
+      "bulk density"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "transit",
+      "radial velocity",
+      "super-Earth"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0066",
+    "question": "What is the mass of the Sun compared to all Solar System planets combined?",
+    "answer": "The Sun contains roughly 99.86% of the entire Solar System's mass (~1.989 × 10³⁰ kg). All eight planets, moons, asteroids, and comets combined account for just ~0.14%—with Jupiter alone holding most of that remainder.",
+    "category": "Cosmic Builder",
+    "subcategory": "Mass & Density",
+    "keywords": [
+      "sun mass percentage",
+      "99.86%",
+      "solar system"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Jupiter",
+      "gravity",
+      "dominance"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0067",
+    "question": "What is moment of inertia and what does it reveal about a planet's core?",
+    "answer": "Moment of inertia factor (I / MR²) measures how concentrated mass is toward the center: 0.40 indicates uniform density, while smaller values like Earth's ~0.331 confirm a dense compact iron core surrounded by lighter rock.",
+    "category": "Cosmic Builder",
+    "subcategory": "Mass & Density",
+    "keywords": [
+      "moment of inertia",
+      "core concentration",
+      "earth 0.331"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "differentiation",
+      "rotation",
+      "geophysics"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0068",
+    "question": "What happens if you add huge mass to a gas giant like Jupiter in Cosmic Builder?",
+    "answer": "Initially its radius stays nearly constant (or even shrinks slightly!) because extra gravity compresses hydrogen gas more tightly—until electron degeneracy prevents collapse, and past ~80 Jupiter masses core fusion ignites a star.",
+    "category": "Cosmic Builder",
+    "subcategory": "Mass & Density",
+    "keywords": [
+      "add mass gas giant",
+      "compression",
+      "radius constant"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "brown dwarf",
+      "degeneracy",
+      "Jupiter"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0069",
+    "question": "What is the Chandrasekhar density scale inside white dwarfs vs. water?",
+    "answer": "Liquid water is ~1 g/cm³, lead is ~11.3 g/cm³, Earth's inner core is ~13 g/cm³, the Sun's core is ~150 g/cm³, white dwarfs reach ~10⁶ g/cm³, and neutron stars hit ~10¹⁴ g/cm³—nuclear density!",
+    "category": "Cosmic Builder",
+    "subcategory": "Mass & Density",
+    "keywords": [
+      "density scale",
+      "neutron star",
+      "white dwarf",
+      "water"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "order of magnitude",
+      "comparison",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0070",
+    "question": "How do astronomers weigh a planet with a moon without stepping onto it?",
+    "answer": "By measuring the moon's orbital radius r and period T and rearranging Newton's version of Kepler's third law: M = 4π² r³ / (G T²). That single equation weighs planets, stars, and even galaxy-center black holes!",
+    "category": "Cosmic Builder",
+    "subcategory": "Mass & Density",
+    "keywords": [
+      "weigh a planet",
+      "kepler third law",
+      "moon orbit"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "mass formula",
+      "Newton",
+      "gravity"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0071",
+    "question": "What is the difference between an elastic and an inelastic collision?",
+    "answer": "In an *elastic* collision, both total momentum and total kinetic energy are conserved (ideal billiard balls). In an *inelastic* collision, momentum is still conserved, but some kinetic energy converts into heat, deformation, sound, or molten debris—like colliding planets or asteroids.",
+    "category": "Cosmic Builder",
+    "subcategory": "Collisions",
+    "keywords": [
+      "elastic vs inelastic",
+      "collision",
+      "kinetic energy",
+      "momentum"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "conservation",
+      "impact",
+      "accretion"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0072",
+    "question": "Why is total momentum always conserved in a planetary collision?",
+    "answer": "Because gravitational/impact forces between the two colliding bodies are equal and opposite internal forces (Newton's third law) with no external net force acting on the pair, so m₁v₁ + m₂v₂ stays constant before and after impact.",
+    "category": "Cosmic Builder",
+    "subcategory": "Collisions",
+    "keywords": [
+      "momentum conservation",
+      "planetary collision",
+      "newton third law"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "accretion",
+      "merger",
+      "vector"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0073",
+    "question": "What happens to kinetic energy when two asteroids merge into one?",
+    "answer": "In a completely inelastic merger (they stick together), momentum is conserved but kinetic energy strictly decreases—converted into shock waves, rock crushing, and intense thermal heating that can melt the newly combined body.",
+    "category": "Cosmic Builder",
+    "subcategory": "Collisions",
+    "keywords": [
+      "asteroid merger",
+      "heat energy",
+      "inelastic"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "impact",
+      "shockwave",
+      "conservation"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0074",
+    "question": "How does impact energy depend on collision speed?",
+    "answer": "Kinetic energy scales with the *square* of velocity: KE = ½ m v². Doubling an asteroid's impact speed quadruples its destructive explosive energy! That is why fast ~20 km/s impacts deliver staggering cratering power.",
+    "category": "Cosmic Builder",
+    "subcategory": "Collisions",
+    "keywords": [
+      "impact energy",
+      "ke=1/2mv2",
+      "velocity squared"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "crater",
+      "asteroid",
+      "velocity"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0075",
+    "question": "Why do nearly all planetary impact craters look circular even when asteroids hit at an angle?",
+    "answer": "At hypervelocity speeds (10–70 km/s), an asteroid does not scoop a trench like a thrown rock in mud. Instead, its kinetic energy vaporizes rock instantaneously into an expanding spherical shockwave explosion—blasting out a symmetrical circular crater (only extremely shallow <15° grazing hits turn oval).",
+    "category": "Cosmic Builder",
+    "subcategory": "Collisions",
+    "keywords": [
+      "circular craters",
+      "hypervelocity impact",
+      "shockwave"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "asteroid",
+      "Moon",
+      "geology"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0076",
+    "question": "What is tidal disruption when a comet hits a planet's Roche limit?",
+    "answer": "Before physically crashing, strong differential gravity inside the Roche limit tears fragile rubble-pile comets apart into beaded necklaces—famously seen when Comet Shoemaker-Levy 9 broke into 21+ fragments before striking Jupiter in July 1994.",
+    "category": "Cosmic Builder",
+    "subcategory": "Collisions",
+    "keywords": [
+      "shoemaker-levy 9",
+      "roche limit",
+      "jupiter impact"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "comet",
+      "tidal disruption",
+      "fragments"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0077",
+    "question": "In Cosmic Builder, why does ejecting debris follow straight tangents when shattered?",
+    "answer": "Once a parent body breaks apart, each fragment retains the instantaneous linear velocity vector it had at breakup (plus the explosion kick), flying tangentially before gravity curves every piece onto its own new Keplerian orbit.",
+    "category": "Cosmic Builder",
+    "subcategory": "Collisions",
+    "keywords": [
+      "debris trajectory",
+      "tangent",
+      "linear velocity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "inertia",
+      "collision",
+      "Cosmic Builder"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0078",
+    "question": "What is gravitational focusing during planet formation?",
+    "answer": "A massive protoplanet's gravity bends nearby passing planetesimals inward, giving it an effective capture cross-section *larger* than its physical geometric radius—accelerating rapid runaway growth of early planetary cores.",
+    "category": "Cosmic Builder",
+    "subcategory": "Collisions",
+    "keywords": [
+      "gravitational focusing",
+      "runaway growth",
+      "accretion"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "cross section",
+      "planetesimals",
+      "planet formation"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0079",
+    "question": "What is the Chicxulub impact energy scale?",
+    "answer": "About 66 million years ago, a ~10–15 km asteroid struck Mexico's Yucatán Peninsula at ~20 km/s, releasing energy on the order of tens to ~100 million megatons of TNT, lofting global dust and sulfates that caused nuclear-winter cooling and the non-avian dinosaur extinction.",
+    "category": "Cosmic Builder",
+    "subcategory": "Collisions",
+    "keywords": [
+      "chicxulub",
+      "asteroid extinction",
+      "66 million years"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "K-Pg boundary",
+      "impact winter",
+      "crater"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0080",
+    "question": "Can two bodies collide and knock a planet out of its star system completely?",
+    "answer": "Yes—three-body gravitational slingshots or glancing massive collisions can push a planet's speed above local escape velocity (e > 1), flinging it out into interstellar space as a rogue planet.",
+    "category": "Cosmic Builder",
+    "subcategory": "Collisions",
+    "keywords": [
+      "ejected planet",
+      "rogue planet",
+      "escape velocity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "hyperbolic",
+      "three-body",
+      "slingshot"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0081",
+    "question": "What is conservation of mechanical energy in an orbit?",
+    "answer": "Ignoring drag and radiation, total specific orbital energy E = ½ v² - GM/r stays strictly constant everywhere along the orbit. As a planet falls closer to the star (r shrinks), potential energy drops and kinetic energy rises—speeding the planet up!",
+    "category": "Cosmic Builder",
+    "subcategory": "Energy Conservation",
+    "keywords": [
+      "orbital energy conservation",
+      "ke + pe",
+      "vis-viva"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ellipse",
+      "perihelion",
+      "constant"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0082",
+    "question": "What is the sign of total orbital energy for bound vs. unbound orbits?",
+    "answer": "Negative total energy (E < 0) means the object is gravitationally bound in a circle or ellipse. Zero total energy (E = 0) gives a borderline escape parabola. Positive total energy (E > 0) gives an unbound escaping hyperbola.",
+    "category": "Cosmic Builder",
+    "subcategory": "Energy Conservation",
+    "keywords": [
+      "orbital energy sign",
+      "bound vs unbound",
+      "parabola hyperbola"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "eccentricity",
+      "escape",
+      "energy"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0083",
+    "question": "What is the Virial Theorem in astrophysics?",
+    "answer": "For a stable, self-gravitating system of stars or gas particles in equilibrium (like a star, cluster, or galaxy), the time-averaged total kinetic energy equals negative half the gravitational potential energy: 2⟨K⟩ + ⟨U⟩ = 0. It explains why losing heat makes a protostar *heat up* as it contracts!",
+    "category": "Cosmic Builder",
+    "subcategory": "Energy Conservation",
+    "keywords": [
+      "virial theorem",
+      "2k+u=0",
+      "negative heat capacity"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "star formation",
+      "clusters",
+      "equilibrium"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0084",
+    "question": "What is Kelvin-Helmholtz contraction?",
+    "answer": "Before nuclear fusion ignites, a contracting protostar radiates away gravitational potential energy as heat and light. Half powers radiation while the other half raises internal kinetic temperature (Virial Theorem) until core fusion begins.",
+    "category": "Cosmic Builder",
+    "subcategory": "Energy Conservation",
+    "keywords": [
+      "kelvin-helmholtz",
+      "protostar contraction",
+      "virial"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "star formation",
+      "gravitational energy",
+      "temperature"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0085",
+    "question": "What is conservation of angular momentum in orbital systems?",
+    "answer": "Angular momentum (L = m r v⊥) stays constant unless an external torque acts. When a comet plunges inward and r drops sharply, its perpendicular speed v⊥ must surge—just like a spinning figure skater pulling her arms inward spins faster!",
+    "category": "Cosmic Builder",
+    "subcategory": "Energy Conservation",
+    "keywords": [
+      "angular momentum",
+      "figure skater analogy",
+      "l=mrv"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Kepler second law",
+      "comet",
+      "spin"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0086",
+    "question": "Where does the energy of Earth's ocean tides ultimately come from?",
+    "answer": "Tidal friction gradually saps rotational kinetic energy from Earth's spin, transferring angular momentum to the Moon's orbit (raising it ~3.8 cm/yr) and dissipating gentle frictional heat inside shallow ocean basins.",
+    "category": "Cosmic Builder",
+    "subcategory": "Energy Conservation",
+    "keywords": [
+      "tidal energy origin",
+      "earth rotation",
+      "moon recession"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "angular momentum",
+      "conservation",
+      "tides"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0087",
+    "question": "How does gravitational binding energy tell us how much energy it takes to disperse a planet?",
+    "answer": "For a uniform sphere, U_bind = (3/5) G M² / R. For Earth, breaking the entire planet completely into dispersed dust requires roughly 2.2 × 10³² joules—about a week's worth of the Sun's total light output.",
+    "category": "Cosmic Builder",
+    "subcategory": "Energy Conservation",
+    "keywords": [
+      "gravitational binding energy",
+      "3/5 gm2/r",
+      "earth"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "energy",
+      "planets",
+      "astrophysics"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0088",
+    "question": "Does friction or drag violate conservation of energy in orbital decay?",
+    "answer": "No—energy is never destroyed. Atmospheric drag converts an orbiting satellite's organized orbital kinetic energy into disorganized thermal heat inside the compressed air molecules and glowing plasma around the spacecraft.",
+    "category": "Cosmic Builder",
+    "subcategory": "Energy Conservation",
+    "keywords": [
+      "drag heat",
+      "conservation of energy",
+      "reentry"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "orbital decay",
+      "thermal",
+      "friction"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0089",
+    "question": "Why do spinning collapsing gas clouds always flatten instead of shrinking to a point?",
+    "answer": "Gas collisions dissipate vertical kinetic energy efficiently as infrared heat, allowing collapse along the spin axis, while total angular momentum around the spin axis stays conserved—halting equatorial collapse into a rotating disk.",
+    "category": "Cosmic Builder",
+    "subcategory": "Energy Conservation",
+    "keywords": [
+      "flattening disk",
+      "angular momentum",
+      "collisions"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "protoplanetary disk",
+      "spiral galaxy",
+      "star formation"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0090",
+    "question": "What happens to orbital period if you double a planet's mass while keeping its distance around the Sun the same?",
+    "answer": "Almost nothing! Because the Sun is overwhelmingly more massive than any planet, M_Sun + m_planet barely changes, so T ≈ 2π √(a³/GM_Sun) stays virtually identical.",
+    "category": "Cosmic Builder",
+    "subcategory": "Energy Conservation",
+    "keywords": [
+      "planet mass orbital period",
+      "sun dominates",
+      "kepler"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "gravity",
+      "orbit",
+      "mass independence"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0091",
+    "question": "How do computer physics engines like Cosmic Builder simulate continuous orbits?",
+    "answer": "They slice time into tiny discrete steps (Δt) and update each body's gravitational acceleration, velocity, and position iteratively using numerical integrators—turning continuous differential equations into smooth real-time 3D motion.",
+    "category": "Cosmic Builder",
+    "subcategory": "Physics Simulations",
+    "keywords": [
+      "numerical integration",
+      "timestep",
+      "delta t",
+      "simulation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "gravity",
+      "orbit",
+      "n-body"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0092",
+    "question": "Why can a large simulation timestep make planets fly off into space?",
+    "answer": "With overly coarse timesteps (too large Δt), a fast planet overshoots sharp curvature near periapsis, picking up artificial numerical energy ('truncation error') each orbit until its orbit spirals outward unnaturally.",
+    "category": "Cosmic Builder",
+    "subcategory": "Physics Simulations",
+    "keywords": [
+      "timestep error",
+      "numerical instability",
+      "periapsis"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "integrator",
+      "simulation",
+      "energy drift"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0093",
+    "question": "What is the difference between Euler integration and symplectic integrators (like Leapfrog/Verlet)?",
+    "answer": "Basic forward Euler systematically injects artificial energy into curved orbits, causing spirals. Symplectic integrators (like Velocity Verlet / Leapfrog) preserve phase-space structure so orbital energy oscillates boundedly around its true value over thousands of orbits.",
+    "category": "Cosmic Builder",
+    "subcategory": "Physics Simulations",
+    "keywords": [
+      "euler vs verlet",
+      "leapfrog",
+      "symplectic integrator"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "energy conservation",
+      "physics engine",
+      "simulation"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0094",
+    "question": "Why do N-body gravity simulations use a 'softening length' ε?",
+    "answer": "Using F ∝ 1/(r² + ε²) prevents division-by-zero explosions and unrealistically huge slingshot accelerations if two simulated point particles pass arbitrarily close during a numerical step.",
+    "category": "Cosmic Builder",
+    "subcategory": "Physics Simulations",
+    "keywords": [
+      "softening length",
+      "division by zero",
+      "n-body"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "singularity",
+      "stability",
+      "simulation"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0095",
+    "question": "How does computational cost grow when simulating N gravitating bodies directly?",
+    "answer": "Every body pulls on every other body, requiring roughly N(N−1)/2 pairwise force checks—scaling as O(N²). Doubling N quadruples CPU work; huge galaxy sims use tree algorithms (Barnes-Hut, O(N log N)) to stay fast.",
+    "category": "Cosmic Builder",
+    "subcategory": "Physics Simulations",
+    "keywords": [
+      "o(n^2)",
+      "barnes-hut",
+      "n-body complexity"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "performance",
+      "simulation",
+      "algorithm"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0096",
+    "question": "Why do simulations compress planet sizes relative to orbital distances?",
+    "answer": "Real planets are microscopic dots compared to orbital spacing: if the Sun were a soccer ball, Earth would be a ~2 mm bead ~24 meters away! Exaggerating visual radii makes planetary systems readable and clickable in 3D.",
+    "category": "Cosmic Builder",
+    "subcategory": "Physics Simulations",
+    "keywords": [
+      "compressed scale",
+      "soccer ball sun",
+      "readability"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "visualization",
+      "Solar System",
+      "Cosmic Builder"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0097",
+    "question": "What happens if you pause and resume the simulation in Cosmic Builder?",
+    "answer": "Pausing halts the simulation clock (`dt = 0`) so you can safely inspect properties, reposition worlds, or adjust mass/gravity before resuming smooth continuous orbital motion.",
+    "category": "Cosmic Builder",
+    "subcategory": "Physics Simulations",
+    "keywords": [
+      "pause simulation",
+      "time control",
+      "inspect"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cosmic Builder",
+      "controls",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0098",
+    "question": "How can I test a stable habitable orbit inside Cosmic Builder?",
+    "answer": "Place a Sun-like central star, add a rocky planet at a moderate circular orbit with balanced tangential speed (`v ≈ √(GM/r)`), inspect orbital drift across several full revolutions, and avoid parking a massive gas giant directly next door.",
+    "category": "Cosmic Builder",
+    "subcategory": "Physics Simulations",
+    "keywords": [
+      "stable orbit test",
+      "habitable",
+      "cosmic builder"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "binary",
+      "resonance",
+      "sandbox"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0099",
+    "question": "Why does adding a second star turn simple planetary orbits unstable?",
+    "answer": "In a binary star system, planets stay stable mainly in two safe zones: closely orbiting one star (S-type) or orbiting widely around both stars together (P-type/circumbinary). Mid-range orbits get chaotically ejected by shifting dual-star tides.",
+    "category": "Cosmic Builder",
+    "subcategory": "Physics Simulations",
+    "keywords": [
+      "circumbinary",
+      "s-type p-type",
+      "binary stability"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "three-body problem",
+      "Tatooine",
+      "exoplanets"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0100",
+    "question": "Why does changing time-scale speed fast-forward orbits without breaking physics?",
+    "answer": "Scaling simulation speed multiplies elapsed integration time per rendered frame while still clamping sub-step Δt small enough to maintain accurate orbital curves.",
+    "category": "Cosmic Builder",
+    "subcategory": "Physics Simulations",
+    "keywords": [
+      "time scale",
+      "fast forward",
+      "sub-steps"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "simulation",
+      "stability",
+      "Cosmic Builder"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0101",
+    "question": "What triggers a cloud of space gas to start collapsing into a star?",
+    "answer": "When internal gravity exceeds thermal gas pressure (above the Jeans mass), collapse begins—often nudged by a nearby supernova shockwave, colliding molecular clouds, or compression inside a galactic spiral arm.",
+    "category": "Cosmic Builder",
+    "subcategory": "Star Formation & Black Holes",
+    "keywords": [
+      "star collapse trigger",
+      "jeans mass",
+      "supernova shock"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "nebula",
+      "protostar",
+      "gravity"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0102",
+    "question": "Why do protostars spin faster as they collapse?",
+    "answer": "Just as pulling arms inward accelerates a skater, shrinking radius r dramatically raises angular speed ω to conserve total angular momentum (L = I ω). Magnetic braking and jets help shed excess spin so stars don't tear themselves apart.",
+    "category": "Cosmic Builder",
+    "subcategory": "Star Formation & Black Holes",
+    "keywords": [
+      "protostar spin",
+      "angular momentum",
+      "magnetic braking"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "accretion disk",
+      "jets",
+      "star formation"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0103",
+    "question": "How much mass does a star need in Cosmic Builder to ignite hydrogen fusion?",
+    "answer": "About 0.08 solar masses (~80 Jupiter masses) is the physical threshold needed for gravitational pressure to heat a hydrogen core past ~10 million K and sustain steady fusion.",
+    "category": "Cosmic Builder",
+    "subcategory": "Star Formation & Black Holes",
+    "keywords": [
+      "0.08 solar masses",
+      "fusion threshold",
+      "80 jupiters"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "red dwarf",
+      "brown dwarf",
+      "star formation"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0104",
+    "question": "Why do massive stars shine much brighter than small stars?",
+    "answer": "Stronger self-gravity squeezes massive cores hotter and denser, making nuclear fusion reactions proceed vastly faster and elevating surface temperature and radius simultaneously (roughly L ∝ M^3.5).",
+    "category": "Cosmic Builder",
+    "subcategory": "Star Formation & Black Holes",
+    "keywords": [
+      "massive star brightness",
+      "m^3.5",
+      "fusion rate"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "luminosity",
+      "main sequence",
+      "stellar mass"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0105",
+    "question": "What happens when you replace a star in a sandbox with a black hole of the exact same mass?",
+    "answer": "Outside the original star's radius, every planet's orbit remains *completely unchanged*! Light and heat vanish, of course, because the event horizon traps photons—but distant gravity depends strictly on total mass M.",
+    "category": "Cosmic Builder",
+    "subcategory": "Star Formation & Black Holes",
+    "keywords": [
+      "replace star black hole",
+      "unchanged orbit",
+      "mass"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "black hole myth",
+      "event horizon",
+      "gravity"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0106",
+    "question": "What is the innermost stable circular orbit (ISCO) around a black hole?",
+    "answer": "General relativity forbids stable circular orbits arbitrarily close to a black hole. For a non-rotating Schwarzschild black hole, the ISCO sits at 3 × Rs (six gravitational radii); closer gas spirals irreversibly into the horizon.",
+    "category": "Cosmic Builder",
+    "subcategory": "Star Formation & Black Holes",
+    "keywords": [
+      "isco",
+      "3 rs",
+      "black hole orbit"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "accretion disk",
+      "general relativity",
+      "Schwarzschild"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0107",
+    "question": "Why do black holes in simulations distort stars visually behind them?",
+    "answer": "Strong spacetime curvature bends passing light rays around the black hole (gravitational lensing), warping background stars into curved arcs and bending the far back of the accretion disk visibly up over the top and bottom of the shadow.",
+    "category": "Cosmic Builder",
+    "subcategory": "Star Formation & Black Holes",
+    "keywords": [
+      "gravitational lensing black hole",
+      "accretion warp",
+      "interstellar"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Einstein ring",
+      "photon sphere",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0108",
+    "question": "What happens if two black holes spiral together in a binary?",
+    "answer": "They radiate orbital energy away as gravitational waves, shrinking their orbit faster and faster until they merge into a single larger spinning black hole—shedding several percent of their combined mass purely as E = mc² spacetime ripples.",
+    "category": "Cosmic Builder",
+    "subcategory": "Star Formation & Black Holes",
+    "keywords": [
+      "black hole merger",
+      "mass lost to waves",
+      "e=mc2"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "gravitational waves",
+      "LIGO",
+      "ringdown"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0109",
+    "question": "Why can't normal chemical rockets hover permanently right outside an event horizon?",
+    "answer": "Because the gravitational acceleration diverges steeply near the horizon, finite-thrust rockets cannot overcome spacetime curvature once inside or near extreme radial wells; escaping requires enormous proper acceleration before crossing Rs.",
+    "category": "Cosmic Builder",
+    "subcategory": "Star Formation & Black Holes",
+    "keywords": [
+      "hover near event horizon",
+      "infinite acceleration",
+      "rs"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "black hole",
+      "relativity",
+      "escape"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0110",
+    "question": "What is a protoplanetary disk's typical lifespan around a newborn star?",
+    "answer": "Observations show dusty gas disks typically persist for about 1 to 10 million years before planet formation, stellar UV winds, and accretion clear the gas away—leaving rocky planets, ice giants, and asteroid/debris belts.",
+    "category": "Cosmic Builder",
+    "subcategory": "Star Formation & Black Holes",
+    "keywords": [
+      "protoplanetary disk lifespan",
+      "10 million years",
+      "photoevaporation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "planet formation",
+      "T Tauri",
+      "JWST"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0111",
+    "question": "What is the difference between a rocky inner system and an outer giant system?",
+    "answer": "Inside the frost line, heat keeps only metals and rock solid, creating compact terrestrial planets. Outside the frost line, abundant solid ice lets cores grow fast enough to sweep up massive hydrogen-helium atmospheres.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "inner rocky outer giant",
+      "frost line",
+      "system architecture"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "terrestrial",
+      "gas giant",
+      "accretion"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0112",
+    "question": "How does Cosmic Builder store my custom planetary systems permanently?",
+    "answer": "Signed-in users can click Save to persist multi-page system structures (`pages_data`) securely to COSMOS's backend Cloud SQL database (`cosmos_systems`), scoped strictly to your verified Firebase account UID.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "save system",
+      "cloud sql",
+      "cosmos_systems",
+      "account"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cosmic Builder",
+      "persistence",
+      "Saved Builds"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0113",
+    "question": "How do I load or delete a previously saved build in Cosmic Builder?",
+    "answer": "Open the Saved Builds modal inside Cosmic Builder to view all systems saved under your account, click any build to restore it onto the 3D canvas, or delete old builds permanently with confirmation.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "load build",
+      "delete build",
+      "saved builds modal"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cosmic Builder",
+      "account",
+      "CRUD"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0114",
+    "question": "Can another user view or delete my private Cosmic Builder saves?",
+    "answer": "No. Every `/api/user/cosmoses` endpoint enforces server-side Firebase token verification and filters strictly by the authenticated caller's verified UID—blocking cross-user reads or deletions with 403/404.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "build privacy",
+      "user isolation",
+      "firebase auth"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "security",
+      "Cloud SQL",
+      "ownership"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0115",
+    "question": "What is the maximum number of pages or objects I can organize in Cosmic Builder?",
+    "answer": "Cosmic Builder supports multi-page workspaces so you can keep multiple star systems, comparisons, or teaching models in one organized build—keeping object counts reasonable for smooth mobile/desktop GPU frame rates.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "multi-page workspace",
+      "cosmic builder",
+      "objects"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "performance",
+      "organization",
+      "sandbox"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0116",
+    "question": "Can J.A.R.V.I.S. forge a new planet or star inside Cosmic Builder for me?",
+    "answer": "Yes! When Cosmic Builder is open, ask J.A.R.V.I.S. to create a celestial body (naming type, gravity, atmosphere, or color), and it dispatches a live builder synthesis event directly into your active scene.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "jarvis create planet",
+      "synthesis command",
+      "cosmic builder"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI",
+      "automation",
+      "sandbox"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0117",
+    "question": "Why does the cursor turn into a crosshair inside Cosmic Builder on desktop?",
+    "answer": "Desktop fine-pointer screens intentionally display a precision crosshair cursor (`body.builder-active`) when a placement tool is active so positioning planets and orbits feels exact. Touch devices hide the custom ring automatically.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "crosshair cursor",
+      "builder-active",
+      "placement"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "desktop",
+      "touch",
+      "UX"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0118",
+    "question": "How do I place a planet neatly onto a circular orbital ring?",
+    "answer": "Select your planet tool, hover at the desired radial distance from your central star, click to drop it, and verify its orbital parameters in the Inspector drawer so mass, gravity, and label stay crystal clear.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "place planet",
+      "inspector drawer",
+      "orbital ring"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cosmic Builder",
+      "controls",
+      "sandbox"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0119",
+    "question": "Why do large gas giants clear neighboring small rocks in a sandbox?",
+    "answer": "Stronger gravitational reach (wider Hill sphere) lets giant planets fling small bodies inward toward the star, capture them as moons, or eject them completely out of the system.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "clearing neighborhood",
+      "hill sphere",
+      "gas giant"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "planet formation",
+      "Jupiter",
+      "IAU"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0120",
+    "question": "How can students recreate the Solar System's inner planets in Cosmic Builder?",
+    "answer": "Add a central G-type yellow star, place Mercury, Venus, Earth, and Mars at progressively wider radii with realistic relative gravities (3.7, 8.87, 9.81, and 3.72 m/s²), and label their atmospheric differences.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "recreate solar system",
+      "inner planets",
+      "gravity values"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "education",
+      "Cosmic Builder",
+      "project"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0121",
+    "question": "How do you design a plausible habitable exomoon in Cosmic Builder?",
+    "answer": "Orbit an Earth-sized rocky moon safely outside a giant planet's intense radiation belt and Roche limit while keeping the host giant inside the star's habitable zone, balancing both stellar sunlight and gentle tidal warming.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "habitable exomoon",
+      "radiation belt",
+      "roche limit"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "astrobiology",
+      "Jupiter",
+      "Pandora"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0122",
+    "question": "What happens in a 'hot Jupiter' migration experiment?",
+    "answer": "Moving a massive gas giant inward through a young system strongly perturbs inner orbits, either tossing rocky planets out or herding them into tight eccentric paths—showing why Jupiter staying at 5.2 AU helped keep Earth stable.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "hot jupiter experiment",
+      "migration",
+      "stability"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Jupiter",
+      "Solar System",
+      "exoplanets"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0123",
+    "question": "Can I compare gravity on Mars versus Earth directly inside Cosmic Builder?",
+    "answer": "Yes—place both planets side by side, open the Inspector panel to compare surface gravity (3.72 vs 9.81 m/s²), diameter, and atmosphere notes, and explain how a 60 kg student weighs ~223 N on Mars versus ~589 N on Earth.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "compare mars earth gravity",
+      "weight calculation",
+      "inspector"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cosmic Builder",
+      "education",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0124",
+    "question": "Why do rings stay thin and flat instead of forming a thick ball around Saturn?",
+    "answer": "Any ring particles orbiting slightly above or below the equator collide gently with others on every crossing, losing vertical velocity while preserving equatorial spin—settling the rings into a remarkably flat sheet.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "flat rings",
+      "collisions",
+      "vertical velocity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Saturn",
+      "protoplanetary disk",
+      "angular momentum"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0125",
+    "question": "What happens if two planets are placed on the exact same orbital radius opposite each other?",
+    "answer": "A 180°-opposite placement (L3) is *unstable*—tiny gravitational nudges quickly cause one to drift closer until they collide or exchange energy dramatically. Only 60°-ahead/behind Trojan points (L4/L5) stay stably balanced.",
+    "category": "Cosmic Builder",
+    "subcategory": "Building Planetary Systems",
+    "keywords": [
+      "opposite orbit",
+      "l3 unstable",
+      "trojan l4 l5"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Lagrange points",
+      "stability",
+      "simulation"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0126",
+    "question": "How do I pan, zoom, and rotate the 3D scene in Cosmic Builder on a laptop?",
+    "answer": "Left-click drag orbits around your system, right-click drag (or Shift+drag) pans the center focus, and scroll wheel zooms smoothly toward or away from your planets.",
+    "category": "Cosmic Builder",
+    "subcategory": "Simulation Controls",
+    "keywords": [
+      "mouse controls",
+      "orbit pan zoom",
+      "cosmic builder"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "3D canvas",
+      "laptop",
+      "OrbitControls"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0127",
+    "question": "How do I navigate Cosmic Builder on a tablet or mobile phone?",
+    "answer": "Use one finger to orbit smoothly around the system, two-finger pinch to zoom in/out, and tap the compact toolbar toggle to open or close the Inspector drawer so the 3D canvas keeps maximum screen space.",
+    "category": "Cosmic Builder",
+    "subcategory": "Simulation Controls",
+    "keywords": [
+      "tablet controls",
+      "mobile pinch",
+      "inspector drawer"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "responsive",
+      "touch",
+      "Cosmic Builder"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0128",
+    "question": "Why does the Inspector drawer start collapsed on smaller screens?",
+    "answer": "On phones and narrow tablets, keeping property editors collapsed by default prevents them from hiding your planets behind modal chrome; tap any body or the inspector toggle to reveal controls instantly.",
+    "category": "Cosmic Builder",
+    "subcategory": "Simulation Controls",
+    "keywords": [
+      "collapsed drawer",
+      "mobile ux",
+      "viewport"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "responsive",
+      "Cosmic Builder",
+      "3D"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0129",
+    "question": "What is the difference between deleting a planet and clearing a page?",
+    "answer": "Deleting a single body removes only the selected planet or star while preserving the rest of the system. Clearing/resetting a page wipes that page's canvas so you can start a fresh layout cleanly.",
+    "category": "Cosmic Builder",
+    "subcategory": "Simulation Controls",
+    "keywords": [
+      "delete body",
+      "clear page",
+      "cosmic builder"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "controls",
+      "undo",
+      "workspace"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0130",
+    "question": "How do I switch between Orbit (3D) view and clean labeling when presenting?",
+    "answer": "Toggle label overlays and camera zoom so planet names remain legible on projectors without overlapping, and hide side tool panels while walking viewers through your designed star system.",
+    "category": "Cosmic Builder",
+    "subcategory": "Simulation Controls",
+    "keywords": [
+      "presentation view",
+      "labels",
+      "projector"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cosmic Builder",
+      "teacher",
+      "demo"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0131",
+    "question": "Why is my newly saved Cosmic Builder build not visible on another browser?",
+    "answer": "Verify you are signed into the exact same Firebase email/Google account on both devices and click Refresh inside the Saved Builds modal. Builds are isolated strictly per account.",
+    "category": "Cosmic Builder",
+    "subcategory": "Simulation Controls",
+    "keywords": [
+      "missing save",
+      "different browser",
+      "same account"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cloud SQL",
+      "sync",
+      "auth"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0132",
+    "question": "What should I do if clicking Save shows an authentication error?",
+    "answer": "Your session token may have expired or disconnected. Sign in again via the Key Portal so the backend receives a fresh verified Bearer token before re-saving your build.",
+    "category": "Cosmic Builder",
+    "subcategory": "Simulation Controls",
+    "keywords": [
+      "save auth error",
+      "expired token",
+      "key portal"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "401",
+      "retry",
+      "Cosmic Builder"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0133",
+    "question": "How does COSMOS prevent corrupted or oversized builds from breaking saves?",
+    "answer": "The backend validates `POST /api/user/cosmoses` payloads with strict Zod schemas, safe `systemId` regex rules, and maximum JSON payload limits before writing parameterized SQL updates.",
+    "category": "Cosmic Builder",
+    "subcategory": "Simulation Controls",
+    "keywords": [
+      "zod validation",
+      "systemid",
+      "payload limit"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "security",
+      "Cloud SQL",
+      "API"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0134",
+    "question": "What are the keyboard-accessible actions inside Cosmic Builder modals?",
+    "answer": "All Saved Builds, confirmation, and Inspector overlays support `Tab` focus cycling, `Enter` confirmation, and `Escape` dismissal—keeping navigation smooth without relying solely on dragging.",
+    "category": "Cosmic Builder",
+    "subcategory": "Simulation Controls",
+    "keywords": [
+      "keyboard modals",
+      "escape",
+      "accessibility"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "a11y",
+      "Cosmic Builder",
+      "UI"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0135",
+    "question": "Can I use Cosmic Builder without Gemini being online?",
+    "answer": "Yes! Placing bodies, running 3D React Three Fiber rendering, inspecting properties, and saving/loading systems to Cloud SQL require zero Gemini API calls.",
+    "category": "Cosmic Builder",
+    "subcategory": "Simulation Controls",
+    "keywords": [
+      "offline cosmic builder",
+      "no gemini",
+      "r3f"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "reliability",
+      "saves",
+      "3D"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0136",
+    "question": "What is the Roche sphere vs. Hill sphere?",
+    "answer": "The Hill sphere defines where a planet holds moons stably against the Sun's pull (outer limit). The Roche limit defines the *inner* closest boundary where planetary tides tear a loosely bound moon into rings.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "hill sphere vs roche limit",
+      "inner outer limit"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "moons",
+      "rings",
+      "tidal force"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0137",
+    "question": "How does tidal locking dissipate orbital energy into heat?",
+    "answer": "If a moon spins faster or slower than its orbit, tidal bulges shift slightly ahead or behind the line to the planet. Gravity pulls back on the displaced bulge, applying torque to synchronize rotation while warming the interior by friction.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "tidal dissipation",
+      "bulge torque",
+      "synchronization"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "tidal locking",
+      "Io",
+      "Moon"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0138",
+    "question": "Why do astronauts bounce effortlessly on the Moon?",
+    "answer": "The Moon's surface gravity is only ~1.62 m/s² (about 16.5% of Earth's 9.81 m/s²), so the same upward leg impulse launches an astronaut roughly six times higher (ignoring heavy spacesuit mass!).",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "moon gravity",
+      "1.62 m/s2",
+      "one sixth"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "jumping",
+      "Apollo",
+      "mass vs weight"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0139",
+    "question": "Does a hollow spherical shell of uniform mass exert any gravity inside it?",
+    "answer": "No! By Newton's Shell Theorem, gravitational pulls from every direction inside a uniform hollow sphere cancel out perfectly to zero net gravity everywhere inside—and outside it acts as a single point mass at the center.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "shell theorem",
+      "hollow sphere",
+      "zero gravity inside"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "calculus",
+      "Newton",
+      "spherical symmetry"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0140",
+    "question": "What happens to gravity as you descend halfway toward Earth's center (ideal uniform sphere)?",
+    "answer": "By the Shell Theorem, outer shells above you cancel out, leaving only the interior sphere of radius r. Gravity decreases linearly toward zero at Earth's center (g(r) = g₀ r/R)—though in real Earth, the dense iron core keeps g high down to the core-mantle boundary!",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "gravity inside earth",
+      "linear decrease",
+      "iron core"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Shell Theorem",
+      "density",
+      "PREM"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0141",
+    "question": "What is tidal force scaling with distance?",
+    "answer": "While gravitational *force* weakens as 1/r², differential *tidal force* (stretching across an object's diameter) weakens much faster—as **1/r³**. That is why the Moon produces stronger tides on Earth than the vastly more massive but far more distant Sun!",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "tidal force 1/r3",
+      "moon vs sun tides",
+      "inverse cube"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "differential gravity",
+      "ocean tides",
+      "Roche limit"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0142",
+    "question": "What are spring tides and neap tides?",
+    "answer": "At Full and New Moon, the Sun, Earth, and Moon align, combining tidal bulges into higher-than-average *spring tides*. At First and Third Quarter, they stand at 90°, partially canceling into milder *neap tides*.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "spring tide",
+      "neap tide",
+      "moon alignment"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ocean tides",
+      "Sun",
+      "quarter moon"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0143",
+    "question": "Why does the Sun exert stronger absolute gravity on Earth than the Moon, yet smaller tides?",
+    "answer": "Sun gravity on Earth is ~179× stronger than the Moon's, keeping Earth in orbit. However, tides depend on the *gradient* (1/r³ difference between Earth's near and far sides); because the Moon is ~390× closer, its tidal stretch is ~2.2× larger than the Sun's!",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "sun vs moon gravity",
+      "tidal gradient",
+      "2.2 times"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "1/r3",
+      "tides",
+      "orbit"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0144",
+    "question": "What is gravitational redshift in a star or planet's light?",
+    "answer": "Photons climbing out of a gravitational well lose energy—shifting slightly toward longer red wavelengths (Δλ/λ ≈ GM / Rc²). This tiny shift has been measured precisely in Earth laboratories (Pound-Rebka) and white dwarf spectra.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "gravitational redshift",
+      "pound-rebka",
+      "general relativity"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "photons",
+      "energy",
+      "white dwarf"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0145",
+    "question": "Does GPS have to account for Einstein's relativity?",
+    "answer": "Yes! Because GPS satellites orbit faster (special relativity slows clocks ~7 μs/day) and higher in weaker gravity (general relativity speeds clocks ~45 μs/day), their atomic clocks gain a net ~38 μs per day—which would drift positions by ~10 km daily if uncorrected!",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "gps relativity",
+      "38 microseconds",
+      "atomic clock"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "time dilation",
+      "general relativity",
+      "navigation"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0146",
+    "question": "What is the equivalence principle?",
+    "answer": "Einstein's equivalence principle states that locally, being accelerated upward inside a windowless rocket at 9.81 m/s² is physically indistinguishable from standing motionless in Earth's 9.81 m/s² gravitational field—forming the cornerstone of general relativity.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "equivalence principle",
+      "elevator thought experiment",
+      "einstein"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "general relativity",
+      "inertial mass",
+      "gravitational mass"
+    ],
+    "source": [
+      {
+        "name": "NIST",
+        "url": "https://physics.nist.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0147",
+    "question": "What is a 'gravitational wave' memory effect?",
+    "answer": "Unlike ordinary passing ripples that leave detector mirrors back where they started, extreme asymmetric mergers also produce a tiny permanent shift in the proper distance between free-floating test masses called the nonlinear memory effect—a target for LIGO/LISA.",
+    "category": "Cosmic Builder",
+    "subcategory": "Gravity",
+    "keywords": [
+      "memory effect",
+      "gravitational waves",
+      "permanent shift"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "LIGO",
+      "LISA",
+      "general relativity"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "uncertain": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0148",
+    "question": "What is a geosynchronous orbit versus a geostationary orbit?",
+    "answer": "Both share a ~23h 56m sidereal period. A *geostationary* orbit is strictly circular and equatorial (stays parked over one spot). A *geosynchronous* orbit can be tilted or elliptical, tracing a figure-8 (analemma) across the sky daily while returning to the same spot every 24 sidereal hours.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "geosynchronous vs geostationary",
+      "analemma",
+      "inclination"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "satellite",
+      "period",
+      "equator"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0149",
+    "question": "What is a graveyard orbit for old geostationary satellites?",
+    "answer": "Rather than wasting huge fuel crashing high GEO satellites back through Earth's atmosphere, retired satellites fire upward a few hundred kilometers above GEO into a regulated 'graveyard orbit' so they never collide with active communications satellites.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "graveyard orbit",
+      "geo disposal",
+      "space debris"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "sustainability",
+      "satellite",
+      "end of life"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-PHYS-0150",
+    "question": "Why do interplanetary probes use Earth flybys even after leaving Earth?",
+    "answer": "Launching a heavy probe straight onto a direct trajectory to Jupiter, Saturn, or the outer Solar System requires massive rockets. Looping back for Venus/Earth gravity assists multiplies orbital energy economically—making missions like Cassini, Galileo, and Europa Clipper possible.",
+    "category": "Cosmic Builder",
+    "subcategory": "Orbital Mechanics",
+    "keywords": [
+      "earth gravity assist",
+      "venus flyby",
+      "cassini"
+    ],
+    "difficulty": "intermediate",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "slingshot",
+      "delta-v",
+      "mission design"
+    ],
+    "source": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  }
+]

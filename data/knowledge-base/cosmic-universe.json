@@ -1,0 +1,3010 @@
+[
+  {
+    "id": "COSMOS-UNIV-0001",
+    "question": "What is the Cosmic Universe (Creator & Quiz) world in COSMOS?",
+    "answer": "Cosmic Universe is COSMOS's interactive hand-gesture universe experience where you can sculpt, explore, and manipulate 3D cosmic systems using live webcam hand gestures (or virtual controls) and test your astronomy knowledge in the integrated Knowledge Quest quiz.",
+    "category": "Cosmic Universe",
+    "subcategory": "Overview",
+    "keywords": [
+      "cosmic universe",
+      "creator and quiz",
+      "hand gestures"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Explore Worlds",
+      "Knowledge Quest",
+      "MediaPipe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0002",
+    "question": "Is Creator & Quiz separate from Cosmic Universe?",
+    "answer": "No—they are the exact same unified world module located at position 02 in the COSMOS World Selector, right between Cosmic Explorer (01) and Cosmic Builder (03).",
+    "category": "Cosmic Universe",
+    "subcategory": "Overview",
+    "keywords": [
+      "creator and quiz",
+      "cosmic universe",
+      "world 02"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "World Selector",
+      "navigation",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0003",
+    "question": "How does hand gesture tracking work in Cosmic Universe?",
+    "answer": "COSMOS uses MediaPipe Hands running locally in your browser to detect 21 3D hand landmarks from your webcam feed in real time. No video frames are uploaded to external AI servers—only landmark coordinates drive your cosmic interactions.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "hand tracking",
+      "mediapipe",
+      "21 landmarks",
+      "privacy"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "webcam",
+      "gestures",
+      "Cosmic Universe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0004",
+    "question": "Which hand gestures control the 3D universe?",
+    "answer": "Open palm expands or pans views, pinch/thumb-index brings objects into focus or triggers selection, fist condenses or holds motion, and horizontal hand sweeps rotate or navigate between cosmic layers. On-screen gesture guides highlight active recognition.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "hand gestures",
+      "pinch",
+      "open palm",
+      "fist"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "navigation",
+      "controls",
+      "tracking"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0005",
+    "question": "Do I need a webcam to use Cosmic Universe?",
+    "answer": "No. If your device has no webcam or you deny camera access, COSMOS automatically provides mouse, trackpad, touch, and virtual gesture simulator controls so you can explore, build, and complete quizzes smoothly.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "no webcam",
+      "virtual simulator",
+      "touch controls"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "accessibility",
+      "mobile",
+      "fallback"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0006",
+    "question": "How does the webcam handle privacy inside Cosmic Universe?",
+    "answer": "Camera video is processed locally on your device inside the browser using MediaPipe Hands. COSMOS does not record, store, or transmit your webcam video stream to backend servers or third-party AI APIs.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "webcam privacy",
+      "local processing",
+      "mediapipe"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "security",
+      "Privacy Policy",
+      "camera"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0007",
+    "question": "What lighting works best for accurate hand gesture tracking?",
+    "answer": "Face an even, soft front light (like a window or desk lamp) against a plain contrasting background, keep your full hand inside the camera frame about 40–70 cm away, and avoid strong backlighting behind your shoulder.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "lighting",
+      "gesture accuracy",
+      "camera tips"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "webcam",
+      "MediaPipe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0008",
+    "question": "Why is my hand gesture slightly jittery or lagging?",
+    "answer": "Jitter usually comes from dim lighting, motion blur, rapid hand movement, or high CPU/GPU load from other browser tabs. Closing extra heavy tabs, slowing down your pinch gesture, and improving front lighting stabilize landmark tracking immediately.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "gesture lag",
+      "jitter",
+      "troubleshooting"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "CPU",
+      "lighting",
+      "smooth tracking"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0009",
+    "question": "Can I use two hands at the same time in Cosmic Universe?",
+    "answer": "Depending on mode, MediaPipe tracks hands continuously, and pinch/zoom interactions respond cleanly to your primary dominant hand while avoiding conflicting dual-hand gestures that can confuse depth scaling.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "two hands",
+      "pinch zoom",
+      "gesture mode"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "tracking",
+      "MediaPipe",
+      "controls"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0010",
+    "question": "How do I use the Gesture Tutorial widget?",
+    "answer": "Once inside a world that supports gesture navigation, click the Gesture Tutorial badge to review live visual icons for supported poses (open palm, pinch, swipe, fist) and practice without changing your saved builds.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "gesture tutorial",
+      "guide",
+      "widget"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "help",
+      "onboarding",
+      "controls"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0011",
+    "question": "Why does the Gesture Tutorial widget show 'hand detected' with no action?",
+    "answer": "Some interactions require holding a pose steadily for a brief debounce interval (~150–300 ms) to avoid accidental triggers while moving your hand across the frame. Keep your palm centered inside the detection guide box.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "debounce",
+      "no action",
+      "pose hold"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "tracking",
+      "tutorial"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0012",
+    "question": "Can I turn off hand gesture tracking while staying in Cosmic Universe?",
+    "answer": "Yes. Click the Camera/Gesture toggle off at any time to release the webcam stream immediately and switch seamlessly to mouse, keyboard, or touch interaction.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "disable camera",
+      "toggle tracking",
+      "stop webcam"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "privacy",
+      "controls",
+      "Cosmic Universe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0013",
+    "question": "Does hand gesture tracking work on mobile phones and tablets?",
+    "answer": "Mobile browsers that support `getUserMedia` can run camera tracking, though touch gestures (single-finger drag to rotate, two-finger pinch to zoom) are recommended on phones and tablets for smoother performance and battery life.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "mobile gestures",
+      "tablet",
+      "touch zoom"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "battery",
+      "WebGL",
+      "responsive"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0014",
+    "question": "Why did my browser block the camera in Cosmic Universe?",
+    "answer": "Cameras are blocked when permission was previously denied, when another app (Zoom, Meet, Teams) holds the camera exclusively, or when the page is served over insecure HTTP instead of HTTPS/localhost.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "camera blocked",
+      "permission denied",
+      "https"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "browser settings",
+      "webcam"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0015",
+    "question": "How do I re-enable camera permissions in Chrome or Edge?",
+    "answer": "Click the tune/lock icon to the left of the browser address bar, switch Camera from 'Block' to 'Allow', and refresh the page. Make sure no video-conferencing app is locking the webcam.",
+    "category": "Cosmic Universe",
+    "subcategory": "Camera Permissions",
+    "keywords": [
+      "chrome camera permission",
+      "edge",
+      "allow camera"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "address bar",
+      "troubleshooting",
+      "privacy"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0016",
+    "question": "How do I re-enable camera permissions in Safari?",
+    "answer": "On macOS Safari, go to Safari → Settings for This Website → Camera → Allow. On iPhone/iPad Safari, open Settings → Safari → Camera and verify access is enabled for websites.",
+    "category": "Cosmic Universe",
+    "subcategory": "Camera Permissions",
+    "keywords": [
+      "safari camera permission",
+      "ios",
+      "macos"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "privacy",
+      "webcam",
+      "troubleshooting"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0017",
+    "question": "How do I fix a 'NotReadableError' or 'Could not start video source' error?",
+    "answer": "That message means your OS or another running application currently locks the webcam hardware. Close Zoom, Discord, OBS, or extra browser tabs using the camera, then retry activating gesture mode.",
+    "category": "Cosmic Universe",
+    "subcategory": "Camera Permissions",
+    "keywords": [
+      "notreadableerror",
+      "video source",
+      "camera busy"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "webcam",
+      "OS"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0018",
+    "question": "What does 'NotFoundError: Requested device not found' mean?",
+    "answer": "The browser could not detect any connected video camera device. Plug in an external USB webcam (or check hardware camera privacy switches/drivers), or use the built-in virtual gesture controls instead.",
+    "category": "Cosmic Universe",
+    "subcategory": "Camera Permissions",
+    "keywords": [
+      "notfounderror",
+      "no camera found",
+      "usb webcam"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "virtual controls",
+      "troubleshooting",
+      "driver"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0019",
+    "question": "Why does the camera fail inside an embedded iframe preview?",
+    "answer": "Browsers require explicit `camera=(self)` permissions policies on iframes. If an embedded host restricts camera access, open the app directly in its own browser tab or switch to mouse/touch/virtual mode.",
+    "category": "Cosmic Universe",
+    "subcategory": "Camera Permissions",
+    "keywords": [
+      "iframe camera",
+      "permissions policy",
+      "embed"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "HTTPS",
+      "browser",
+      "fallback"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0020",
+    "question": "Is the webcam turned off automatically when I leave Cosmic Universe?",
+    "answer": "Yes. When you switch worlds or disable gesture tracking, the component cleanup calls `track.stop()` on active media tracks so your camera indicator light turns off promptly.",
+    "category": "Cosmic Universe",
+    "subcategory": "Camera Permissions",
+    "keywords": [
+      "camera indicator light",
+      "cleanup",
+      "track stop"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "privacy",
+      "webcam",
+      "browser"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0021",
+    "question": "What can I create inside Cosmic Universe's Creator tab?",
+    "answer": "You can spawn and sculpt interactive particle galaxies, adjust gravity and expansion behavior, summon stars, nebulae, and rings, trigger Big Bang expansion bursts, and manipulate your scene visually in 3D space.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creating a Universe",
+    "keywords": [
+      "create universe",
+      "creator tab",
+      "particles",
+      "stars"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "nebulae",
+      "gravity",
+      "Big Bang"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0022",
+    "question": "What is the difference between Cosmic Universe Creator and Cosmic Builder?",
+    "answer": "Cosmic Universe focuses on experiential gesture-driven creation, cosmic visual effects, spacetime visualization, J.A.R.V.I.S. voice/text guidance, and quizzes. Cosmic Builder (World 03) is a dedicated multi-page 3D orbital mechanics sandbox with saved Cloud SQL system builds.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creating a Universe",
+    "keywords": [
+      "cosmic universe vs builder",
+      "difference",
+      "saved builds"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cosmic Builder",
+      "World 02",
+      "World 03"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0023",
+    "question": "What happens when I trigger a Big Bang particle effect in Cosmic Universe?",
+    "answer": "A rapid radial burst launches thousands of glowing particles outward from a central singularity with color gradients resembling primordial plasma cooling into galaxies, allowing you to inspect expansion visually.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creating a Universe",
+    "keywords": [
+      "big bang effect",
+      "particle burst",
+      "singularity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "expansion",
+      "animation",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0024",
+    "question": "How does the Spacetime tab visualize gravity in Cosmic Universe?",
+    "answer": "It renders a curved 3D spacetime fabric grid that dips downward proportionally to central mass, illustrating Einstein's geometric intuition of gravity as curved spacetime rather than an invisible rope.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creating a Universe",
+    "keywords": [
+      "spacetime grid",
+      "curved spacetime",
+      "einstein"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "general relativity",
+      "gravity well",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0025",
+    "question": "Can I zoom and rotate the 3D scene smoothly with a mouse or touchscreen?",
+    "answer": "Yes. Drag with one finger or left-click drag to orbit around your universe, scroll wheel or two-finger pinch to zoom in/out, and reset framing cleanly whenever needed.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creating a Universe",
+    "keywords": [
+      "orbit controls",
+      "zoom",
+      "touch",
+      "mouse"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "pinch zoom",
+      "3D navigation",
+      "camera"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0026",
+    "question": "How does the J.A.R.V.I.S. tab inside Cosmic Universe work?",
+    "answer": "Inside Cosmic Universe you can chat with J.A.R.V.I.S. directly—backed by the shared COSMOS Knowledge Engine—to ask astronomy questions, understand active simulations, or generate celestial concepts right alongside the visuals.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creating a Universe",
+    "keywords": [
+      "jarvis tab",
+      "cosmic universe",
+      "shared knowledge engine"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI",
+      "questions",
+      "offline KB"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0027",
+    "question": "Why do particle colors represent temperature in Cosmic Universe?",
+    "answer": "COSMOS follows astrophysical conventions inspired by blackbody emission: cool gas and dust appear deep red/amber, Sun-like plasma glows gold/cream, and energetic young stars or ionized gas shimmer bright blue/cyan/violet.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creating a Universe",
+    "keywords": [
+      "particle colors",
+      "blackbody",
+      "temperature"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "stars",
+      "visualization",
+      "nebula"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0028",
+    "question": "What should I do if the 3D canvas looks blank or black?",
+    "answer": "First verify WebGL is enabled in your browser hardware settings, refresh once if CDN scripts were still loading, and try resetting camera focus. On older mobile GPUs, close background tabs to free GPU memory.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creating a Universe",
+    "keywords": [
+      "blank canvas",
+      "black screen",
+      "webgl"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "troubleshooting",
+      "GPU",
+      "hardware acceleration"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0029",
+    "question": "Why does the 3D scene run slower on older phones or laptops?",
+    "answer": "Real-time WebGL particle rendering consumes GPU fill rate. COSMOS automatically caps device pixel ratio (`<= 1.5` on mobile/tablet and `1.0` on software rasterizers) to preserve smooth responsiveness.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creating a Universe",
+    "keywords": [
+      "performance",
+      "slow 3d",
+      "pixel ratio",
+      "webgl"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "adaptive DPR",
+      "mobile",
+      "GPU"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0030",
+    "question": "What happens if my browser loses the WebGL context?",
+    "answer": "Heavy tab switching or mobile memory pressure can trigger a WebGL context loss. Reloading the tab restores the canvas cleanly; COSMOS also keeps your saved builds and quiz progress safely persisted.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creating a Universe",
+    "keywords": [
+      "webgl context lost",
+      "recovery",
+      "reload"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "memory",
+      "mobile",
+      "browser"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0031",
+    "question": "What is the Knowledge Quest quiz inside Cosmic Universe?",
+    "answer": "Knowledge Quest is COSMOS's gamified astronomy and space-science quiz inside Cosmic Universe. It challenges you with curated multi-difficulty questions, tracks streaks and scores, explains correct answers, and saves progress to your account.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "knowledge quest",
+      "quiz",
+      "gamified",
+      "score"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cosmic Universe",
+      "progress",
+      "learning"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0032",
+    "question": "Does Knowledge Quest explain why an answer is right or wrong?",
+    "answer": "Yes. After submitting each answer, Knowledge Quest highlights the right option and displays a clear scientific explanation so mistakes become direct learning moments rather than simple red X marks.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "quiz explanation",
+      "feedback",
+      "learning"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Quest",
+      "misconceptions",
+      "study"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0033",
+    "question": "Is my quiz high score saved when I close the browser?",
+    "answer": "When you are signed in with a valid COSMOS account, your high score and completed missions sync to the backend database (`user_progress`) via authenticated APIs so they persist across sessions.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "quiz score saved",
+      "cloud sql",
+      "progress"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "account",
+      "login",
+      "sync"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0034",
+    "question": "Why wasn't my quiz score saved after refreshing?",
+    "answer": "Score persistence requires an active signed-in Firebase session. If your session expired or you are offline, re-authenticate through the Key Portal and check your connection before finishing a session.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "score not saved",
+      "session expired",
+      "offline"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "authentication",
+      "Key Portal",
+      "sync"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0035",
+    "question": "What topics are covered in the COSMOS quiz?",
+    "answer": "Questions span Solar System planets, moons, stars, black holes, galaxies, cosmology, light-years, space missions, gravity, and foundational astrophysics across beginner to challenging tiers.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "quiz topics",
+      "astronomy",
+      "cosmology",
+      "solar system"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Quest",
+      "study",
+      "difficulty"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0036",
+    "question": "Can teachers use Knowledge Quest for classroom warm-ups?",
+    "answer": "Yes. Teachers can project Cosmic Universe on a screen, poll students aloud for each multiple-choice prompt, discuss misconceptions, and reveal the verified scientific explanation immediately.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "classroom quiz",
+      "teacher",
+      "warm-up"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "education",
+      "Knowledge Quest",
+      "discussion"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0037",
+    "question": "Can I replay Knowledge Quest to beat my high score?",
+    "answer": "Absolutely. You can restart Knowledge Quest as many times as you like; COSMOS stores your personal best score and updates it whenever you set a new record.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "replay quiz",
+      "high score",
+      "practice"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Quest",
+      "mastery",
+      "learning"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0038",
+    "question": "Does Knowledge Quest work offline if Gemini is unavailable?",
+    "answer": "Yes. Quiz questions, scoring, and answer explanations are bundled locally inside COSMOS, so Knowledge Quest runs completely independently of Gemini or external AI APIs.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "offline quiz",
+      "no api needed",
+      "knowledge quest"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "reliability",
+      "local data",
+      "fallback"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0039",
+    "question": "How do I navigate between tabs inside Cosmic Universe?",
+    "answer": "Use the compact horizontal tab bar (`J.A.R.V.I.S.`, `Creator`, `Spacetime`, `Quiz`) at the top of Cosmic Universe. On narrow mobile screens, swipe the tab strip left or right to reach every tab easily.",
+    "category": "Cosmic Universe",
+    "subcategory": "Navigation & Controls",
+    "keywords": [
+      "tabs",
+      "navigation",
+      "cosmic universe",
+      "mobile"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "swipe",
+      "interface",
+      "controls"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0040",
+    "question": "How do I return to the main 8-world selector from Cosmic Universe?",
+    "answer": "Click `Explore Worlds` (or the COSMOS brand home button) in the top navigation bar—or open the menu drawer on mobile/tablet—to jump directly back to the horizontal 8-world selector.",
+    "category": "Cosmic Universe",
+    "subcategory": "Navigation & Controls",
+    "keywords": [
+      "return home",
+      "explore worlds",
+      "navigation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "PlatformNav",
+      "mobile drawer",
+      "route"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0041",
+    "question": "Why do audio beeps play during interactions, and how do I mute them?",
+    "answer": "COSMOS uses lightweight Web Audio synthesizer tones for tactile feedback on taps and quiz chimes. Open the Tactical Settings menu (gear icon) and toggle Audio/Sound off anytime you want complete silence.",
+    "category": "Cosmic Universe",
+    "subcategory": "Navigation & Controls",
+    "keywords": [
+      "mute sound",
+      "audio toggle",
+      "settings"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Tactical Settings",
+      "Web Audio",
+      "accessibility"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0042",
+    "question": "How do I switch cleanly between mouse control and gesture control?",
+    "answer": "Mouse and touch controls always remain active even while the camera gesture widget is minimized. Simply toggle camera tracking on or off from the gesture dock without losing your current 3D view.",
+    "category": "Cosmic Universe",
+    "subcategory": "Navigation & Controls",
+    "keywords": [
+      "mouse vs gesture",
+      "switch mode",
+      "controls"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "webcam",
+      "touch",
+      "camera"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0043",
+    "question": "Why does Cosmic Universe redirect me to the sign-in screen?",
+    "answer": "COSMOS protects all 8 world modules—including Cosmic Universe—behind authenticated access. Sign in via the Neural COSMOS Portal and COSMOS will automatically return you to Cosmic Universe.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "auth redirect",
+      "protected route",
+      "login"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Neural COSMOS Portal",
+      "security",
+      "return URL"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0044",
+    "question": "What does the 'Hand Gesture scripts still loading' notice mean?",
+    "answer": "MediaPipe Hands loads from CDN scripts declared in `index.html`. If your connection is slow or offline, wait a few seconds and retry—or click to use the virtual gesture simulator and touch/mouse controls instead.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "mediapipe loading",
+      "cdn",
+      "offline"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "fallback",
+      "troubleshooting",
+      "webcam"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0045",
+    "question": "Why did my pinch gesture accidentally zoom too far?",
+    "answer": "Move your hand slower and keep your hand roughly 50 cm from the lens so tiny pixel changes do not register as huge depth jumps. Use the Reset Camera button anytime to snap right back to center.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "pinch zoom too fast",
+      "reset camera",
+      "sensitivity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "hand tracking",
+      "controls",
+      "framing"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0046",
+    "question": "Why does scrolling inside Cosmic Universe feel stuck on a phone?",
+    "answer": "Inside full-screen 3D canvases, single-finger drags intentionally rotate the universe (`touch-action: none`). Swipe along the top tab bar or panel headers outside the canvas to switch controls or scroll modals.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "mobile scroll",
+      "touch-action",
+      "canvas"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "3D controls",
+      "phone UX",
+      "responsive"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0047",
+    "question": "Can I take screenshots of my created universe for a school project?",
+    "answer": "Yes—use your device's built-in screenshot shortcut (Win+Shift+S, Cmd+Shift+4, or mobile power+volume) while inside Creator mode to capture high-contrast cosmic visuals for slides or posters.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "screenshot",
+      "school project",
+      "export image"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "presentation",
+      "Creator",
+      "science fair"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0048",
+    "question": "Why does the Spacetime grid appear smaller on landscape phones?",
+    "answer": "Short landscape viewports (`height <= 520px`) automatically compact top bars and side panels so the central 3D simulation stays clearly visible without covering the screen with UI chrome.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "landscape phone",
+      "compact hud",
+      "responsive"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "mobile",
+      "viewport",
+      "3D"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0049",
+    "question": "Can I ask J.A.R.V.I.S. inside Cosmic Universe to explain gravity in the Spacetime tab?",
+    "answer": "Yes—just type 'How does gravity curve spacetime?' or 'Explain black hole event horizons' in J.A.R.V.I.S., and the shared Knowledge Engine pulls verified answers immediately even if external AI is offline.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "jarvis gravity",
+      "spacetime tab",
+      "offline kb"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI",
+      "Knowledge Engine",
+      "black hole"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0050",
+    "question": "Why do keyboard shortcuts not respond right after clicking the webcam feed?",
+    "answer": "Keyboard shortcuts stay suspended while focus sits inside a text input or video dialog. Click once on the open canvas background or close the input field to re-enable shortcuts.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "keyboard shortcuts",
+      "focus",
+      "input"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "controls",
+      "accessibility",
+      "troubleshooting"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0051",
+    "question": "Can I change the colors and scale of particles in Cosmic Universe Creator?",
+    "answer": "Yes—inside Creator mode you can trigger visual transformations, adjust particle intensity and scale through gesture or panel sliders, and cycle between cosmic themes like nebular plasma and star clusters.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creator Functionality",
+    "keywords": [
+      "particle color",
+      "scale",
+      "creator controls"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "sliders",
+      "gestures",
+      "Cosmic Universe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0052",
+    "question": "What does the 'Reset Universe' action do inside Creator mode?",
+    "answer": "Reset clears temporary particle deformations and returns the camera, zoom, and default central distribution back to baseline without affecting your saved Cosmic Builder systems or quiz scores.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creator Functionality",
+    "keywords": [
+      "reset universe",
+      "camera reset",
+      "creator"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "undo",
+      "baseline",
+      "Cosmic Universe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0053",
+    "question": "Why does expanding my palm make particles disperse outward?",
+    "answer": "In gesture mapping, open-palm hand spread increases the outward expansion force factor, simulating cosmic inflation or a dispersing nebula cloud so learners can feel scale changes intuitively.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creator Functionality",
+    "keywords": [
+      "open palm",
+      "dispersion",
+      "expansion force"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "hand gesture",
+      "inflation",
+      "particles"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0054",
+    "question": "Why does closing my hand into a fist pull particles inward?",
+    "answer": "Closing your hand into a fist applies an inward gravitational attractor bias in gesture mode, illustrating how gravity collapses diffuse gas and dust inward to form dense cores and proto-stars.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creator Functionality",
+    "keywords": [
+      "fist gesture",
+      "collapse",
+      "gravity attractor"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "hand tracking",
+      "star formation",
+      "simulation"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0055",
+    "question": "How can I explore inside the nebula clouds created in Cosmic Universe?",
+    "answer": "Zoom inward smoothly using the scroll wheel, two-finger pinch, or steady forward pinch gesture to fly right inside the translucent particle field and observe depth parallax across layers.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creator Functionality",
+    "keywords": [
+      "fly inside nebula",
+      "zoom parallax",
+      "3d depth"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "pinch",
+      "scroll",
+      "camera"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0056",
+    "question": "Does Cosmic Universe run smoothly with reduced motion preferences enabled?",
+    "answer": "COSMOS honors `prefers-reduced-motion: reduce` globally in CSS to tone down intense UI transitions and scanlines, making the experience gentler for motion-sensitive users.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creator Functionality",
+    "keywords": [
+      "reduced motion",
+      "accessibility",
+      "prefers-reduced-motion"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "CSS",
+      "motion sensitivity",
+      "UX"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0057",
+    "question": "Can I interact with Cosmic Universe using voice commands?",
+    "answer": "When voice/microphone access is granted inside J.A.R.V.I.S. or Live Translate, you can dictate questions aloud; voice recognition availability depends on browser support (`SpeechRecognition` / Web Speech API).",
+    "category": "Cosmic Universe",
+    "subcategory": "Creator Functionality",
+    "keywords": [
+      "voice commands",
+      "microphone",
+      "speechrecognition"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Jarvis",
+      "accessibility",
+      "browser"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0058",
+    "question": "What happens if two celestial visuals overlap in the Creator simulation?",
+    "answer": "Cosmic Universe prioritizes smooth real-time aesthetics via additive particle blending, so overlapping stars and glowing nebulae brighten seamlessly like optical light addition without crashing physics.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creator Functionality",
+    "keywords": [
+      "overlapping particles",
+      "additive blending",
+      "brightness"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "WebGL",
+      "visuals",
+      "shaders"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0059",
+    "question": "How can I show Cosmic Universe on a projector in class?",
+    "answer": "Press `F11` (or `Ctrl+Cmd+F` on macOS) for fullscreen mode, maximize browser contrast, and switch to the Spacetime or Creator tab so students in the back row can read orbital grids and galaxy clusters clearly.",
+    "category": "Cosmic Universe",
+    "subcategory": "Creator Functionality",
+    "keywords": [
+      "projector",
+      "fullscreen",
+      "classroom demo"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "teacher",
+      "presentation",
+      "F11"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0060",
+    "question": "Does Cosmic Universe save my live particle hand-sculpting automatically?",
+    "answer": "Cosmic Universe Creator is designed as a real-time ephemeral sandbox for live play and demonstrations. To persist multi-planet solar systems to your account permanently, use Cosmic Builder (World 03).",
+    "category": "Cosmic Universe",
+    "subcategory": "Creator Functionality",
+    "keywords": [
+      "auto save",
+      "ephemeral sandbox",
+      "cosmic builder"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "saved builds",
+      "World 03",
+      "Cloud SQL"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0061",
+    "question": "What is the ideal distance between my hand and the webcam?",
+    "answer": "Keep your hand roughly 40 to 75 centimeters (1.3 to 2.5 feet) from the webcam so all five fingertips remain clearly visible inside the preview frame without clipping at the edges.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "webcam distance",
+      "fingertips",
+      "framing"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "MediaPipe",
+      "hand tracking",
+      "calibration"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0062",
+    "question": "Why do rings or shiny bracelets occasionally confuse hand tracking?",
+    "answer": "Strong glare or high-contrast reflections on metallic jewelry can create false bright spots near fingertips, briefly pulling landmarks off center. Even lighting and avoiding direct glare resolve this.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "jewelry glare",
+      "tracking error",
+      "mediapipe"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "lighting",
+      "accuracy",
+      "troubleshooting"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0063",
+    "question": "Can left-handed and right-handed users both control Cosmic Universe?",
+    "answer": "Yes. MediaPipe detects hand landmarks symmetrically for both left and right hands, so either dominant hand controls pinching, rotation, and expansion equally well.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "left handed",
+      "right handed",
+      "accessibility"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "hand tracking",
+      "MediaPipe",
+      "controls"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0064",
+    "question": "How do I mirror or unmirror my webcam view if gestures feel backwards?",
+    "answer": "Webcam feeds are mirrored horizontally by default so moving your right hand moves the indicator right like looking in a mirror. If an external camera already mirrors the signal, use your OS/camera utility to flip it once.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "mirror webcam",
+      "backwards gesture",
+      "horizontal flip"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "camera",
+      "hand tracking",
+      "controls"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0065",
+    "question": "Does wearing dark gloves affect MediaPipe hand tracking?",
+    "answer": "Yes—gloves hide skin-tone gradients and finger joint creases that landmark neural networks rely on. Bare hands against a contrasting background yield the most reliable tracking.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "gloves",
+      "hand tracking",
+      "neural network"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "accuracy",
+      "MediaPipe",
+      "tips"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0066",
+    "question": "Why does tracking pause when I cover my camera lens or walk away?",
+    "answer": "When zero hands are detected in the video frame, the tracker enters an idle hold state so your universe stays steady where you left it instead of drifting unpredictably.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "idle hold",
+      "no hand detected",
+      "pause"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "stability",
+      "MediaPipe",
+      "camera"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0067",
+    "question": "How much internet data does hand tracking use?",
+    "answer": "Once the MediaPipe model files finish loading into browser cache, ongoing hand tracking runs 100% locally in your CPU/GPU—streaming zero camera video over the network.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "bandwidth",
+      "local tracking",
+      "no video upload"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "privacy",
+      "MediaPipe",
+      "cache"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0068",
+    "question": "What browser performs best for real-time 3D + hand tracking?",
+    "answer": "Up-to-date Chromium browsers (Chrome, Edge, Brave) with hardware acceleration enabled deliver the smoothest combination of WebGL particle shaders and WASM/WebGL MediaPipe inference.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "best browser",
+      "chrome",
+      "hardware acceleration"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "WebGL",
+      "performance",
+      "MediaPipe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0069",
+    "question": "What is the difference between a 'pinch' and a 'grab' gesture?",
+    "answer": "A pinch brings only the thumb tip and index fingertip close together for precision selection or zooming. A fist/grab curls all fingers toward the palm for broader pulling or condensing actions.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "pinch vs grab",
+      "gesture definitions",
+      "thumb index"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "hand tracking",
+      "controls",
+      "tutorial"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0070",
+    "question": "Can I calibrate gesture sensitivity inside Cosmic Universe?",
+    "answer": "Yes—use small, steady hand movements near the center of the camera box, or adjust interaction controls cleanly if your camera has a wide-angle lens that amplifies hand speed.",
+    "category": "Cosmic Universe",
+    "subcategory": "Hand Gestures",
+    "keywords": [
+      "sensitivity",
+      "wide angle lens",
+      "calibration"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "hand tracking",
+      "smoothing",
+      "controls"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0071",
+    "question": "What difficulty levels are available in the Cosmic Universe quiz?",
+    "answer": "Quiz questions span foundational Solar System facts suitable for beginners up through stellar evolution, black holes, cosmology, and orbital physics for intermediate and advanced learners.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "quiz difficulty",
+      "beginner",
+      "advanced"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Knowledge Quest",
+      "learning",
+      "progress"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0072",
+    "question": "How does streak scoring work in Knowledge Quest?",
+    "answer": "Answering multiple astronomy questions correctly in a row builds a streak, reinforcing accuracy and encouraging learners to read feedback carefully rather than guessing rapidly.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "streak scoring",
+      "accuracy",
+      "knowledge quest"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "quiz",
+      "gamification",
+      "high score"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0073",
+    "question": "Can I pause a quiz session and switch to Cosmic Explorer to look up an answer?",
+    "answer": "Yes! Switching tabs or visiting Cosmic Explorer keeps your COSMOS session active, though if you want to test true recall, complete the current quiz round before researching.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "pause quiz",
+      "cosmic explorer",
+      "switch tab"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "study",
+      "recall",
+      "Cosmic Universe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0074",
+    "question": "Why should I read quiz explanations even when I guess correctly?",
+    "answer": "Lucky guesses hide shaky mental models. Reviewing the explanation reinforces the underlying cause—such as why axial tilt rather than Sun distance drives seasons—so you retain it permanently.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "read explanations",
+      "lucky guess",
+      "mastery"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "metacognition",
+      "quiz",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0075",
+    "question": "What if I spot a typo or outdated fact inside a quiz question?",
+    "answer": "Scientific constants and mission counts evolve over time. Use the official NASA/ESA/ISRO links in Science Library to double-check current figures and note any issue for platform maintainers to review.",
+    "category": "Cosmic Universe",
+    "subcategory": "Knowledge Quest Quiz",
+    "keywords": [
+      "outdated fact",
+      "report typo",
+      "verification"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "accuracy",
+      "Science Library",
+      "quality"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0076",
+    "question": "Can I open Cosmic Universe directly via a URL hash or bookmark?",
+    "answer": "Yes—COSMOS maps Cosmic Universe to `#universe/game` (and `/cosmic-universe`). If you are not signed in yet, opening that link sends you through the Neural COSMOS Portal and returns you directly after login.",
+    "category": "Cosmic Universe",
+    "subcategory": "Navigation & Controls",
+    "keywords": [
+      "bookmark url",
+      "deep link",
+      "#universe/game"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "auth redirect",
+      "routing",
+      "Cosmic Universe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0077",
+    "question": "Why do tooltips and side buttons hide automatically on small mobile screens?",
+    "answer": "On phones under 768px width, COSMOS moves extra links into compact menus and scrollable tab bars so buttons stay at least 44px tall and never block the central 3D simulation.",
+    "category": "Cosmic Universe",
+    "subcategory": "Navigation & Controls",
+    "keywords": [
+      "mobile buttons",
+      "44px touch target",
+      "responsive"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "UI",
+      "accessibility",
+      "Cosmic Universe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0078",
+    "question": "How do I exit fullscreen 3D visualization mode?",
+    "answer": "Press `Escape` on desktop keyboards or use the browser's exit-fullscreen bar/gesture on tablets and phones to return immediately to standard navigation chrome.",
+    "category": "Cosmic Universe",
+    "subcategory": "Navigation & Controls",
+    "keywords": [
+      "exit fullscreen",
+      "escape key",
+      "controls"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "keyboard",
+      "mobile",
+      "UI"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0079",
+    "question": "Does the floating J.A.R.V.I.S. button appear inside Cosmic Universe?",
+    "answer": "Cosmic Universe includes its own integrated J.A.R.V.I.S. tab directly inside the workspace so two overlapping chat widgets never clutter your 3D view.",
+    "category": "Cosmic Universe",
+    "subcategory": "Navigation & Controls",
+    "keywords": [
+      "floating jarvis hidden",
+      "integrated tab",
+      "ui"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cosmic Universe",
+      "design",
+      "chat"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0080",
+    "question": "How do I copy a verified J.A.R.V.I.S. answer for my notes?",
+    "answer": "Select the message text normally with your mouse or long-press on mobile to copy it into your notebook or study document—just keep any source citation attached.",
+    "category": "Cosmic Universe",
+    "subcategory": "Navigation & Controls",
+    "keywords": [
+      "copy answer",
+      "study notes",
+      "citation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Jarvis",
+      "notes",
+      "academic honesty"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0081",
+    "question": "How can I tell scale differences when spinning around galaxies in Cosmic Universe?",
+    "answer": "Visual simulations compress colossal astronomical distances logarithmically so planets, stars, and nebulae remain visible in a single frame. Always check Science Library or Cosmic Explorer info cards for real kilometers and light-years.",
+    "category": "Cosmic Universe",
+    "subcategory": "Universe Exploration",
+    "keywords": [
+      "logarithmic scale",
+      "simulation scale",
+      "true distance"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "accuracy",
+      "Cosmic Universe",
+      "visualization"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0082",
+    "question": "Are the particle paths in Spacetime mode physically illustrative or NASA ephemeris data?",
+    "answer": "They are real-time pedagogical visualizations demonstrating gravitational curvature, lensing intuition, and expansion concepts interactively. For real-time NASA orbital/solar telemetry, visit Space Lab.",
+    "category": "Cosmic Universe",
+    "subcategory": "Universe Exploration",
+    "keywords": [
+      "pedagogical visualization",
+      "ephemeris",
+      "space lab"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Spacetime",
+      "accuracy",
+      "NASA"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0083",
+    "question": "Why do stars in the background field appear layered at different brightnesses?",
+    "answer": "COSMOS renders three distinct parallax star layers with varied diameters, temperatures (white, blue, gold, violet), and twinkle speeds to convey authentic 3D depth on flat screens.",
+    "category": "Cosmic Universe",
+    "subcategory": "Universe Exploration",
+    "keywords": [
+      "starfield parallax",
+      "three layers",
+      "depth"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "rendering",
+      "visuals",
+      "colors"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0084",
+    "question": "What causes the shimmering horizon glow around the central singularity?",
+    "answer": "That glow artistically represents hot magnetized plasma inside an accretion disk and photon ring—inspired by relativistic imaging from the Event Horizon Telescope—rather than cold empty darkness.",
+    "category": "Cosmic Universe",
+    "subcategory": "Universe Exploration",
+    "keywords": [
+      "singularity glow",
+      "accretion disk",
+      "eht"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "black hole",
+      "photon sphere",
+      "artistic"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0085",
+    "question": "How can teachers connect Cosmic Universe visuals to Newton and Einstein?",
+    "answer": "Start in Cosmic Universe's Spacetime tab to show gravity as curved geometry, then switch to Cosmic Builder to test inverse-square orbits numerically and compare Newton's equations with Einstein's insight.",
+    "category": "Cosmic Universe",
+    "subcategory": "Universe Exploration",
+    "keywords": [
+      "teach newton einstein",
+      "spacetime",
+      "cosmic builder"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "pedagogy",
+      "gravity",
+      "lesson plan"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0086",
+    "question": "Why is the microphone icon missing or disabled in voice input?",
+    "answer": "Voice dictation requires the Web Speech API, which is supported in Chrome/Edge and newer Safari but may be absent in Firefox or insecure HTTP tabs. Typing works identically in all browsers.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "microphone missing",
+      "web speech api",
+      "firefox"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "HTTPS",
+      "browser support",
+      "fallback"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0087",
+    "question": "What should I do if the hand-tracking preview video turns sideways on a phone?",
+    "answer": "Lock screen orientation momentarily or flip between portrait and landscape once so the browser refreshes video track dimensions cleanly from the camera API.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "sideways camera",
+      "orientation",
+      "mobile"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "portrait",
+      "landscape",
+      "webcam"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0088",
+    "question": "Why does high-brightness HDR or Night Shift alter galaxy colors slightly?",
+    "answer": "OS display filters (Night Shift, True Tone, f.lux, Windows Night Light) warm screen colors toward amber, muting faint cyan and blue nebulae. Pause color filters briefly if inspecting spectra or subtle palettes.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "night shift",
+      "color accuracy",
+      "true tone"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "display",
+      "nebulae",
+      "spectra"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0089",
+    "question": "Why did my animation stutter right after switching into Cosmic Universe?",
+    "answer": "The browser compiles WebGL shaders and loads lazy JavaScript chunks on first visit to a world. Once warm (usually 1–2 seconds), subsequent frames settle smoothly.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "shader compile",
+      "initial stutter",
+      "lazy loading"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "WebGL",
+      "performance",
+      "cache"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0090",
+    "question": "How do I clear cached webcam/gesture preferences cleanly?",
+    "answer": "Open Tactical Settings → Clear Local Data (or clear site storage in browser settings) to reset local preferences. Your saved Firebase/Cloud SQL account progress remains safely stored in the cloud.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "clear local data",
+      "reset preferences",
+      "cache"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Tactical Settings",
+      "storage",
+      "account"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0091",
+    "question": "Why does my laptop fan spin louder while running Cosmic Universe?",
+    "answer": "Continuous 60 FPS WebGL particle rendering keeps the GPU active, increasing heat on thin laptops. Closing background video tabs or switching to static Science Library / Data Studio tabs cools the device immediately.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "laptop fan",
+      "gpu heat",
+      "60 fps"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "battery",
+      "WebGL",
+      "performance"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0092",
+    "question": "Can I use Cosmic Universe without a Google/Gemini API key?",
+    "answer": "Yes! Visual creation, Spacetime mode, hand gestures, Knowledge Quest quizzes, and the 2,000+ offline Q&A knowledge engine inside J.A.R.V.I.S. all operate without any external AI API key.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "no api key",
+      "offline cosmic universe",
+      "knowledge engine"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "reliability",
+      "Jarvis",
+      "quiz"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0093",
+    "question": "What happens if my internet disconnects right in the middle of a quiz?",
+    "answer": "The active quiz continues running seamlessly in browser memory; final account score syncing will simply wait until connectivity returns.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "offline disconnect",
+      "quiz continuity",
+      "sync"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "network",
+      "resilience",
+      "Cosmic Universe"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0094",
+    "question": "Why do some older Safari iOS devices show fewer glowing dust layers?",
+    "answer": "To prevent iOS Safari WebKit tab reloads caused by strict GPU memory budgets, COSMOS caps pixel density and keeps rendering lightweight on mobile devices.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "ios memory",
+      "safari",
+      "gpu budget"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "WebGL",
+      "stability",
+      "responsive"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0095",
+    "question": "Can a student complete an entire astronomy exploration inside Cosmic Universe?",
+    "answer": "Yes—combine Creator mode for intuition, Spacetime for gravity concepts, J.A.R.V.I.S. for verified Q&A explanations, and Knowledge Quest for active self-testing.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "student workflow",
+      "learning path",
+      "cosmic universe"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "education",
+      "quiz",
+      "Jarvis"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0096",
+    "question": "How do I report a visual overlap or clipped button on my specific screen size?",
+    "answer": "Note your viewport width × height (e.g., 390×844), browser name, and active tab (`Creator`, `Spacetime`, `Quiz`, or `J.A.R.V.I.S.`). COSMOS is tested across 16 mobile, tablet, laptop, and desktop viewport sizes.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "ui bug report",
+      "viewport",
+      "responsive"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "testing",
+      "mobile",
+      "support"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0097",
+    "question": "What keyboard keys help navigate tabs inside Cosmic Universe?",
+    "answer": "Press `Tab` to move cleanly across interactive buttons and tabs, `Enter` or `Space` to activate them, and `Escape` to close any open modal or tutorial overlay.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "keyboard accessibility",
+      "tab key",
+      "escape"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "a11y",
+      "controls",
+      "navigation"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0098",
+    "question": "Is Cosmic Universe safe for young students to explore?",
+    "answer": "Yes. It uses strictly educational science content, keeps webcam processing local inside the browser, enforces safe server-side AI boundaries, and never exposes private user info or public unmoderated chat.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "student safety",
+      "child friendly",
+      "privacy"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "education",
+      "local webcam",
+      "security"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0099",
+    "question": "Why does the Gesture module show a virtual simulator when camera is denied?",
+    "answer": "COSMOS ensures learning is never blocked by hardware or privacy choices: denying camera access immediately surfaces click/touch virtual buttons reproducing every cosmic gesture.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "virtual simulator",
+      "camera denied",
+      "fallback"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "accessibility",
+      "privacy",
+      "controls"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-UNIV-0100",
+    "question": "How fast does Cosmic Universe switch back to Cosmic Explorer?",
+    "answer": "Because COSMOS is a single-page React app using code-split lazy chunks, switching between worlds takes only a moment once loaded and preserves your authenticated session.",
+    "category": "Cosmic Universe",
+    "subcategory": "Troubleshooting",
+    "keywords": [
+      "spa navigation",
+      "fast switching",
+      "code splitting"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "performance",
+      "architecture",
+      "Explore Worlds"
+    ],
+    "source": [
+      {
+        "name": "COSMOS Platform Documentation"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  }
+]

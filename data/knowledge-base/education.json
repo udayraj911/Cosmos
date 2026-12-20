@@ -1,0 +1,4652 @@
+[
+  {
+    "id": "COSMOS-EDU-0001",
+    "question": "What is the **Feynman Technique** for mastering hard science topics?",
+    "answer": "Four simple steps: (1) Write the concept name on blank paper. (2) Explain it in **plain simple words** as if teaching a 12-year-old (zero jargon!). (3) Circle every fuzzy spot where you stumble—re-read just *that* gap. (4) Simplify with crisp analogies!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "feynman technique",
+      "explain simply",
+      "mastery"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "study method",
+      "comprehension",
+      "jargon"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0002",
+    "question": "Why is **active recall** far more effective than passively re-reading or highlighting?",
+    "answer": "Re-reading creates an *illusion of fluency* ('this looks familiar!'). Closing the book and **forcing your brain to pull the answer out from memory** (self-quizzing, flashcards, blank-sheet summaries) physically strengthens neural retrieval pathways!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "active recall",
+      "re-reading myth",
+      "self quiz"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "memory",
+      "study skills",
+      "exams"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0003",
+    "question": "What is **spaced repetition** (beating the forgetting curve)?",
+    "answer": "Instead of cramming 5 hours once before an exam, review flashcards/concepts at **expanding intervals** (Day 1 → Day 3 → Day 7 → Day 21 → Month 2). Reviewing right before forgetting locks knowledge deeply into long-term memory!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "spaced repetition",
+      "forgetting curve",
+      "anki"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "long term memory",
+      "study plan",
+      "exams"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0004",
+    "question": "What is **interleaving** practice in physics and math?",
+    "answer": "Instead of grinding 20 identical projectile problems in a row (*blocked practice*), mix gravity, momentum, energy, and optics problems together! Interleaving forces your brain to practice **diagnosing *which* law applies**—just like real exams!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "interleaving practice",
+      "mixed problems",
+      "physics math"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "study strategy",
+      "transfer",
+      "exams"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0005",
+    "question": "How do **dual coding** (words + diagrams) boost memory retention?",
+    "answer": "Pairing concise verbal explanations directly with hand-sketched force arrows, orbital ellipses, molecule shapes, or mind maps activates **both visual and verbal brain channels**, giving two independent mental retrieval hooks!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "dual coding",
+      "diagrams notes",
+      "visual learning"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "mind map",
+      "sketching",
+      "memory"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0006",
+    "question": "What is **elaborative interrogation** ('why' & 'how' questioning)?",
+    "answer": "Whenever memorizing a new fact (e.g., `'Venus rotates backward'`, `'ice floats'`), immediately ask **'WHY does this happen, and how does it connect to something I already know?'**—weaving isolated trivia into durable causal webs!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "elaborative interrogation",
+      "ask why",
+      "connections"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "deep learning",
+      "memory",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0007",
+    "question": "How do you use **analogies** effectively—and avoid breaking them?",
+    "answer": "Good analogies bridge unfamiliar invisible worlds onto familiar ones (voltage ≈ water pressure, atom shells ≈ stadium steps). Always explicitly state **where the analogy stops working** so students don't absorb hidden misconceptions!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "analogies in science",
+      "limits",
+      "mental model"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "teaching",
+      "misconceptions",
+      "clarity"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0008",
+    "question": "What is **concrete-to-abstract** scaffolding when learning calculus or quantum physics?",
+    "answer": "Start with a tangible concrete example/simulation (dropping a ball in Cosmic Builder, zooming a speedometer), visualize graphs next (**representational**), and introduce abstract formulas (`dy/dx`, `F = Gm₁m₂/r²`) *last* once intuition clicks!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "concrete to abstract",
+      "cra",
+      "scaffolding"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "math",
+      "physics",
+      "learning"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0009",
+    "question": "Why does **chunking** help overcome working-memory limits?",
+    "answer": "Human working memory holds only ~4–7 unfamiliar items at once. Grouping pieces into meaningful **chunks** (like `OIL RIG`, `SOH-CAH-TOA`, or full physics equation families) compresses complex setups cleanly into single recallable slots!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "chunking",
+      "working memory",
+      "mnemonics"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "cognitive load",
+      "study",
+      "learning"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0010",
+    "question": "Why does **productive struggle** feel frustrating yet build real expertise?",
+    "answer": "Easy passive tutorials keep you comfortable without growing connections. Wrestling briefly with a tricky problem *before* peeking at the hint primes your brain so the eventual solution sticks permanently!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "productive struggle",
+      "hints before answer",
+      "growth"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "problem solving",
+      "resilience",
+      "learning"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0011",
+    "question": "How does COSMOS's multi-world visual approach help students grasp abstract science?",
+    "answer": "Viewing orbits live in **Cosmic Builder**, interacting via hands in **Cosmic Universe**, checking real Earth/space feeds in **Earth Lab / Space Lab**, and reading offline Q&As in **Science Library** turns dry textbook equations into intuitive interactive phenomena!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "cosmos visual learning",
+      "multi-world",
+      "hands-on"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "education",
+      "interactive",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0012",
+    "question": "What is **metacognition** ('thinking about your thinking')?",
+    "answer": "Monitoring honestly whether you *truly* understand a step vs merely copying memorized symbols—asking: `'Can I derive this from scratch? What assumption could break this? What is my weakest topic right now?'`",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "metacognition",
+      "self monitoring",
+      "study"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "awareness",
+      "exam prep",
+      "learning"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0013",
+    "question": "What is **Cornell Note-Taking** and why does it work better than verbatim transcription?",
+    "answer": "Divide pages into narrow **left cue questions**, wide **right concise notes** (in your own words!), and a **2-sentence bottom summary**—converting notes straight into an instant active-recall self-test sheet!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "cornell notes",
+      "cue column",
+      "summary"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "note taking",
+      "active recall",
+      "study"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0014",
+    "question": "Why is **sleep** scientifically essential right after studying hard STEM subjects?",
+    "answer": "During deep slow-wave and REM sleep, the hippocampus replays newly learned patterns, transferring fragile memories into permanent cortex networks while flushing metabolic waste. Pulling all-nighters sharply degrades problem-solving recall and careless-error rates!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "sleep memory consolidation",
+      "all-nighter myth",
+      "rem"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "neuroscience",
+      "exams",
+      "health"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0015",
+    "question": "How does the **Pomodoro technique** combat procrastination and burnout?",
+    "answer": "Work with **zero phone distractions** for 25 focused minutes, then take a crisp 5-minute away-from-screen stretch/water break (longer break after 4 cycles). Short manageable starts lower mental resistance dramatically!",
+    "category": "Education",
+    "subcategory": "Understanding Concepts",
+    "keywords": [
+      "pomodoro technique",
+      "25 5 focus",
+      "procrastination"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "time management",
+      "study",
+      "breaks"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0016",
+    "question": "How should you build a realistic 4-week science exam revision timetable?",
+    "answer": "Audit the syllabus **weightage + weak topics** first; allocate Week 1–2 to patching conceptual gaps + active recall; Week 3 to **timed mixed past papers**; Week 4 strictly to **error-log drills**, formula sheets from memory, and restful sleep!",
+    "category": "Education",
+    "subcategory": "Exam Preparation",
+    "keywords": [
+      "4 week exam plan",
+      "revision schedule",
+      "past papers"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "time management",
+      "exams",
+      "strategy"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0017",
+    "question": "What is an **Error Log** (Mistake Journal) and why do top scorers swear by it?",
+    "answer": "Track every missed practice question in 3 columns: *What went wrong?* (`concept gap` / `unit slip` / `rushed reading` / `sign error`), *Why the right answer works*, and *1-line rule to prevent repeating it*—reviewing just your error log before exams gives massive payoff!",
+    "category": "Education",
+    "subcategory": "Exam Preparation",
+    "keywords": [
+      "error log",
+      "mistake journal",
+      "exam score"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "reflection",
+      "silly mistakes",
+      "exams"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0018",
+    "question": "Why should you simulate **exact exam conditions** when practicing past papers?",
+    "answer": "Quiet desk, no peeking at notes/solutions, strict countdown timer, real permitted calculator only! Training calmly under test pacing kills panic and exposes exact time-sink traps before exam day.",
+    "category": "Education",
+    "subcategory": "Exam Preparation",
+    "keywords": [
+      "mock exam conditions",
+      "timed practice",
+      "past papers"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "test anxiety",
+      "pacing",
+      "exams"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0019",
+    "question": "What is the **two-pass test-taking strategy** for timed exams?",
+    "answer": "**Pass 1**: sweep cleanly grabbing every confident quick question (skipping sticky time-traps after circling them!). **Pass 2**: return calmly to heavy multi-step problems—guaranteeing zero easy marks lost to clock panic!",
+    "category": "Education",
+    "subcategory": "Exam Preparation",
+    "keywords": [
+      "two pass strategy",
+      "exam pacing",
+      "skip hard"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "time management",
+      "tests",
+      "confidence"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0020",
+    "question": "How do you stop making 'silly sign/unit mistakes' on physics and math exams?",
+    "answer": "Circle target units in the question stem, write **explicit units beside every intermediate line**, check **sanity bounds** (`Wait—can a bicycle move at 5,000 m/s?`), and always keep 5–8 minutes at end for a dedicated **sign & unit sweep**!",
+    "category": "Education",
+    "subcategory": "Exam Preparation",
+    "keywords": [
+      "avoid silly mistakes",
+      "sign error",
+      "unit check"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "sanity check",
+      "exams",
+      "physics math"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0021",
+    "question": "How do you read a tricky **multiple-choice question** without falling for distractors?",
+    "answer": "Cover the choices temporarily, predict your own answer in mind first, then uncover options! Eliminate impossible/wrong-unit choices immediately and re-read qualifier words (**NOT, EXCEPT, ALWAYS, ONLY, LEAST, MAXIMUM**!).",
+    "category": "Education",
+    "subcategory": "Exam Preparation",
+    "keywords": [
+      "mcq strategy",
+      "cover options",
+      "distractors"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "exams",
+      "NOT EXCEPT",
+      "critical thinking"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0022",
+    "question": "How do you write crisp full-marks **structured / long-answer** science responses?",
+    "answer": "Follow **State → Explain → Example/Equation → Link**: define key terms cleanly, label diagrams clearly with arrows/units, use numbered crisp points instead of dense walls of text, and explicitly highlight the final boxed answer with units!",
+    "category": "Education",
+    "subcategory": "Exam Preparation",
+    "keywords": [
+      "long answer marks",
+      "label diagram",
+      "structured"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "writing",
+      "exams",
+      "clarity"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0023",
+    "question": "How can students calm acute **exam anxiety** inside the exam hall?",
+    "answer": "Physiological sighs (two quick nose inhales + one long slow exhale) lower heart rate rapidly; jot down memorized formulas onto scratch paper in Minute 1 (**brain dump**) freeing working memory instantly!",
+    "category": "Education",
+    "subcategory": "Exam Preparation",
+    "keywords": [
+      "exam anxiety",
+      "breathing",
+      "brain dump"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "stress",
+      "focus",
+      "tests"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0024",
+    "question": "Why shouldn't you cram brand-new hard chapters the morning of the exam?",
+    "answer": "Last-minute panicked cramming floods fragile short-term slots, confusing older clear concepts and spiking stress. Morning of exam: calm breakfast, glance strictly at your clean 1-page formula/error sheet, and trust prior weeks!",
+    "category": "Education",
+    "subcategory": "Exam Preparation",
+    "keywords": [
+      "no morning cramming",
+      "exam day",
+      "sleep"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "calm",
+      "strategy",
+      "memory"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0025",
+    "question": "How should you organize a **high-yield 1-page formula & concept sheet** from scratch?",
+    "answer": "Write equations grouped by *topic family*—NOT just letters, add **when it applies + when it fails**, every symbol's **SI unit**, and 1 classic trap warning (e.g., `use Kelvin in PV=nRT!`). Making it yourself beats downloading strangers' sheets!",
+    "category": "Education",
+    "subcategory": "Exam Preparation",
+    "keywords": [
+      "formula sheet",
+      "si units",
+      "conditions"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "study guide",
+      "physics math",
+      "exams"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0026",
+    "question": "What is the universal **5-step framework** for cracking any physics or chemistry numerical?",
+    "answer": "(1) **Sketch & List** knowns/unknowns with **SI units** (convert cm→m, g→kg, °C→K immediately!). (2) **Pick** the governing principle/formula *symbolically first*. (3) **Rearrange** algebraically before plugging numbers. (4) **Compute** cleanly tracking sig figs. (5) **Sanity-check** units and physical realism!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "5 step numerical",
+      "solve physics problem",
+      "si units"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "algebra first",
+      "sanity check",
+      "method"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0027",
+    "question": "Why should you **rearrange formulas symbolically** before plugging in messy numbers?",
+    "answer": "Keeping letters (`v = √(2gh)`, `a = F/m`) cancels mass/factors cleanly, slashes calculator rounding drift, lets you check dimensional units instantaneously, and earns partial method credit even if one arithmetic button slips!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "symbolic manipulation",
+      "algebra before numbers",
+      "partial credit"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "physics",
+      "calculator",
+      "accuracy"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0028",
+    "question": "How do you perform **unit conversions** cleanly without multiplying when you meant dividing?",
+    "answer": "Use **unit-canceling conversion fractions** (`1 km / 1000 m`, `1 h / 3600 s`) aligned so unwanted old units sit diagonally top-and-bottom and visibly **cross out**, leaving only your desired unit standing! (`72 km/h × 1000 m/km × 1 h/3600 s = 20 m/s`).",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "unit conversion factor label",
+      "km/h to m/s",
+      "cancel units"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "dimensional analysis",
+      "math",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0029",
+    "question": "How do you do **order-of-magnitude (Fermi) estimation** quickly in your head?",
+    "answer": "Round values to nearest powers of 10 (`3.1 × 10⁷ ≈ 3 × 10⁷`, `9.8 ≈ 10`) to estimate answers within a factor of 2–3 in seconds—immediately catching absurd calculator button slips like `10⁵` instead of `10⁻⁵`!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "fermi estimation",
+      "order of magnitude",
+      "mental check"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "calculator check",
+      "physics",
+      "math"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0030",
+    "question": "How do you crack **stoichiometry mole problems** in chemistry cleanly?",
+    "answer": "Always march down the golden bridge: **`Grams A` → (`÷ molar mass`) → `Moles A` → (`× balanced equation ratio`) → `Moles B` → (`× molar mass`) → `Grams B`**—never compare raw grams directly!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "stoichiometry steps",
+      "mole ratio",
+      "grams to moles"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "chemistry",
+      "balanced equation",
+      "numericals"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0031",
+    "question": "How do you avoid calculator **parenthesis and trig-mode traps**?",
+    "answer": "Always double-check **DEG vs RAD** before `sin/cos/tan`! And wrap full denominators & scientific notation (`(6.67e-11 * 5.97e24) / (6.37e6)^2`) inside explicit parentheses—never type `/ a * b` when you meant `/ (a * b)`!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "calculator trap",
+      "deg vs rad",
+      "parentheses"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scientific notation",
+      "exams",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0032",
+    "question": "What is **Free-Body Diagram (FBD)** discipline for force problems?",
+    "answer": "Draw the object **isolated as a clean simple dot/box**; attach arrows **only for real forces acting *ON* it** (gravity down, normal perpendicular, friction opposite slide, tension along rope). Break tilted arrows into perpendicular `x` and `y` axes, then write `ΣF = ma` separately!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "free body diagram",
+      "fbd",
+      "sum of forces"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Newton laws",
+      "mechanics",
+      "numericals"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0033",
+    "question": "When is using **conservation of energy** way faster than Newton's kinematics?",
+    "answer": "Whenever a curved ramp, roller coaster, pendulum, or spring changes **height/speed** without asking directly for *elapsed time*! `KE₁ + PE₁ = KE₂ + PE₂` solves awkward hills in 2 algebraic lines where `F=ma` gets messy!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "energy vs kinematics",
+      "curved ramp",
+      "no time needed"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "conservation",
+      "mechanics",
+      "shortcuts"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0034",
+    "question": "What is **sign convention** discipline in optics (mirrors/lenses) and electricity (Kirchhoff)?",
+    "answer": "Declare `+` directions explicitly with a tiny arrow on your sketch at Step 1 (e.g., `+x right, +y up`, clockwise loop current). If your solved current or velocity turns out **negative**, it simply means reality flows **opposite** your assumed arrow—no panic!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "sign convention",
+      "kirchhoff",
+      "mirrors lenses"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "negative answer",
+      "optics",
+      "circuits"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0035",
+    "question": "How do you solve **word problems** without getting lost in long sentences?",
+    "answer": "Read twice with a pencil: **Underline** numbers + units, **circle** action verbs/conditions (`'starts from rest'` → `v₀ = 0!`, `'at maximum height'` → `vᵧ = 0!`, `'constant speed'` → `a = 0!`), and translate phrases directly into symbols!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "hidden clues word problem",
+      "from rest",
+      "max height"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "physics",
+      "translation",
+      "strategy"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0036",
+    "question": "What common phrase clues mean `u = 0`, `v = 0`, or `a = 0` in kinematics?",
+    "answer": "`'Dropped from rest / starts from rest'` → `u = 0`. `'Comes to a stop / reaches peak height'` → `v = 0`. `'Moves at constant steady velocity'` → `a = 0` (`ΣF = 0`, balanced forces!).",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "kinematics clues",
+      "u=0 v=0 a=0",
+      "motion"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "equations of motion",
+      "mechanics",
+      "exams"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0037",
+    "question": "How do you crack **percentage & ratio scaling** questions (`double radius → new gravity?`)?",
+    "answer": "Set unchanged constants to `1` and plug **only the multiplier** straight into the formula! E.g., `g = GM/R²`: double `R` (`R = 2`) → `1 / 2² = 1/4th` gravity! Halve `R` → `4×` gravity! Zero messy calculator typing!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "proportional reasoning",
+      "ratio scaling",
+      "double radius"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "inverse square",
+      "physics",
+      "MCQ"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0038",
+    "question": "How should you check **limiting / boundary cases** of your symbolic answer?",
+    "answer": "Plug extreme easy values into your derived formula: *What if angle `θ = 0°` (flat ground)? What if friction `μ = 0`? What if mass `m₂ → ∞`?* If your formula violates obvious intuition, you caught an algebra bug instantaneously!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "limiting case check",
+      "theta 0",
+      "sanity check"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "physics",
+      "derivation",
+      "verification"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0039",
+    "question": "Why should **intermediate rounding** be avoided until the final line?",
+    "answer": "Rounding `1.6667` to `1.7` mid-way and then cubing/multiplying compounds rounding drift quickly. Keep **full calculator digits** (or store in memory `M`) during working steps; round **once cleanly** at the very end to proper sig figs!",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "intermediate rounding error",
+      "sig figs final line",
+      "precision"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "calculator",
+      "numericals",
+      "accuracy"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0040",
+    "question": "How do you verify a tricky **calculus integral** answer immediately on an exam?",
+    "answer": "**Differentiate your answer back!** If `d/dx(your answer)` matches the exact original integrand cleanly, you are 100% mathematically guaranteed correct (minus checking `+ C` or definite bounds!).",
+    "category": "Education",
+    "subcategory": "Numerical Problems",
+    "keywords": [
+      "check integral by differentiating",
+      "calculus tip",
+      "verification"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "integration",
+      "exams",
+      "math"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0041",
+    "question": "How do you design a **safe, testable school science experiment** from curiosity?",
+    "answer": "Start narrow & measurable (`'How does water salinity affect ice-cube melting speed?'`), define **1 clear independent variable**, **1 numeric dependent outcome**, **5+ controlled variables**, **3+ repeats per level**, and write a quick **risk/safety check** before starting!",
+    "category": "Education",
+    "subcategory": "Conducting Experiments",
+    "keywords": [
+      "design school experiment",
+      "fair test",
+      "measurable"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "science fair",
+      "variables",
+      "safety"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0042",
+    "question": "What makes a **sample size** too tiny in student plant or survey experiments?",
+    "answer": "Testing just **1 seed in sun vs 1 seed in shade** proves almost nothing—one seed might simply be a dud! Aim for at least **5–10 replicates per group** (or 30+ survey responses) so random quirks average out fairly!",
+    "category": "Education",
+    "subcategory": "Conducting Experiments",
+    "keywords": [
+      "sample size student",
+      "replicates",
+      "plants"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "experiment design",
+      "reliability",
+      "variance"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0043",
+    "question": "What common household materials power safe low-cost **physics & chemistry demos**?",
+    "answer": "Pendulums (string + washer + phone stopwatch), refraction (water glass + pencil), pH indicator (red-cabbage juice!), density towers (honey/water/oil), static electricity (balloon + comb), and electrolysis (pencil graphite + 9V battery + baking soda—*never* table salt producing chlorine!).",
+    "category": "Education",
+    "subcategory": "Conducting Experiments",
+    "keywords": [
+      "safe home science demos",
+      "red cabbage ph",
+      "pendulum"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "low cost",
+      "classroom",
+      "safety"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0044",
+    "question": "How can a smartphone act as a precision **pocket science lab**?",
+    "answer": "Built-in accelerometers (free fall/pendulum), microphones (sound frequency FFT), magnetometers (magnetic fields), light meters (inverse-square lux drop!), and slow-motion cameras (240 fps kinematics tracking!) turn any phone into a real sensor!",
+    "category": "Education",
+    "subcategory": "Conducting Experiments",
+    "keywords": [
+      "smartphone physics lab",
+      "accelerometer",
+      "slow motion"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "sensors",
+      "classroom",
+      "experiments"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0045",
+    "question": "How should students record **data tables** during live experiments?",
+    "answer": "Pre-draw neat labeled columns *before* starting with **units only in headers**, record raw values cleanly **never erasing mistakes** (draw one neat line through typos + note why!), and log ambient date/temp/conditions!",
+    "category": "Education",
+    "subcategory": "Conducting Experiments",
+    "keywords": [
+      "data table rules",
+      "units in header",
+      "raw records"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "lab notebook",
+      "experiment",
+      "honesty"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0046",
+    "question": "Why is it critical to run a quick **pilot trial** before collecting full experiment data?",
+    "answer": "A 5-minute dry run exposes clogged timers, out-of-range scales, slow dissolving times, or overly huge volumes immediately—saving hours of wasted unusable measurements!",
+    "category": "Education",
+    "subcategory": "Conducting Experiments",
+    "keywords": [
+      "pilot trial",
+      "dry run",
+      "debugging experiment"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "lab",
+      "planning",
+      "science fair"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0047",
+    "question": "What goes into a crisp **Lab Safety Plan** before any chemistry or electrical demo?",
+    "answer": "Identify hazards (heat, broken glass, acids, lithium shorts, eye glare), list required **PPE** (splash goggles, gloves, tied-back hair, closed shoes), confirm ventilation/fire extinguisher/eyewash location, and document **safe chemical disposal** (never blindly down drains!).",
+    "category": "Education",
+    "subcategory": "Conducting Experiments",
+    "keywords": [
+      "lab safety plan",
+      "ppe",
+      "disposal"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "chemistry",
+      "ethics",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0048",
+    "question": "How do you plot **experimental uncertainty** cleanly on a student lab graph?",
+    "answer": "Plot each point's **mean** marker with vertical **error bars** (`± half-range` or `± SD`), draw your straight **best-fit line** passing through error bars (never zigzagging dot-to-dot!), and include a **maximum/minimum slope line** to estimate slope uncertainty!",
+    "category": "Education",
+    "subcategory": "Conducting Experiments",
+    "keywords": [
+      "student graph error bars",
+      "best fit not connect dots",
+      "slope uncertainty"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "physics lab",
+      "visualization",
+      "measurement"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0049",
+    "question": "Why should lab reports discuss **limitations & sources of error** *specifically*—never just write `'human error'`?",
+    "answer": "Teachers/judges deduct `'human error'` because it explains nothing! Name concrete **physical flaws** (`heat lost out uninsulated beaker top`, `0.2 s stopwatch reaction lag`, `air drag`) and state *which direction* each skewed the result plus how to fix it next time!",
+    "category": "Education",
+    "subcategory": "Conducting Experiments",
+    "keywords": [
+      "avoid saying human error",
+      "specific error source",
+      "direction of bias"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "lab report",
+      "reflection",
+      "honesty"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0050",
+    "question": "How do you turn COSMOS **Earth Lab or Space Lab** live feeds into a classroom mini-experiment?",
+    "answer": "Download or record multi-day KPIs (solar wind speed vs Kp index, or local city seasonal temperature/solar irradiance via NASA POWER), form a testable prediction, compute simple averages/lag correlations, and present findings with labeled charts citing NASA/NOAA!",
+    "category": "Education",
+    "subcategory": "Conducting Experiments",
+    "keywords": [
+      "cosmos classroom experiment",
+      "nasa power",
+      "kp correlation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Earth Lab",
+      "Space Lab",
+      "data project"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0051",
+    "question": "How do you explain **quantum superposition** accurately without mystifying students?",
+    "answer": "Compare it gently to a **musical chord** or a **spinning coin before catching** (not magically two literal solid balls at once!): a quantum wave state blends multiple possibilities with exact phase math until a measurement forces one crisp outcome—stressing superposition is a tested mathematical wave fact, not mind magic.",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "explain quantum superposition",
+      "teaching quantum",
+      "analogy"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "education",
+      "physics",
+      "misconception"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0052",
+    "question": "How do you explain **spacetime curvature** (beyond the slightly circular rubber-sheet analogy)?",
+    "answer": "Start with the classic bowling-ball sheet so beginners see masses bending paths, then add the **honest correction**: gravity bends **both space AND time** (time ticks slightly slower near Earth!), and free-falling objects follow the straightest possible routes (**geodesics**) in 4D curved spacetime!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "explain spacetime curvature",
+      "rubber sheet limit",
+      "geodesic"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "relativity",
+      "teaching",
+      "gravity"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0053",
+    "question": "How do you explain **electric voltage vs current** so students never confuse them?",
+    "answer": "Use the **water-pipe analogy**: **Voltage** = pump pressure height difference pushing water; **Current** = liters per second flowing past; **Resistance** = narrow kink slowing flow! Explicitly warn: *unlike leaking pipes, broken wire loops STOP current completely*.",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "explain voltage vs current",
+      "water analogy",
+      "resistance"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Ohm law",
+      "teaching",
+      "circuits"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0054",
+    "question": "How do you explain **why seasons happen** clearly to someone who thinks Earth is closer in summer?",
+    "answer": "Tilt a globe **23.5°** beside a lamp: point the Northern Hemisphere *toward* the lamp (bright focused steep beam + long daylight arc = summer) while Southern tilts away (spread slanted beam + short arc = winter). Add the killer fact: Earth is **closest** to the Sun in early **January**!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "teach seasons",
+      "globe lamp demo",
+      "axial tilt"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "astronomy",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0055",
+    "question": "How do you explain **logarithms and pH** intuitively to non-math students?",
+    "answer": "Reframe logs as **'counting zeros / power steps'** (`10¹ = 10 → 1`, `10² = 100 → 2`, `10³ = 1,000 → 3`). Every +1 jump on Richter earthquakes or −1 drop on pH **multiplies power by ×10**—making giant ranges fit comfortably on one small ruler!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "teach logarithms",
+      "ph richter",
+      "counting zeros"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "math",
+      "science",
+      "clarity"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0056",
+    "question": "How do you explain the **difference between weather and climate** memorably?",
+    "answer": "*'Weather tells you what clothes to wear today; climate tells you what clothes belong in your closet!'* Or: *'Weather is your mood this afternoon; climate is your personality over 30 years!'*",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "weather vs climate analogy",
+      "closet mood",
+      "teaching"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Earth Lab",
+      "education",
+      "clarity"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0057",
+    "question": "How do you explain **exponential growth** intuitively?",
+    "answer": "Use the **lily-pad pond riddle**: a lily pad doubles daily and fills the whole pond on **Day 30**. *Which day was it half full?* **Day 29!**—showing why exponential change looks harmlessly flat early before erupting abruptly!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "teach exponential growth",
+      "lily pond riddle",
+      "doubling"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "math",
+      "science",
+      "intuition"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0058",
+    "question": "How do you explain **entropy** accurately (avoiding the lazy 'messy bedroom' oversimplification)?",
+    "answer": "Better than messy socks: drop one cube of ink into clear water! Molecules scatter into billions of overwhelmingly likely spread-out arrangements (**microstates**) rather than re-collecting spontaneously in one corner—heat & energy disperse toward **more ways to be arranged**!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "teach entropy",
+      "ink in water",
+      "microstates"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "thermodynamics",
+      "accuracy",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0059",
+    "question": "How do you explain **DNA → mRNA → Protein** simply using a kitchen/architecture analogy?",
+    "answer": "DNA is the **precious master cookbook** locked safely inside the library (*nucleus*). **mRNA** is a quick disposable photocopied recipe card carried to the kitchen workbench (*ribosome*), where chefs stitch ingredient beads (*amino acids*) into functional kitchen machines (*proteins*)!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "teach central dogma",
+      "cookbook recipe analogy",
+      "dna protein"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "biology",
+      "education",
+      "mRNA"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0060",
+    "question": "How do you explain **how rockets fly in vacuum** with zero air to push off?",
+    "answer": "Ask students to sit on a rolling office chair holding a heavy backpack and **throw the backpack forward**—the chair zips **backward** even on frictionless ice with zero wall pushing! Hot rocket exhaust is the ultra-fast backpack thrown out the nozzle!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "teach rocket vacuum",
+      "office chair demo",
+      "newton third"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "space",
+      "physics",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0061",
+    "question": "How do you explain **orbital free-fall (weightlessness on the ISS)**?",
+    "answer": "Use **Newton's Cannonball**: fire a cannonball faster and faster off a mountaintop—faster curves land farther away until at **7.66 km/s** the ball's downward fall curve matches Earth's round horizon *forever*! Astronauts float because they and the cabin fall together continuously!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "newtons cannonball",
+      "teach orbit",
+      "free fall"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ISS",
+      "gravity",
+      "Cosmic Builder"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0062",
+    "question": "How do you explain **cosmic redshift** vs ordinary Doppler sirens?",
+    "answer": "Paint tiny galaxy stickers onto an uninflated **balloon** and mark a wavy marker sine line between them. As you **inflate** the balloon, space *itself* stretches—pulling stickers farther apart *and* lengthening the painted light wave redward! (Correction: real galaxies stay fixed size locally via gravity!)",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "balloon redshift analogy",
+      "expanding universe",
+      "teaching"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "cosmology",
+      "Big Bang",
+      "correction"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0063",
+    "question": "How do you explain **greenhouse warming** simply using a blanket analogy?",
+    "answer": "Sunlight passes easily *through* glass/air like visible rays warming a parked car. Warmed seats radiate invisible **infrared heat** that greenhouse gases (CO₂, methane, H₂O) absorb and re-radiate partly back downward—like adding an extra quilt at night trapping body warmth longer!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "teach greenhouse effect",
+      "extra blanket analogy",
+      "infrared"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "climate",
+      "Earth Lab",
+      "clarity"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0064",
+    "question": "How do you explain **why we never see stars beside the Sun on Apollo Moon photos**?",
+    "answer": "Have students photograph a bright white desk lamp at night using auto-exposure on their phone—background dim lights vanish pure black! Apollo cameras shot **blazing sunlit lunar dust (1/250 s shutter, sunny f/11)** far too brief to expose faint pinpoint stars!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "teach apollo no stars",
+      "camera exposure",
+      "auto exposure"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Moon landing",
+      "misconception",
+      "optics"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0065",
+    "question": "What is **Think–Pair–Share** in active science classrooms?",
+    "answer": "Pose a crisp conceptual question (e.g., `'Does a coat generate heat or trap heat?'`). Students **Think silently (60 s)** → **Pair & debate** reasoning with a neighbor (2 min) → **Share** refined answers with the class—engaging quiet thinkers every single time!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "think pair share",
+      "active learning",
+      "classroom"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "teaching",
+      "discussion",
+      "pedagogy"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0066",
+    "question": "What is the **5E Instructional Model** for inquiry-based science lessons?",
+    "answer": "**Engage** (hook with a surprising phenomenon/question) → **Explore** (hands-on lab or COSMOS sim first!) → **Explain** (introduce vocabulary/equations *after* curiosity peaks) → **Elaborate** (apply to fresh problem) → **Evaluate** (check genuine mastery!).",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "5e lesson model",
+      "engage explore explain",
+      "inquiry"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "lesson plan",
+      "teaching",
+      "STEM"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0067",
+    "question": "What is **Predict–Observe–Explain (POE)** before live science demonstrations?",
+    "answer": "**Never spoil the magic first!** Ask students to commit to a **written prediction** + reason *before* running the demo (`will ice melt faster on metal or wood?`). Surprise shocks brain attention wide open, forcing genuine conceptual update when explaining afterward!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "poe strategy",
+      "predict observe explain",
+      "demo"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "active learning",
+      "misconceptions",
+      "teaching"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0068",
+    "question": "What is **wait time** after asking a hard classroom question?",
+    "answer": "Most teachers panic after 1 second of silence and answer themselves! Pausing calmly **3 to 5 full seconds** dramatically multiplies thoughtful student responses, lowers anxiety, and draws quieter learners into scientific dialogue.",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "wait time teaching",
+      "3 to 5 seconds",
+      "questions"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "classroom",
+      "pedagogy",
+      "engagement"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0069",
+    "question": "How do teachers apply **differentiated scaffolding** when one room mixes beginner and advanced learners?",
+    "answer": "Keep one shared big wonder question (**low floor, high ceiling!**): beginners use concrete sims/guided tables, intermediates tackle multi-step graphs/formulas, and advanced students investigate open edge cases or derive proofs—everyone genuinely challenged together!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "low floor high ceiling",
+      "differentiation",
+      "scaffolding"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "teaching",
+      "mixed ability",
+      "STEM"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0070",
+    "question": "What is the **curse of knowledge** when experts teach beginners?",
+    "answer": "Once calculus, chemistry, or coding feels 'obvious' to an expert, they forget how alien jargon (`entropy, eigenvector, flux, molarity`) feels at first glance—accidentally skipping invisible bridge steps! Checking beginner reactions aloud fixes it fast.",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "curse of knowledge",
+      "expert blind spot",
+      "jargon"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "teaching",
+      "communication",
+      "clarity"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0071",
+    "question": "How do **formative assessments** (exit tickets, quick polls) beat waiting solely for final exams?",
+    "answer": "A 60-second **1-question Exit Ticket** or finger poll spots a shared misconception *tonight* while there is still time to reteach tomorrow—instead of discovering the crash weeks later on a report card!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "formative assessment",
+      "exit ticket",
+      "feedback"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "teaching",
+      "classroom",
+      "mastery"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0072",
+    "question": "What is the **Jigsaw classroom** method for big scientific topics?",
+    "answer": "Split a big unit (e.g., *Solar Storms, Satellites, Aurora, Grids*) across small expert teams; each becomes expert on ONE slice, then regroups into mixed teams where every student teaches their piece—boosting ownership and retention!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "jigsaw method",
+      "cooperative learning",
+      "teaching"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "classroom",
+      "STEM",
+      "engagement"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0073",
+    "question": "How do you explain **correlation vs causation** memorably to teenagers?",
+    "answer": "Show funny spurious charts (ice cream sales ↔ shark attacks; umbrella counts ↔ car crashes!). Ask: *'Wait—do ice-cream cones lure sharks?'* Instantly everyone spots the hidden **third factor (hot summer weather)**!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "teach correlation causation",
+      "ice cream shark",
+      "confounder"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data literacy",
+      "classroom",
+      "statistics"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0074",
+    "question": "How do you explain **why we have Leap Years (`Feb 29`)** accurately?",
+    "answer": "Earth completes one full orbit around the Sun in **365.2422 days**, NOT exact 365! Adding 1 day every **4 years** fixes most drift (`+0.25/yr`), skipping century years not divisible by 400 (`1900 skipped, 2000 kept!`) keeps calendars aligned with seasons for millennia!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "explain leap year",
+      "365.2422 days",
+      "gregorian rule"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "astronomy",
+      "calendar",
+      "teaching"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0075",
+    "question": "How do you teach **big cosmic scales** so students actually feel the vastness of the Solar System?",
+    "answer": "Shrink the **Sun to a 1-meter beach ball** on the playground: Earth becomes a **tiny 9 mm marble ~107 m away** (full soccer pitch!), Jupiter a 10 cm grapefruit ~550 m away, and **Nearest star Proxima Centauri** sits **~29,000 km away**!",
+    "category": "Education",
+    "subcategory": "Explaining Concepts",
+    "keywords": [
+      "scale model solar system",
+      "beach ball sun",
+      "classroom"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "astronomy",
+      "distance",
+      "wonder"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0076",
+    "question": "How does the classic **metal vs wood ice-cube melt demo** shatter thermal misconceptions?",
+    "answer": "Place identical ice cubes onto a room-temp aluminum block and wooden board (*both 22 °C!*). Students predict wood feels warmer so it melts faster—yet ice vanishes rapidly on **metal**! Explaining **thermal conductivity** vs temperature sticks forever!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "metal wood ice demo",
+      "thermal conductivity",
+      "poe"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "heat transfer",
+      "classroom",
+      "misconception"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0077",
+    "question": "How do you run the **bottle-crushing atmospheric pressure demo** safely?",
+    "answer": "Warm a few milliliters of water briefly in an empty thin plastic bottle (or inverted hot aluminum can dipped cautiously into cold water with tongs + goggles!). Cooling condenses steam instantly—letting **invisible 101 kPa outside air pressure** crush the container flat!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "crushing can demo",
+      "atmospheric pressure",
+      "safety"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "condensation",
+      "physics",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0078",
+    "question": "How does **red-cabbage juice** work as a safe rainbow classroom pH indicator?",
+    "answer": "Simmer chopped purple cabbage leaves in water: **anthocyanin** pigment turns **pink/red in acids** (lemon, vinegar), **purple neutral** (water), **blue/teal weak base** (baking soda), and **green/yellow strong base** (soap/washing soda)—zero toxic lab dyes needed!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "red cabbage ph demo",
+      "anthocyanin",
+      "rainbow"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "acid base",
+      "chemistry",
+      "safe"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0079",
+    "question": "How does the **tennis ball + basketball stacked drop** dramatically teach momentum transfer?",
+    "answer": "Hold a small tennis ball centered directly atop a basketball and drop both together from chest height. The heavy ball bounces up first, transferring concentrated **elastic energy** straight into the light ball—rocketing it toward the ceiling! (Do outdoors/high ceiling with clear heads!)",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "stacked ball drop",
+      "momentum transfer",
+      "supernova analogy"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "collisions",
+      "physics",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0080",
+    "question": "How does a **Cartesian diver** inside a soda bottle teach buoyancy and Boyle's law?",
+    "answer": "Float a slightly air-trapped capped eyedropper/straw inside a completely full sealed 2L water bottle. Squeeze hard: **Pascal's pressure** compresses the tiny air bubble (**Boyle's law**), increasing average diver density above water so it sinks smoothly on command!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "cartesian diver demo",
+      "buoyancy",
+      "boyle law"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "pressure",
+      "density",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0081",
+    "question": "How does the **elephant toothpaste** demo teach catalysis and exothermic reactions?",
+    "answer": "Hydrogen peroxide slowly decomposes into water + oxygen (`2H₂O₂ → 2H₂O + O₂`). Adding dish soap + **yeast/potassium iodide catalyst** slashes activation energy instantly—erupting warm steaming foam! (Use **3–6% safe consumer peroxide + goggles + gloves** in classrooms!)",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "elephant toothpaste",
+      "catalyst",
+      "exothermic"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "reaction rate",
+      "chemistry",
+      "safety"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0082",
+    "question": "How does a **magnet falling slowly down a copper pipe** demonstrate Lenz's law?",
+    "answer": "Drop a strong neodymium magnet through a thick copper/aluminum tube (non-magnetic!). Moving flux induces swirling **eddy currents** inside copper whose opposing field floats the magnet down in eerie slow motion—zero magic, pure **Faraday + Lenz conservation**!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "magnet copper pipe demo",
+      "lenz law",
+      "eddy current"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "electromagnetism",
+      "physics",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0083",
+    "question": "How does a **Oreo or Styrofoam ball + lamp** demo fix Moon phase misconceptions?",
+    "answer": "Stand in a darkened room holding a white ball at arm's length facing a bright lamp ('Sun'). Turn **360° slowly** watching the sunlit half transition smoothly through New → Crescent → Quarter → Gibbous → Full—proving phases come from **viewing angle**, NOT Earth's shadow!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "moon phase ball lamp demo",
+      "viewing angle",
+      "orbit"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "astronomy",
+      "misconception",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0084",
+    "question": "How does a **pencil appearing broken in water** illustrate refraction cleanly?",
+    "answer": "Place a straight pencil angled inside a clear glass half-full of water. Light rays leaving underwater bend away from the normal upon entering faster air (**Snell's law**), fooling your brain's straight-line tracer so the submerged shaft looks snapped sideways!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "bent pencil refraction",
+      "snell law",
+      "optics demo"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "light",
+      "classroom",
+      "simple"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0085",
+    "question": "How does a **balloon over a flask in hot vs ice water** teach Charles's law?",
+    "answer": "Stretch an uninflated balloon over an empty bottle neck. Plunge into hot water → gas molecules speed up and expand balloon volume (**Charles's law: `V ∝ T`**). Transfer into ice water → shrinks limp inside!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "balloon charles law",
+      "gas expansion",
+      "temperature"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ideal gas",
+      "chemistry",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0086",
+    "question": "How does a **pinhole projector** safely observe a solar eclipse or measure the Sun's diameter?",
+    "answer": "Poke a clean tiny needle hole in stiff cardboard and project a crisp upside-down Sun disk onto shaded paper 1 m away! Zero retinal risk—and geometry (`d / D = image / L`) lets students compute the **Sun's angular diameter (~0.5°)** directly!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "pinhole projector eclipse",
+      "safe solar viewing",
+      "geometry"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Sun",
+      "optics",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0087",
+    "question": "How does a **cardboard spectroscope + old CD** turn classroom lamps into science spectra?",
+    "answer": "A reflective CD/DVD groove track acts as a **diffraction grating**! Viewing sunlight (indirect sky reflection, *never direct Sun!*), fluorescent tubes, and LEDs reveals continuous rainbows vs sharp discrete **atomic emission spikes**—exact same physics used on distant stars!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "cd spectroscope",
+      "emission lines",
+      "diffraction"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "astronomy",
+      "optics",
+      "DIY"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0088",
+    "question": "How does **baking soda + vinegar in a sealed Ziploc** demonstrate Conservation of Mass?",
+    "answer": "Weigh the open bag + reagents carefully on a digital kitchen scale before fizzing, seal tight trapping CO₂ gas inside, react completely, and re-weigh—**total mass matches identically** despite bubbling gas! Open the seal briefly and watch mass drop as CO₂ escapes!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "conservation of mass bag",
+      "baking soda vinegar",
+      "co2"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "chemistry",
+      "stoichiometry",
+      "classroom"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0089",
+    "question": "How does a **live Cosmic Builder sandbox** turn gravity demos interactive on a classroom projector?",
+    "answer": "Instead of static chalkboard arrows, drag star mass upward, sling a comet faster past escape speed, or pause at perihelion to inspect Kepler's sweeping speed directly—letting students predict outcomes *before* pressing Play!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "cosmic builder classroom",
+      "gravity sandbox",
+      "interactive"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Kepler",
+      "orbits",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0090",
+    "question": "How does a **Slinky drop** visually surprise students about wave propagation speed?",
+    "answer": "Hold a suspended Slinky still vertically and drop the *top* end. The **bottom hangs completely frozen motionless in mid-air** for ~0.25 s until the falling tension-release wave races down to tell the bottom gravity let go!",
+    "category": "Education",
+    "subcategory": "Classroom Demos",
+    "keywords": [
+      "slinky drop demo",
+      "tension wave",
+      "physics"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "teacher",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "gravity",
+      "waves",
+      "slow motion"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0091",
+    "question": "What is the standard **IMRaD structure** for a clear scientific project report?",
+    "answer": "**I**ntroduction (question, background, hypothesis) → **M**ethods (materials, variables, reproducible steps) → **R**esults (**raw objective data, labeled charts, stats—zero opinion!**) → **a**nd **D**iscussion (interpretation, errors, comparison to theory, future work) + References!",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "imrad report structure",
+      "methods results discussion",
+      "science writing"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "lab report",
+      "research",
+      "format"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0092",
+    "question": "What belongs in a crisp **150–250 word Abstract** of a science report?",
+    "answer": "Four punchy sentences summarizing the whole story: (1) **Why** this problem matters, (2) **What** method/dataset you used, (3) **Exact headline quantitative finding** (with units!), and (4) **One-line conclusion/implication**. Write it **last**!",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "write science abstract",
+      "summary",
+      "quantitative"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "report",
+      "science fair",
+      "structure"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0093",
+    "question": "How do you write an **evidence-based scientific conclusion** using **CER**?",
+    "answer": "**Claim** (1 crisp sentence answering your question) → **Evidence** (exact numbers, averages, graph trends, p-values/uncertainties supporting it!) → **Reasoning** (link back to scientific laws/theory explaining *why* that evidence proves the claim!).",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "cer framework",
+      "claim evidence reasoning",
+      "conclusion"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "science writing",
+      "arguments",
+      "reports"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0094",
+    "question": "Why must **Results** and **Discussion** stay separated in scientific reports?",
+    "answer": "Keeping raw facts, tables, and measured uncertainty strictly inside **Results** lets skeptical readers evaluate your actual data fairly *before* reading your personal interpretations and caveats in **Discussion**!",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "results vs discussion",
+      "objectivity",
+      "imrad"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scientific integrity",
+      "reports",
+      "writing"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0095",
+    "question": "What makes a **good scientific citation** and why avoid citing Wikipedia or blogs as primary proof?",
+    "answer": "Primary sources (**peer-reviewed journals, NASA, NOAA, USGS, NIST, IPCC**) provide vetted original measurements. Always cite **Author/Org, Year, Title, Dataset/URL, and Access Date**—avoiding unverified AI summaries or secondary rumors!",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "primary sources citation",
+      "nasa noaa",
+      "bibliography"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "research",
+      "academic honesty",
+      "reports"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0096",
+    "question": "How do you check **plagiarism vs proper paraphrasing** in student reports?",
+    "answer": "Never swap 2 synonyms inside someone else's sentence (*patchwriting!*). Read the source, **close the tab**, explain the idea freshly in your own natural voice + sentence structure, AND **still cite** the original source for the idea/number!",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "paraphrasing vs plagiarism",
+      "cite ideas",
+      "integrity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "writing",
+      "reports",
+      "research"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0097",
+    "question": "How should students label **Figures and Tables** professionally in reports?",
+    "answer": "Tables take numbered titles **above**; Figures/Charts take numbered descriptive captions **below** (`Figure 2: Monthly Mauna Loa CO₂ anomaly (ppm), 1980–2025. Source: NOAA`). Every chart must include SI axis labels, legend, units, and error bars!",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "figure caption table label",
+      "formatting",
+      "units"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "IMRaD",
+      "Data Studio",
+      "reports"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0098",
+    "question": "How do you handle **inconsistent or surprising data** inside a project report honestly?",
+    "answer": "Report the **actual measured numbers** transparently—never fudge or erase awkward points! Explain plausible physical causes, discuss how future improved controls could test it, and suggest follow-up work. Judges respect honest scientists vastly more than 'perfect fake data'!",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "surprising data honesty",
+      "never fudge data",
+      "ethics"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scientific integrity",
+      "science fair",
+      "reports"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0099",
+    "question": "What makes an **award-winning science fair question** stand out from generic volcano kits?",
+    "answer": "Originality + measurability + real-world relevance! Instead of `'Baking soda volcano'`, ask `'Which low-cost agricultural mulch retains soil moisture best under simulated heatwave wind?'` or analyze **real NASA POWER / NOAA SWPC open datasets**!",
+    "category": "Education",
+    "subcategory": "Science Fairs",
+    "keywords": [
+      "winning science fair topic",
+      "original testable",
+      "data project"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "innovation",
+      "experiments",
+      "judging"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0100",
+    "question": "What is the difference between a **Science Research project** and an **Engineering Design project**?",
+    "answer": "*Science* tests a **hypothesis** to discover *how nature works* (controlled variables, data stats). *Engineering* defines a **human need/problem**, sets measurable criteria/constraints, builds **iterative prototypes**, tests failures, and optimizes performance!",
+    "category": "Education",
+    "subcategory": "Science Fairs",
+    "keywords": [
+      "science vs engineering fair",
+      "prototype",
+      "hypothesis"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "STEM fair",
+      "design cycle",
+      "rubric"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0101",
+    "question": "How do you design an **eye-catching, readable science fair poster board**?",
+    "answer": "Follow left→center→right visual flow: huge crisp **title** (readable 3 m away!), **40% breathable white space**, minimal punchy bullet points (zero tiny essays!), big labeled **high-contrast charts/photos**, clear color palette (2–3 max), and exact units!",
+    "category": "Education",
+    "subcategory": "Science Fairs",
+    "keywords": [
+      "science fair poster layout",
+      "white space",
+      "visual flow"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "design",
+      "presentation",
+      "judging"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0102",
+    "question": "How do you deliver a strong **90-second elevator pitch** to science fair judges?",
+    "answer": "(1) **Hook/Problem** (10 s: why care?). (2) **Your Test** (25 s: independent variable, setup, controls). (3) **Key Finding** (30 s: point directly at your main graph with numbers!). (4) **Limitations + Next Step** (25 s). Stay conversational, zero robotic reading!",
+    "category": "Education",
+    "subcategory": "Science Fairs",
+    "keywords": [
+      "science fair elevator pitch",
+      "judges",
+      "90 seconds"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "presentation",
+      "communication",
+      "confidence"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0103",
+    "question": "What tough **judge questions** should every science fair finalist prepare beforehand?",
+    "answer": "Expect: *'Why did you pick this topic?'*, *'What was your control group?'*, *'How big was your sample/error bar?'*, *'If you redid this tomorrow, what ONE flaw would you fix first?'*, and *'Why does your finding matter outside your lab?'*",
+    "category": "Education",
+    "subcategory": "Science Fairs",
+    "keywords": [
+      "science fair judge questions",
+      "preparation",
+      "error bars"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "defense",
+      "presentation",
+      "rubric"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0104",
+    "question": "What should you say if a judge asks a smart question **you genuinely don't know**?",
+    "answer": "Never bluff or invent fake facts! Say warmly: *'That is a really sharp angle I haven't tested yet—based on [known law], I'd hypothesize X, and I'd verify it by measuring Y next.'* Intellectual honesty impresses judges immediately!",
+    "category": "Education",
+    "subcategory": "Science Fairs",
+    "keywords": [
+      "when you dont know answer",
+      "judge honesty",
+      "no bluffing"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "presentation",
+      "integrity",
+      "confidence"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0105",
+    "question": "Why should **COSMOS Data Studio charts** or real public datasets elevate a computational science fair project?",
+    "answer": "Analyzing authentic multi-year **NASA, NOAA, or USGS** open data lets students tackle planetary-scale climate, space-weather, or exoplanet questions that home glassware cannot measure—with full transparent provenance and zero fabricated data!",
+    "category": "Education",
+    "subcategory": "Science Fairs",
+    "keywords": [
+      "computational science fair",
+      "open nasa data",
+      "data studio"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "COSMOS",
+      "innovation",
+      "provenance"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0106",
+    "question": "How does the **'One Slide, One Idea'** rule make science talks dramatically clearer?",
+    "answer": "Cramming 150 words onto slides forces audiences to read instead of listen! Give each slide **1 action-title takeaway** (`'Solar Flares Peak Every ~11 Years'`), **1 crisp visual/graph**, generous padding, and ≥24 pt readable text!",
+    "category": "Education",
+    "subcategory": "Research Presentations",
+    "keywords": [
+      "one slide one idea",
+      "action title",
+      "scientific slides"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "presentation",
+      "visuals",
+      "clarity"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0107",
+    "question": "How do you **walk an audience through a complex scientific graph** cleanly?",
+    "answer": "Follow **Axes → Trend → Takeaway**: first name X-axis + unit, then Y-axis + unit, briefly explain colors/lines, *then* point to the dramatic spike/slope and state its scientific meaning!",
+    "category": "Education",
+    "subcategory": "Research Presentations",
+    "keywords": [
+      "explain graph live",
+      "axes trend takeaway",
+      "slides"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "presentation",
+      "data literacy",
+      "clarity"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0108",
+    "question": "What are **assertion–evidence** scientific presentation slides?",
+    "answer": "Instead of vague labels like `'Results'`, put the **complete 1-sentence conclusion** as the slide headline (`'CO₂ Concentration Rose +30% Since 1980'`), backed strictly by **clean plotted visual evidence** underneath—boosting audience recall dramatically!",
+    "category": "Education",
+    "subcategory": "Research Presentations",
+    "keywords": [
+      "assertion evidence slides",
+      "headline takeaway",
+      "visual"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "presentation",
+      "research",
+      "effective"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0109",
+    "question": "How do you keep a **Q&A session** productive and respectful after a talk?",
+    "answer": "Listen fully without interrupting, **repeat/rephrase the question briefly** (helps the back row & buys 3 thinking seconds!), answer concisely directly, invite follow-ups afterward for overly narrow tangents, and thank questioners for catching edge cases!",
+    "category": "Education",
+    "subcategory": "Research Presentations",
+    "keywords": [
+      "qa session tips",
+      "rephrase question",
+      "research talk"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "communication",
+      "conferences",
+      "confidence"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0110",
+    "question": "How do **speaker pacing, pauses, and eye contact** beat racing nervously?",
+    "answer": "Adrenaline speeds speech dangerously fast! Aim for ~120–140 words/min, **pause 2 silent seconds** after clicking to a fresh dense chart, scan friendly eyes across left/center/right sectors, and practice **aloud standing up** with a real timer—never just silent reading!",
+    "category": "Education",
+    "subcategory": "Research Presentations",
+    "keywords": [
+      "pacing pauses eye contact",
+      "practice aloud",
+      "talk"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "presentation",
+      "anxiety",
+      "skills"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0111",
+    "question": "Why should presenters design **colorblind-friendly, high-contrast slides** for projectors?",
+    "answer": "Dim sunlit rooms wash pale grey/pastel yellow invisible, and red-vs-green curves vanish for ~8% of male listeners! Use stark dark/light contrast, thick plot lines, distinct dash/marker shapes (`● vs ▲`), and Viridis/blue-orange palettes!",
+    "category": "Education",
+    "subcategory": "Research Presentations",
+    "keywords": [
+      "accessible slides",
+      "high contrast",
+      "colorblind"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "presentation",
+      "projector",
+      "design"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0112",
+    "question": "What is the **'Hourglass' storytelling arc** in science communication?",
+    "answer": "Open **Broad** (why humanity cares about Earth's shield) → narrow **Specific** (your Kp/solar-wind study methods & findings) → widen **Broad** again (how satellites, grids, and future missions benefit!).",
+    "category": "Education",
+    "subcategory": "Research Presentations",
+    "keywords": [
+      "hourglass science story",
+      "broad narrow broad",
+      "arc"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "communication",
+      "talks",
+      "writing"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0113",
+    "question": "Why should you always **back up slides as PDF + offline files** before presenting?",
+    "answer": "Conference Wi-Fi crashes, cloud embeds break, and fancy custom fonts scramble across computers! Keep an exported **static PDF backup** + USB drive so your talk runs flawlessly completely offline!",
+    "category": "Education",
+    "subcategory": "Research Presentations",
+    "keywords": [
+      "presentation backup pdf",
+      "offline fonts",
+      "tech safety"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "talks",
+      "reliability",
+      "preparation"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0114",
+    "question": "What belongs on your **final Thank-You slide** (don't waste it on just 'Any Questions?')?",
+    "answer": "Leave your **3 bullet headline takeaways**, QR/link to open data/repo, advisor acknowledgments, and clean contact email visible throughout Q&A so judges and audiences keep absorbing your core message!",
+    "category": "Education",
+    "subcategory": "Research Presentations",
+    "keywords": [
+      "final slide takeaways",
+      "q&a slide",
+      "acknowledgments"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "presentation",
+      "design",
+      "conferences"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0115",
+    "question": "How can students check **scientific credibility of viral headlines** before presenting them?",
+    "answer": "Trace upstream to the **original paper/agency release**: check sample size, *mice vs humans*, *relative vs absolute risk*, correlation vs causation, preprint vs peer-reviewed status, and independent expert reactions!",
+    "category": "Education",
+    "subcategory": "Research Presentations",
+    "keywords": [
+      "fact check viral science",
+      "trace primary source",
+      "preprint"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "media literacy",
+      "critical thinking",
+      "presentation"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0116",
+    "question": "What is the difference between a **literature review** and an **original research paper**?",
+    "answer": "A *literature review* synthesizes, compares, and maps gaps across dozens of already-published studies. An *original paper* reports **brand-new measurements, simulations, or theoretical proofs** conducted by the authors themselves!",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "literature review vs original",
+      "research types",
+      "synthesis"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "writing",
+      "science",
+      "academic"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0117",
+    "question": "What is a **preprint** (e.g., arXiv, bioRxiv) vs a **peer-reviewed journal article**?",
+    "answer": "*Preprints* share fresh drafts publicly fast for rapid community feedback **before** formal peer review (handle with healthy caution!). *Journal articles* passed formal anonymous expert scrutiny, revision checks, and editing—though science stays open to later replication!",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "preprint vs peer reviewed",
+      "arxiv",
+      "scrutiny"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "research",
+      "publishing",
+      "media literacy"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0118",
+    "question": "How do you prevent **cherry-picking** in scientific arguments?",
+    "answer": "Report the **totality of relevant evidence**—including contradictory trials, unfavorable years, and wide baseline spans (never starting a climate chart arbitrarily in one unusually hot El Niño year like 1998!).",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "cherry picking",
+      "full evidence",
+      "1998 trap"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "bias",
+      "integrity",
+      "climate"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0119",
+    "question": "What is **uncertainty language** (IPCC-style likelihood calibration)?",
+    "answer": "Using consistent quantified probability wording—*'virtually certain' (99–100%)*, *'very likely' (90–100%)*, *'likely' (66–100%)*, *'medium confidence'*—so policy and readers know exact evidence strength!",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "ipcc uncertainty words",
+      "likelihood scale",
+      "confidence"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "communication",
+      "science",
+      "honesty"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0120",
+    "question": "Why is documenting **open code & data links** in project reports becoming mandatory?",
+    "answer": "Providing the exact CSV, analysis notebook, software versions, and seed values lets any peer click Run and regenerate every single table and figure identically (**computational reproducibility**!).",
+    "category": "Education",
+    "subcategory": "Project Reports",
+    "keywords": [
+      "computational reproducibility",
+      "open code",
+      "csv"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "teacher",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "reports",
+      "data science",
+      "integrity"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0121",
+    "question": "What is **critical thinking** in science?",
+    "answer": "Evaluating claims actively using **evidence, logical consistency, mechanism, alternative explanations, and proportional confidence**—staying neither gullibly accepting nor stubbornly closed to compelling new proof!",
+    "category": "Education",
+    "subcategory": "Scientific Thinking",
+    "keywords": [
+      "critical thinking",
+      "evidence",
+      "skepticism"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "science literacy",
+      "logic",
+      "method"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0122",
+    "question": "What is the **'straw man'** vs **'ad hominem'** logical fallacy?",
+    "answer": "*Ad hominem*: attacking the *person's* character instead of refuting their evidence/math. *Straw man*: twisting an opponent's real claim into a ridiculous exaggeration to knock it down easily—spot both in debates!",
+    "category": "Education",
+    "subcategory": "Scientific Thinking",
+    "keywords": [
+      "ad hominem straw man",
+      "logical fallacies",
+      "debate"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "critical thinking",
+      "logic",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0123",
+    "question": "What is **'appeal to authority'** vs trusting scientific consensus?",
+    "answer": "Blindly believing one famous celebrity speaking outside their field is a fallacy. **Scientific consensus** isn't one person's opinion—it is the **convergent agreement of thousands of independent experts testing competing evidence rigorously** over decades!",
+    "category": "Education",
+    "subcategory": "Scientific Thinking",
+    "keywords": [
+      "scientific consensus vs authority",
+      "evidence",
+      "experts"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "critical thinking",
+      "climate",
+      "vaccines"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0124",
+    "question": "What is the **Dunning–Kruger effect**?",
+    "answer": "Early beginners knowing just a tiny slice often overestimate their mastery wildly (*'Mt. Stupid'*), while seasoned experts acutely spot every nuance and remaining unknown—leading to humble calibrated confidence!",
+    "category": "Education",
+    "subcategory": "Scientific Thinking",
+    "keywords": [
+      "dunning kruger effect",
+      "overconfidence",
+      "humility"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "learning",
+      "metacognition",
+      "psychology"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0125",
+    "question": "What is **falsification thinking** ('how could I prove myself wrong?')?",
+    "answer": "Weak thinkers hunt only supporting anecdotes. Strong scientists actively brainstorm the **sharpest possible test that would break their own pet theory**—keeping only ideas tough enough to survive rigorous attempts to falsify them!",
+    "category": "Education",
+    "subcategory": "Scientific Thinking",
+    "keywords": [
+      "prove myself wrong",
+      "strong test",
+      "popper"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scientific thinking",
+      "bias",
+      "method"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0126",
+    "question": "What does **'extraordinary claims require extraordinary evidence'** (Carl Sagan) mean?",
+    "answer": "Ordinary claims (a neighbor adopted a puppy) need modest proof. Extraordinary claims rewriting known laws (perpetual motion, alien visits, faster-than-light drives) demand **rock-solid, independently replicated, instrument-verified proof** far stronger than blurry videos!",
+    "category": "Education",
+    "subcategory": "Scientific Thinking",
+    "keywords": [
+      "carl sagan extraordinary claims",
+      "evidence bar",
+      "critical thinking"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "science",
+      "skepticism",
+      "aliens"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0127",
+    "question": "What is **steelmanning** an opposing hypothesis?",
+    "answer": "Building the *strongest, fairest, most accurate version* of a competing scientific viewpoint before testing it—sharpening your own reasoning vastly better than attacking weak caricatures!",
+    "category": "Education",
+    "subcategory": "Scientific Thinking",
+    "keywords": [
+      "steelmanning",
+      "fair debate",
+      "hypothesis"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "critical thinking",
+      "science",
+      "dialogue"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0128",
+    "question": "What is **first-principles thinking**?",
+    "answer": "Breaking a complex problem down past `'we've always done it this way'` all the way to fundamental **unbreakable laws of physics, math, and cost**—and rebuilding innovative solutions cleanly upward from truth!",
+    "category": "Education",
+    "subcategory": "Scientific Thinking",
+    "keywords": [
+      "first principles thinking",
+      "physics base",
+      "innovation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "problem solving",
+      "engineering",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0129",
+    "question": "What is **systems thinking** (feedback loops & unintended consequences)?",
+    "answer": "Real climate, ecosystems, cities, and human bodies are tightly coupled webs—pulling one lever triggers **reinforcing amplifying loops** (ice-albedo) or **balancing stabilizing loops** (thermostats/predator-prey), plus delayed surprises!",
+    "category": "Education",
+    "subcategory": "Scientific Thinking",
+    "keywords": [
+      "systems thinking",
+      "feedback loops",
+      "complexity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "climate",
+      "ecology",
+      "modeling"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0130",
+    "question": "Why is **changing your mind when better evidence arrives** a scientific *strength*, never a weakness?",
+    "answer": "Science is self-correcting precisely because truth beats ego! Updating conclusions honestly when stronger data refutes older ideas is how humanity progressed from flat-Earth myths to James Webb and modern medicine.",
+    "category": "Education",
+    "subcategory": "Scientific Thinking",
+    "keywords": [
+      "changing mind evidence",
+      "self correcting science",
+      "humility"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "integrity",
+      "growth",
+      "method"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0131",
+    "question": "Misconception check: Does **no gravity exist in outer space / on the ISS**?",
+    "answer": "**FALSE!** Gravity at the ISS (400 km up) is still **~90% as strong** as on Earth's surface—otherwise the Moon (~384,000 km away!) wouldn't orbit Earth! Astronauts float because of **continuous sideways orbital free fall**, not 'zero gravity'!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "zero gravity myth",
+      "iss 90 percent gravity",
+      "free fall"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "space",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0132",
+    "question": "Misconception check: Is there a **permanently dark side of the Moon**?",
+    "answer": "**FALSE!** Tidally locked, the Moon always shows one *near side* to Earth, so the *far side* is hidden from view—yet **both sides get ~14 Earth days of blazing sunlight and ~14 days of night** every month!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "dark side of moon myth",
+      "far side sunlight",
+      "tidally locked"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "Moon",
+      "astronomy"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0133",
+    "question": "Misconception check: Does **lighting strike the same place twice**?",
+    "answer": "**FALSE!** Tall conductive peaks (Empire State Building, CN Tower, lightning rods) get struck **dozens of times every single year**—that is literally why lightning rods work safely!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "lightning strikes twice myth",
+      "tall buildings",
+      "rods"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "weather",
+      "electricity"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0134",
+    "question": "Misconception check: Do humans really **use only 10% of their brains**?",
+    "answer": "**FALSE!** fMRI and PET scans show virtually **100% of brain regions** have active roles across a normal day (even during sleep!). Brain evolution wouldn't waste 20% of body energy powering 90% dead tissue!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "10 percent brain myth",
+      "fmri",
+      "neuroscience"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "biology",
+      "brain"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0135",
+    "question": "Misconception check: Is **deoxygenated blood inside veins actually blue**?",
+    "answer": "**FALSE!** Human blood is **always red**—bright scarlet when oxygen-rich (`arteries`) and deeper dark maroon when oxygen-poor (`veins`). Veins look bluish under pale skin strictly because **skin tissue absorbs red wavelengths** and reflects shorter blue light back!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "blue blood veins myth",
+      "always red",
+      "light skin"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "biology",
+      "optics"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0136",
+    "question": "Misconception check: Does **water drain opposite ways across hemispheres** inside bathroom sinks?",
+    "answer": "**FALSE!** The Coriolis effect operates gently across **hundreds of kilometers** (hurricanes, ocean gyres)—far too tiny to control a 30 cm kitchen sink! Basin shape, jets, and residual swirl decide sink direction randomly everywhere!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "coriolis sink drain myth",
+      "hurricanes",
+      "scale"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "physics",
+      "Earth"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0137",
+    "question": "Misconception check: Is **Polaris (the North Star) the brightest star** in the night sky?",
+    "answer": "**FALSE!** Polaris ranks roughly **~48th brightest**! Its fame comes strictly from sitting right above Earth's north rotational axis (never circling noticeably!). **Sirius** is the brightest star in the entire night sky!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "polaris brightest myth",
+      "sirius",
+      "north axis"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "astronomy",
+      "stargazing"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0138",
+    "question": "Misconception check: Did **humans evolve directly from modern chimpanzees**?",
+    "answer": "**FALSE!** Humans and chimpanzees are evolutionary **cousins**, sharing a now-extinct **common ancestor** roughly ~6–7 million years ago—branching separately along two independent evolutionary twigs ever since!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "evolved from chimps myth",
+      "common ancestor",
+      "branching tree"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "evolution",
+      "biology"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0139",
+    "question": "Misconception check: Does **heavy cold air or metal actually contain 'coldness' flowing into objects**?",
+    "answer": "**FALSE!** 'Cold' is simply **absence of thermal energy**! Heat *always* flows spontaneously **hot → cold** (your warm hand gives heat *to* ice; coldness never shoots *into* your hand!).",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "cold flows myth",
+      "heat transfer direction",
+      "entropy"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "thermodynamics",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0140",
+    "question": "Misconception check: Are **heavier objects pulled faster** down hills or vacuum drops than light objects?",
+    "answer": "**FALSE** (in vacuum)! More mass gets `2×` stronger gravitational pull *AND* has `2×` stronger inertia resisting acceleration—canceling cleanly so `a = F/m = g` for hammers, feathers, planets, and boulders alike!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "heavy falls faster myth",
+      "galileo",
+      "inertia gravity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "mechanics",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0141",
+    "question": "Misconception check: Does **centrifugal force push orbiting planets outward** like an invisible anti-gravity beam?",
+    "answer": "**FALSE!** In an inertial frame, **only inward gravity** pulls Earth toward the Sun; Earth simply has huge sideways inertia trying to fly straight tangent! Feeling pushed outward in a spinning car is your body's inertia meeting the inward car door!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "centrifugal force myth",
+      "inertia",
+      "centripetal"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "circular motion",
+      "physics"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0142",
+    "question": "Misconception check: Are **asteroid belts densely packed slalom fields** like in sci-fi movies?",
+    "answer": "**FALSE!** Real main-belt asteroids sit averaged **hundreds of thousands to millions of kilometers apart**! Spacecraft (Voyager, Galileo, Juno, New Horizons) cruise right through with virtually zero collision risk!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "asteroid belt crowded myth",
+      "space distance",
+      "nasa"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "Solar System",
+      "space"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0143",
+    "question": "Misconception check: Is **diamond compressed directly out of black coal**?",
+    "answer": "**FALSE!** Most natural diamonds formed **1–3 billion years ago deep in Earth's mantle (150+ km down)** under brutal pressure and heat long *before* land plants (which made coal!) even existed on Earth!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "diamond from coal myth",
+      "earth mantle",
+      "geology"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "carbon",
+      "Earth"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0144",
+    "question": "Misconception check: Does **sugar directly cause hyperactivity** in children?",
+    "answer": "**FALSE** according to double-blind randomized trials! Party excitement, sleep loss, and parental expectations drive behavior—controlled sugar vs placebo trials consistently show zero hyperactivity spike!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "sugar hyperactivity myth",
+      "double blind",
+      "trials"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "biology",
+      "evidence"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0145",
+    "question": "Misconception check: Do **glass windows flow slowly downward over centuries like a liquid**?",
+    "answer": "**FALSE!** Glass is an amorphous rigid **solid** below its glass transition temperature—ancient cathedral panes look thicker at the bottom strictly because medieval glassblowers mounted uneven spun sheets thickest side down for stability!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "glass is liquid myth",
+      "amorphous solid",
+      "cathedral"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "chemistry",
+      "materials"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0146",
+    "question": "Misconception check: Is **the Sun actually yellow** in space?",
+    "answer": "**FALSE!** Above Earth's blue-scattering atmosphere, the Sun emits **pure crisp white light** peaking near green-blue wavelengths! It looks warm yellow-orange on Earth mainly when scattering strips blue light across thicker air paths!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "sun is white not yellow",
+      "rayleigh",
+      "astronomy"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "optics",
+      "stars"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0147",
+    "question": "Misconception check: Does **microwave oven radiation make food radioactive**?",
+    "answer": "**FALSE!** Microwaves are harmless low-energy **non-ionizing radio waves** (~2.45 GHz) that simply wiggle polar **water molecules** faster creating heat—leaving zero radioactivity behind once switched off!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "microwave radioactive myth",
+      "non-ionizing",
+      "water molecules"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "physics",
+      "safety"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0148",
+    "question": "Misconception check: Did **goldfish really have a 3-second memory**?",
+    "answer": "**FALSE!** Controlled aquatic experiments show goldfish and many fish remember visual cues, feeding schedules, mazes, and tank-mates for **weeks to months**!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "goldfish 3 second memory myth",
+      "animal cognition",
+      "biology"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "experiments",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0149",
+    "question": "Misconception check: Does **climate change mean it can never snow or freeze again**?",
+    "answer": "**FALSE!** Warmer background seas add extra winter moisture so intense blizzards still hit cold regions! Individual *cold weeks* are weather; **rising multi-decade global averages and shrinking polar ice** prove climate warming!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "climate change snow myth",
+      "weather vs climate",
+      "blizzard"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "Earth Lab",
+      "NOAA"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-EDU-0150",
+    "question": "Misconception check: Do **shaving/cutting hair make it grow back thicker and darker**?",
+    "answer": "**FALSE!** Hair grows from living follicles beneath skin unaware of surface trims. Fresh blunt shaved ends merely *feel* stubblier temporarily compared to older sun-bleached tapered tips!",
+    "category": "Education",
+    "subcategory": "Misconceptions",
+    "keywords": [
+      "shaving thicker hair myth",
+      "follicle",
+      "biology"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misconception",
+      "evidence",
+      "health"
+    ],
+    "source": [
+      {
+        "name": "National Academies",
+        "url": "https://www.nationalacademies.org/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "version": "1.0.0",
+  "schemaVersion": "1.0",
+  "lastUpdated": "2026-12-20T13:25:31.448Z",
+  "totalQuestions": 2000,
+  "verifiedCount": 2000,
+  "duplicateCount": 0,
+  "countsByCategory": {
+    "Astronomy": 350,
+    "Cosmic Universe": 100,
+    "Cosmic Builder": 150,
+    "Earth Science": 250,
+    "Space Science": 250,
+    "Data Science": 150,
+    "Science Library": 350,
+    "Artificial Intelligence": 150,
+    "Education": 150,
+    "COSMOS Platform": 100
+  },
+  "countsByDifficulty": {
+    "beginner": 1702,
+    "intermediate": 298,
+    "advanced": 0
+  },
+  "files": [
+    {
+      "file": "astronomy.json",
+      "category": "Astronomy",
+      "world": "Cosmic Explorer",
+      "count": 350,
+      "targetMin": 350,
+      "sha256": "e51a3595048e0886d00565fd1e64675c79277b40f4515c105b1792aad5432593"
+    },
+    {
+      "file": "cosmic-universe.json",
+      "category": "Cosmic Universe",
+      "world": "Cosmic Universe / Creator",
+      "count": 100,
+      "targetMin": 100,
+      "sha256": "10258969f8450a564a56a32402e8e23fea3f916641294619e6d75c8c01e5e37f"
+    },
+    {
+      "file": "physics.json",
+      "category": "Cosmic Builder",
+      "world": "Cosmic Builder",
+      "count": 150,
+      "targetMin": 150,
+      "sha256": "ae6f30204e45f4e133710d1120e4aa6d4498513535f45c95682facd6e40a934d"
+    },
+    {
+      "file": "earth-science.json",
+      "category": "Earth Science",
+      "world": "Earth Lab",
+      "count": 250,
+      "targetMin": 250,
+      "sha256": "d5e5ea13d12a990ee34fd988472109c1b148efb2c2b854ba69a44974cc9ee3c3"
+    },
+    {
+      "file": "space-science.json",
+      "category": "Space Science",
+      "world": "Space Lab",
+      "count": 250,
+      "targetMin": 250,
+      "sha256": "b1fb08a7c93d47ce2a2f919b9f25536943cbe529b3bce1017b6a1525b6e8fbdc"
+    },
+    {
+      "file": "data-science.json",
+      "category": "Data Science",
+      "world": "Data Studio",
+      "count": 150,
+      "targetMin": 150,
+      "sha256": "913a46db18772a0be9618276c576d5a92b4b7131c3a837bd6ff5646a66c547d3"
+    },
+    {
+      "file": "general-science.json",
+      "category": "Science Library",
+      "world": "Science Library",
+      "count": 350,
+      "targetMin": 350,
+      "sha256": "61cc5a67cc5f8e1f104179a4277e5415d7ff4dd703486136d5b9d82c2c7e9144"
+    },
+    {
+      "file": "artificial-intelligence.json",
+      "category": "Artificial Intelligence",
+      "world": "AI Science",
+      "count": 150,
+      "targetMin": 150,
+      "sha256": "6141fa723dccbc28dac3b3ac3636bd8bfa5e835a67da7aa013ad53337bebff2b"
+    },
+    {
+      "file": "education.json",
+      "category": "Education",
+      "world": "Student & Teacher",
+      "count": 150,
+      "targetMin": 150,
+      "sha256": "642c8399177913b1ff10c596fc9145ee2dd7d3eb2184f06ff3766f14af1f1868"
+    },
+    {
+      "file": "cosmos-help.json",
+      "category": "COSMOS Platform",
+      "world": "COSMOS Platform Help",
+      "count": 100,
+      "targetMin": 100,
+      "sha256": "6888e960eba084624bd9631bcb5a386a9472c327ec85dec94107ddac3fa03088"
+    }
+  ],
+  "integrityHash": "89065a0987b72c7281bffc8bce9c3dbd6a0ba53894c31cd2b875a5ea35696a02"
+}

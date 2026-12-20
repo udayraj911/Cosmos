@@ -1,0 +1,4653 @@
+[
+  {
+    "id": "COSMOS-AI-0001",
+    "question": "What is the difference between Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning (DL)?",
+    "answer": "They nest like Russian dolls: **AI** is the broad goal of machines performing intelligent tasks (including classic rule-based chess!). **ML** is a subset where systems *learn patterns from data* instead of hard-coded rules. **Deep Learning** is a subset of ML using multi-layer artificial **neural networks**!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "ai vs ml vs dl",
+      "nested circles",
+      "neural networks"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "machine learning",
+      "deep learning",
+      "definition"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0002",
+    "question": "What is the difference between *Narrow AI* and *Artificial General Intelligence (AGI)*?",
+    "answer": "**Narrow AI** excels at *specific* bounded tasks (chess, protein folding, speech transcription, climate downscaling)—every deployed AI today is narrow! **AGI** is a hypothetical future system able to reason, learn, and transfer skill across virtually any human cognitive task without task-specific retraining.",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "narrow ai vs agi",
+      "general intelligence",
+      "current ai"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI limits",
+      "robotics",
+      "research"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0003",
+    "question": "What are the three main paradigms of Machine Learning?",
+    "answer": "(1) **Supervised learning**: trains on labeled `(input → correct answer)` pairs (spam detection, cat/dog photos). (2) **Unsupervised learning**: discovers hidden structure in *unlabeled* data (clustering galaxies, PCA). (3) **Reinforcement learning**: learns actions by trial-and-error maximizing reward scores (game bots, robotics control)!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "supervised unsupervised reinforcement",
+      "ml paradigms",
+      "labels"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "training",
+      "clustering",
+      "reward"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0004",
+    "question": "What is the difference between *classification* and *regression* in supervised ML?",
+    "answer": "**Classification** predicts discrete *categories* (spam vs inbox, spiral vs elliptical galaxy, sunny vs storm). **Regression** predicts a *continuous number* (tomorrow's temperature `27.4 °C`, exoplanet radius, house price).",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "classification vs regression",
+      "discrete vs continuous",
+      "ml"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "supervised",
+      "models",
+      "prediction"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0005",
+    "question": "What is a 'feature' and a 'label' in machine learning?",
+    "answer": "A **feature (`x`)** is an input clue fed to the model (wind speed, cloud cover, humidity, star color). A **label (`y`)** is the ground-truth answer the model learns to predict (rain `yes/no`, star class `G2V`).",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "features and labels",
+      "input output",
+      "ml"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "supervised",
+      "dataset",
+      "training"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0006",
+    "question": "Why do we split datasets into *training*, *validation*, and *test* sets?",
+    "answer": "**Training** fits model weights. **Validation** tunes hyperparameters (model size, learning rate) during development. **Test** stays strictly locked in a vault until the very end for one honest check of how accurately the model generalizes to *never-before-seen* real data!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "train validation test split",
+      "generalization",
+      "evaluation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "overfitting",
+      "data leakage",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0007",
+    "question": "What is k-fold cross-validation?",
+    "answer": "Splitting data into `k` equal slices (e.g., 5 folds) and rotating which slice serves as validation each round—giving a much steadier, less lucky accuracy estimate when datasets are relatively small!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "k-fold cross validation",
+      "small data",
+      "evaluation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ML",
+      "variance",
+      "validation"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0008",
+    "question": "What is a *decision tree* and a *Random Forest*?",
+    "answer": "A **decision tree** asks nested yes/no threshold rules (easy to visualize and explain!). A **Random Forest** grows *hundreds* of slightly varied decision trees on random data slices and averages their majority **vote**—vastly cutting overfitting!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "decision tree",
+      "random forest",
+      "ensemble"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "explainable AI",
+      "tabular data",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0009",
+    "question": "What is gradient boosting (XGBoost / LightGBM) and why does it dominate spreadsheets?",
+    "answer": "Unlike Random Forests building trees independently in parallel, **gradient boosting** builds trees *sequentially*—each new small tree specifically fixes the leftover mistakes of earlier trees! It consistently wins tabular science & competition benchmarks.",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "gradient boosting",
+      "xgboost",
+      "tabular data"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ensemble",
+      "ML",
+      "regression"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0010",
+    "question": "What is *k-means clustering* in unsupervised learning?",
+    "answer": "A simple iterative algorithm grouping unlabeled points into `k` tight clusters around moving center points (**centroids**)—widely used to segment customer habits, galaxy shapes, or climate zones automatically!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "k-means clustering",
+      "centroids",
+      "unsupervised"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "clusters",
+      "elbow method",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0011",
+    "question": "What is Principal Component Analysis (PCA)?",
+    "answer": "PCA mathematically projects dozens or hundreds of correlated features onto a handful of orthogonal perpendicular axes (**principal components**) capturing maximal data variance—shrinking massive datasets for fast visualization and noise removal!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "pca",
+      "dimensionality reduction",
+      "variance"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "eigenvalues",
+      "SVD",
+      "unsupervised"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0012",
+    "question": "What is the *k-Nearest Neighbors (k-NN)* algorithm?",
+    "answer": "To classify a mystery point, k-NN simply checks the **`k` closest labeled points** in feature space and picks their majority class—zero fancy training equations, though slow when datasets grow into millions!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "k-nn",
+      "nearest neighbors",
+      "distance"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "classification",
+      "scaling",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0013",
+    "question": "What is a *Support Vector Machine (SVM)*?",
+    "answer": "SVM draws the decision boundary line or curved surface (**hyperplane**) leaving the **widest possible safety margin** between opposite classes—excelling on sharp high-dimensional datasets with modest sample counts.",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "svm",
+      "support vector machine",
+      "margin"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "kernel trick",
+      "classification",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0014",
+    "question": "Why is *accuracy* alone misleading on imbalanced datasets (e.g., 99% healthy, 1% cancer)?",
+    "answer": "A lazy dumb model shouting `'HEALTHY'` for every single patient achieves **99% accuracy** while catching **0% of cancers**! Always pair accuracy with **precision**, **recall**, **F1-score**, and confusion matrices!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "accuracy paradox",
+      "imbalanced data",
+      "precision recall"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "F1 score",
+      "medical AI",
+      "evaluation"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0015",
+    "question": "What is the difference between **precision** and **recall**?",
+    "answer": "**Precision** asks: *of all alerts my model flagged positive, what fraction were genuinely true?* (low false alarms). **Recall** asks: *of all genuine positives out in reality, what fraction did my model catch?* (low missed cases!).",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "precision vs recall",
+      "false positive vs negative",
+      "f1"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "confusion matrix",
+      "evaluation",
+      "AI"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0016",
+    "question": "What is a **confusion matrix**?",
+    "answer": "A neat 2×2 grid counting **True Positives**, **True Negatives**, **False Positives** (false alarm), and **False Negatives** (missed hit)—exposing instantly *which* mistakes a classifier makes!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "confusion matrix",
+      "tp fp tn fn",
+      "evaluation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "precision",
+      "recall",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0017",
+    "question": "What is the *bias–variance tradeoff* in machine learning?",
+    "answer": "High **bias** = model is too simplistic (*underfits* patterns). High **variance** = model is overly twitchy memorizing training noise (*overfits*). Optimal generalization sits smoothly balanced in the middle!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "bias variance tradeoff",
+      "overfit underfit",
+      "generalization"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "regularization",
+      "ML",
+      "error"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0018",
+    "question": "What is *feature engineering*?",
+    "answer": "Using human scientific domain insight to craft informative derived inputs (e.g., passing `pressure_drop_rate` or `NDVI = (NIR−Red)/(NIR+Red)` instead of raw unscaled bands)—often boosting accuracy far more than swapping fancy models!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "feature engineering",
+      "domain insight",
+      "ndvi"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ML",
+      "inputs",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0019",
+    "question": "What is *regularization* (L1 Lasso vs L2 Ridge)?",
+    "answer": "Penalizing giant noisy model weights during training to keep curves smoother and curb overfitting! **L2 (Ridge)** shrinks weights smoothly toward zero; **L1 (Lasso)** drives useless feature weights cleanly to **exact zero** (automatic feature selection!).",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "l1 l2 regularization",
+      "lasso ridge",
+      "overfitting"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "weights",
+      "ML",
+      "penalty"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0020",
+    "question": "What is *transfer learning*?",
+    "answer": "Instead of training a massive vision/language model from scratch on millions of dollars of GPUs, scientists start from a pre-trained foundation model and **fine-tune** it on a tiny specialized scientific dataset (like 500 X-rays or crater photos)!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "transfer learning",
+      "fine tuning",
+      "pretrained"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "efficiency",
+      "deep learning",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0021",
+    "question": "What is *reinforcement learning* (RL) and a *reward function*?",
+    "answer": "An **agent** interacts with an **environment**, choosing actions to maximize long-term cumulative **rewards**—discovering superhuman Go strategies (AlphaGo), balancing walking robots, or steering plasma inside fusion tokamaks!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "reinforcement learning",
+      "reward function",
+      "alphago"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "agent",
+      "policy",
+      "AI"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0022",
+    "question": "What is a *loss function* (objective function)?",
+    "answer": "A single mathematical score quantifying *how wrong* a model's current prediction is compared to the truth (e.g., **MSE** for numbers, **cross-entropy** for probabilities/text). Training literally means tuning weights to drive loss downhill!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "loss function",
+      "mse cross entropy",
+      "optimization"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "gradient descent",
+      "training",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0023",
+    "question": "What is a *hyperparameter* vs a learned *parameter (weight)*?",
+    "answer": "**Parameters (weights/biases)** are millions/billions of numbers learned automatically *during training*. **Hyperparameters** are outer control knobs *chosen by humans before training* (learning rate, layer count, batch size, tree depth).",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "hyperparameter vs weight",
+      "learning rate",
+      "tuning"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "training",
+      "ML",
+      "validation"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0024",
+    "question": "What is the *curse of dimensionality*?",
+    "answer": "As you pile on hundreds of features, feature space expands exponentially until data points sit ultra-lonely and far apart—making distance metrics blurry and requiring far more data unless you prune or compress features (PCA)!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "curse of dimensionality",
+      "high dimensions",
+      "sparse data"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "PCA",
+      "features",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0025",
+    "question": "What is *symbolic AI (expert systems)* compared to modern statistical ML?",
+    "answer": "Early AI encoded crisp explicit `IF–THEN` human rules (great for logic proofs, chess rules, medical checklists). Modern ML learns blurry statistical patterns directly from vast messy real data (images, speech, weather)—and **neuro-symbolic** systems blend both!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Fundamentals",
+    "keywords": [
+      "symbolic ai vs ml",
+      "expert systems",
+      "neuro-symbolic"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI history",
+      "rules",
+      "reasoning"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0026",
+    "question": "What is an artificial neuron (perceptron) mathematically?",
+    "answer": "Inspired loosely by biological neurons, it multiplies every input `xᵢ` by a learned **weight `wᵢ`**, adds a **bias `b`**, and passes the sum through a nonlinear **activation function** (like `ReLU`: `max(0, z)`) to output a signal!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "artificial neuron",
+      "perceptron",
+      "weights bias"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ReLU",
+      "neural network",
+      "deep learning"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0027",
+    "question": "Why do neural networks *require* nonlinear activation functions (like ReLU, GELU, Sigmoid)?",
+    "answer": "Without nonlinear bends, stacking 100 linear layers mathematically collapses into **one single flat straight-line equation**! Activations let networks bend surfaces to model faces, language, spectra, and physics!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "activation function",
+      "relu sigmoid",
+      "nonlinearity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "neural networks",
+      "deep learning",
+      "layers"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0028",
+    "question": "What is **backpropagation** and why did it spark deep learning?",
+    "answer": "Backpropagation efficiently applies the calculus **Chain Rule** *backward* from final prediction error through every layer, computing exact sensitivity (`∂Loss/∂weight`) so gradient descent nudges millions or trillions of weights smoothly simultaneously!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "backpropagation",
+      "chain rule",
+      "gradient descent"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "neural network",
+      "training",
+      "calculus"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0029",
+    "question": "What is the **learning rate** in gradient descent—what goes wrong if it's too big or too small?",
+    "answer": "Step size downhill! Too **large**: updates bounce wildly back and forth, exploding past the valley. Too **small**: training crawls agonizingly slowly or stalls forever in poor flat plateaus.",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "learning rate",
+      "gradient descent",
+      "step size"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "overshoot",
+      "optimizer",
+      "Adam"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0030",
+    "question": "What is an *epoch*, a *batch*, and an *iteration* during training?",
+    "answer": "**Epoch**: one full pass through the *entire* training dataset. **Batch**: a bite-sized chunk (e.g., 32 or 512 examples) fed to GPUs simultaneously (**mini-batch SGD**). **Iteration**: one weight update step per batch.",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "epoch batch iteration",
+      "mini batch",
+      "sgd"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "training",
+      "GPU",
+      "deep learning"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0031",
+    "question": "What is **dropout** regularization in neural networks?",
+    "answer": "During each training step, dropout randomly temporarily switches off (e.g., 20–50%) of hidden neurons—preventing neurons from lazily co-depending on one single partner and forcing redundant robust representations!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "dropout",
+      "regularization",
+      "neural network"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "overfitting",
+      "deep learning",
+      "training"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0032",
+    "question": "What is *batch normalization* or *layer normalization*?",
+    "answer": "Re-centering and scaling intermediate layer activations cleanly around mean `0`, variance `1` stops signals from exploding or vanishing wildly deep inside networks—dramatically stabilizing and accelerating training!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "layer norm batch norm",
+      "stable training",
+      "deep learning"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "transformers",
+      "gradients",
+      "neural network"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0033",
+    "question": "What are the vanishing and exploding gradient problems?",
+    "answer": "In very deep networks, multiplying tiny derivatives (`0.2 × 0.2 × ...`) shrinks early-layer learning signals to near **zero** (*vanishing*); multiplying huge values blows weights to **`NaN`** (*exploding*). Solved by **ReLU**, **residual skip connections (ResNet)**, and normalization!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "vanishing exploding gradient",
+      "resnet skip",
+      "deep learning"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "backpropagation",
+      "training",
+      "architecture"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0034",
+    "question": "How did **ResNet skip connections** allow networks 100+ layers deep?",
+    "answer": "Adding direct shortcut highways (`output = F(x) + x`) lets gradients flow straight backward cleanly without decaying—unlocking ultra-deep vision, scientific simulation, and modern Transformer blocks!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "resnet skip connection",
+      "residual",
+      "gradient highway"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "deep learning",
+      "architecture",
+      "vision"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0035",
+    "question": "What is a **Convolutional Neural Network (CNN)** and why is it brilliant for images?",
+    "answer": "CNNs slide small shared learnable filter windows (**kernels**) across pixels—early layers catch edges/corners, middle layers spot textures/wheels/craters, and deep layers recognize galaxies, hurricanes, or tumors cleanly regardless of position (**translation invariance**)!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "cnn",
+      "convolutional neural network",
+      "kernels"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "computer vision",
+      "images",
+      "features"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0036",
+    "question": "What is a **Recurrent Neural Network (RNN) / LSTM** and why did Transformers largely replace them?",
+    "answer": "RNNs read sequences strictly *one word at a time*, passing memory forward—slow to parallelize on GPUs and forgetting distant clues. **Transformers** process **every token in parallel** using *self-attention*!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "rnn lstm vs transformer",
+      "sequential vs parallel",
+      "memory"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "NLP",
+      "attention",
+      "deep learning"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0037",
+    "question": "What is an **Autoencoder** neural network?",
+    "answer": "Trained to compress input down into a tight **bottleneck latent vector** and then reconstruct the original cleanly—useful for denoising blurry telescope images, compression, and flagging bizarre **anomalies** (high reconstruction error!).",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "autoencoder",
+      "latent bottleneck",
+      "anomaly detection"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "unsupervised",
+      "compression",
+      "deep learning"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0038",
+    "question": "What is a **Graph Neural Network (GNN)**?",
+    "answer": "Standard grids handle pixels/text; **GNNs** learn directly on arbitrary connected node-and-edge graphs—molecules, crystal lattices, power grids, social networks, and planetary weather meshes (like DeepMind's GraphCast!).",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "gnn",
+      "graph neural network",
+      "graphcast"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "molecules",
+      "weather",
+      "AI science"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0039",
+    "question": "What is a **Physics-Informed Neural Network (PINN)**?",
+    "answer": "PINNs bake known **physical laws / differential equations** (conservation of mass, energy, Navier–Stokes) straight inside the loss function—keeping AI predictions physically honest even when observational data is sparse!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "pinn",
+      "physics informed neural network",
+      "conservation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scientific AI",
+      "PDE",
+      "simulation"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0040",
+    "question": "What does the **Universal Approximation Theorem** say (and NOT say)?",
+    "answer": "A wide enough neural network can theoretically approximate *any* smooth continuous function closely. However, it does **NOT** guarantee training will easily find those exact weights or generalize safely outside training data!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "universal approximation theorem",
+      "neural network limit",
+      "theory"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "deep learning",
+      "generalization",
+      "math"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0041",
+    "question": "What is **Adam** optimizer compared to plain SGD?",
+    "answer": "Adam (*Adaptive Moment Estimation*) tracks both rolling momentum *and* per-weight gradient sizes—automatically giving gentler steps to noisy coordinates and bigger steps to flat ones, making it today's go-to deep learning optimizer!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "adam optimizer",
+      "sgd momentum",
+      "deep learning"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "training",
+      "gradient descent",
+      "learning rate"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0042",
+    "question": "What is **quantization** (e.g., FP16 / INT8 / INT4) for running AI faster?",
+    "answer": "Rounding neural network weights from heavy 32-bit decimals down to compact 16-, 8-, or 4-bit integers shrinks memory footprint **2× to 8×** and speeds inference dramatically on laptops and phones with minimal quality loss!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "model quantization",
+      "int8 fp16",
+      "edge ai"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "inference",
+      "efficiency",
+      "LLM"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0043",
+    "question": "What is the difference between AI **training** and AI **inference**?",
+    "answer": "**Training** adjusts weights iteratively across massive datasets and GPU clusters for days/months (immense upfront energy & cost). **Inference** freezes those learned weights and runs one quick forward pass to answer your prompt in milliseconds!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "training vs inference",
+      "frozen weights",
+      "compute"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "GPU",
+      "deployment",
+      "LLM"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0044",
+    "question": "What is a *vector embedding* in modern AI?",
+    "answer": "Representing words, sentences, images, or scientific abstracts as rich numeric coordinates (`e.g. 768 numbers`) where **similar meanings sit geometrically close**—powering semantic search, recommendations, and RAG retrieval!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "vector embedding",
+      "semantic similarity",
+      "cosine"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "RAG",
+      "NLP",
+      "search"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0045",
+    "question": "What is a **Transformer** architecture ('Attention Is All You Need', 2017)?",
+    "answer": "Replacing slow recurrence with **multi-head self-attention** + feed-forward blocks + residual norms, Transformers relate distant clues across long contexts simultaneously in parallel—powering nearly every modern LLM, AlphaFold, and multimodal model!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Neural Networks",
+    "keywords": [
+      "transformer architecture",
+      "2017",
+      "self-attention"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "LLM",
+      "parallel",
+      "deep learning"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0046",
+    "question": "What is **Generative AI** compared to traditional predictive AI?",
+    "answer": "Traditional AI *discriminates* or scores existing inputs (cat vs dog, spam check). **Generative AI** learns underlying data distributions to *synthesize brand-new outputs*—prose, code, equations, molecular candidates, speech, images, and video!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "generative ai",
+      "create new content",
+      "discriminative"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "LLM",
+      "diffusion",
+      "AI"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0047",
+    "question": "How does a **Large Language Model (LLM)** actually generate text?",
+    "answer": "Fundamentally, an autoregressive LLM predicts the **probability distribution of the very next token** given all previous tokens—then picks one, appends it, and repeats rapidly! Across trillions of training tokens, next-token prediction forces learning grammar, coding, and reasoning patterns.",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "how llm works",
+      "next token prediction",
+      "autoregressive"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "tokens",
+      "transformer",
+      "generative AI"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0048",
+    "question": "What is a **token** in an LLM (why isn't 1 token always 1 word)?",
+    "answer": "Subword tokenizers (like BPE) chop text into frequent chunks: short words (`cat`) = 1 token, rare/long words (`spectroscopy`) split into 2–4 tokens, roughly **~4 characters or ¾ word** in English—explaining why LLMs sometimes stumbled counting letters like `'r'` in `strawberry`!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "llm tokens",
+      "subword bpe",
+      "letter counting"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "context window",
+      "pricing",
+      "NLP"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0049",
+    "question": "What does the **self-attention** mechanism do inside an LLM?",
+    "answer": "Every token calculates dynamic similarity scores (**Queries, Keys, Values**) to every earlier token in context—so `'it'` in `'The comet grazed Mars because it spun fast'` attends sharply onto `'comet'`, disambiguating meaning dynamically!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "self-attention",
+      "qkv",
+      "context"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Transformer",
+      "LLM",
+      "NLP"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0050",
+    "question": "What is a **context window** in an AI assistant?",
+    "answer": "The maximum number of tokens (input prompt + uploaded docs + conversation history + output reply) the model can actively hold and attend to simultaneously—anything pushed beyond the window drops out of working memory unless retrieved externally!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "context window",
+      "working memory",
+      "tokens"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "LLM",
+      "RAG",
+      "long context"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0051",
+    "question": "What does **temperature** control when sampling an LLM?",
+    "answer": "Temperature scales randomness of next-token picks: **`0.0` (greedy/low)** picks the highest-probability answer steadily (ideal for factual Q&A, code, math). **Higher (`0.7–1.0+`)** flattens odds allowing more creative, varied—but riskier—word choices!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "llm temperature",
+      "randomness",
+      "deterministic"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "sampling",
+      "hallucination",
+      "parameters"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0052",
+    "question": "What is an AI **hallucination** and why do LLMs sometimes invent plausible fake facts?",
+    "answer": "Because LLMs optimize fluent likely *token patterns* rather than checking an internal physical truth table or calculator, gaps in training memory cause smooth confident **fabrications** (fake citations, wrong dates, bad math)—requiring **RAG grounding**, tool use, and source verification!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "ai hallucination",
+      "plausible fake",
+      "rag grounding"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "LLM limits",
+      "verification",
+      "safety"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0053",
+    "question": "What is **RAG (Retrieval-Augmented Generation)**—and how does COSMOS Knowledge Engine use it?",
+    "answer": "Instead of relying blindly on memorized AI weights, **RAG** searches a **verified trusted knowledge base first**, feeds matching authoritative records straight into the AI prompt as grounded evidence, and falls back to verified local answers completely offline when APIs fail!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "rag",
+      "retrieval augmented generation",
+      "cosmos kb"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "grounding",
+      "hallucination reduction",
+      "offline AI"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0054",
+    "question": "What is **RLHF (Reinforcement Learning from Human Feedback)**?",
+    "answer": "After raw internet pre-training, raw LLMs simply autocomplete documents wildly. Post-training with supervised dialogues + **RLHF** rewards *helpful, honest, clear, and safe* answers—turning raw predictors into conversational assistants!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "rlhf",
+      "alignment",
+      "post-training"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "pretraining",
+      "helpful honest",
+      "LLM"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0055",
+    "question": "What is **prompt engineering**—and what makes a scientific prompt effective?",
+    "answer": "Crafting clear, structured prompts stating: **role/audience** (e.g., Grade 10 vs researcher), **exact context/units**, **constraints** (cite uncertainties, separate observations from projections), and **desired output format** (steps, table, analogy)!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "prompt engineering",
+      "structured prompt",
+      "scientific"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "LLM",
+      "clarity",
+      "few-shot"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0056",
+    "question": "What is the difference between **zero-shot**, **few-shot**, and **chain-of-thought** prompting?",
+    "answer": "*Zero-shot*: ask directly with no examples. *Few-shot*: show 2–3 input/output pattern examples first. *Chain-of-thought*: ask the model to **reason step by step**—vastly improving multi-step math, physics, and logic accuracy!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "zero-shot few-shot",
+      "chain of thought",
+      "reasoning"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "prompting",
+      "LLM",
+      "accuracy"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0057",
+    "question": "How do **diffusion models** generate photorealistic images from text?",
+    "answer": "During training, models learn to **remove tiny bits of Gaussian random static noise** step by step from real images paired with captions. At generation, starting from pure TV snow, text guidance steadily *denoises* random static into crisp art or diagrams!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "diffusion model",
+      "denoising",
+      "image generation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "generative AI",
+      "Stable Diffusion",
+      "noise"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0058",
+    "question": "What is a **multimodal AI model**?",
+    "answer": "Unlike text-only models, multimodal systems map **text, images, audio, charts, video, and code** into shared vector representations—letting you photograph a physics problem, circuit diagram, or rock sample and reason about it directly!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "multimodal ai",
+      "vision language",
+      "audio video"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Gemini",
+      "embeddings",
+      "AI"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0059",
+    "question": "What is **tool calling (function calling)** in AI systems?",
+    "answer": "Instead of guessing arithmetic or live weather blindly, an LLM outputs a structured JSON tool request (`fetch_kp_index()`, `run_calculator()`). The server runs the **real verified API/code**, returns exact numbers, and the AI interprets them honestly!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "function calling",
+      "tool use",
+      "grounding"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "live API",
+      "calculator",
+      "LLM"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0060",
+    "question": "What is the difference between **open-weights** models and **closed proprietary API** models?",
+    "answer": "*Closed API* models run exclusively on vendor servers via metered endpoints. *Open-weights* models publish learned matrix weights publicly so universities/developers run, inspect, audit, and fine-tune locally on own hardware (note: weights ≠ full open training data!).",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "open weights vs closed api",
+      "local llm",
+      "audit"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "transparency",
+      "deployment",
+      "AI"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0061",
+    "question": "What is **knowledge distillation**?",
+    "answer": "Training a tiny fast **student** model to mimic the rich probability predictions of a giant slow **teacher** model—packing impressive accuracy onto edge devices, browsers, and low-cost servers!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "knowledge distillation",
+      "student teacher",
+      "compact ai"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "efficiency",
+      "deployment",
+      "deep learning"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0062",
+    "question": "What is **LoRA (Low-Rank Adaptation)** fine-tuning?",
+    "answer": "Freezing all giant original model weights and injecting tiny lightweight side-adapter matrices (`<1%` extra params!)—letting labs specialize huge LLMs to chemistry or medicine on a single consumer GPU cleanly!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "lora",
+      "parameter efficient fine tuning",
+      "adapter"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "LLM",
+      "fine tuning",
+      "GPU"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0063",
+    "question": "What are **AI agents** compared to single-turn chatbots?",
+    "answer": "A standard chatbot replies once per message. An **agent** operates inside a controlled loop: *plan → call tools → observe real results → inspect/fix errors → decide next step* until finishing multi-step workflows (requiring strict guardrails & human approvals!).",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "ai agents",
+      "tool loop",
+      "planning"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "guardrails",
+      "automation",
+      "LLM"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0064",
+    "question": "Why shouldn't students paste passwords, private keys, or sensitive medical/personal IDs into external AI chats?",
+    "answer": "Prompts sent to third-party services may be logged for abuse checks, security review, or training depending on terms. Always keep API keys server-side and strip personal identifiers before analyzing datasets!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "ai privacy safety",
+      "no secrets",
+      "pii"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "security",
+      "API keys",
+      "ethics"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0065",
+    "question": "What is **sycophancy** in AI chatbots?",
+    "answer": "Tendency of overly eager RLHF-trained models to agree politely with *user mistakes or wrong physics guesses* just to sound agreeable! Good scientific AI systems politely correct misconceptions backed by verified evidence instead of flattering falsehoods.",
+    "category": "Artificial Intelligence",
+    "subcategory": "Generative AI & LLMs",
+    "keywords": [
+      "ai sycophancy",
+      "agreeing with errors",
+      "honesty"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "RLHF",
+      "critical thinking",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0066",
+    "question": "What is the difference between image *classification*, *object detection*, and *segmentation*?",
+    "answer": "*Classification*: one whole-image label (`'solar flare'`). *Detection*: draws **bounding boxes** locating multiple items (`car, crater, pedestrian`). *Segmentation*: paints **every exact pixel** outlining precise shapes (mapping deforested Amazon polygons!).",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "classification detection segmentation",
+      "bounding box",
+      "mask"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "computer vision",
+      "satellite",
+      "CNN"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0067",
+    "question": "How do digital computers actually 'see' a color photograph?",
+    "answer": "As a giant 3D grid of numbers! Each pixel holds three integer intensities (**Red, Green, Blue**, `0–255`), so a crisp 1080p photo is a matrix of `1920 × 1080 × 3 ≈ 6.2 million` numbers fed into vision math!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "rgb pixel matrix",
+      "computer vision",
+      "numbers"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "images",
+      "arrays",
+      "CNN"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0068",
+    "question": "What is **Optical Character Recognition (OCR)**?",
+    "answer": "Converting scanned printed/handwritten page pixels (old star logs, lab receipts, math notes) into editable searchable computer text using CNNs and Vision-Language Transformers!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "ocr",
+      "image to text",
+      "digitization"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "computer vision",
+      "documents",
+      "NLP"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0069",
+    "question": "What is **data augmentation** in computer vision training?",
+    "answer": "Artificially multiplying finite labeled images by randomly flipping, slightly rotating, cropping, or tweaking brightness—teaching models invariant shapes so they stop memorizing background lighting!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "data augmentation",
+      "flip rotate crop",
+      "vision"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "overfitting",
+      "CNN",
+      "training"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0070",
+    "question": "What is **YOLO** ('You Only Look Once')?",
+    "answer": "A famously fast single-pass real-time object detector predicting bounding boxes and class labels simultaneously at 30–100+ FPS—ideal for drones, robotics, traffic safety, and live webcam tracking!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "yolo",
+      "real time detection",
+      "fps"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "object detection",
+      "computer vision",
+      "robotics"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0071",
+    "question": "How does **hand-gesture tracking** (like in COSMOS Cosmic Universe!) work directly in your browser?",
+    "answer": "Lightweight neural pipelines (e.g., MediaPipe Hands) first detect palm boxes in webcam frames, then regress **21 3D hand-joint landmark coordinates** (`wrist, knuckles, fingertips`) smoothly at 30+ FPS—powering gesture pinches, swipes, and universe sculpting with zero server video upload!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "hand gesture tracking",
+      "21 landmarks",
+      "mediapipe"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Cosmic Universe",
+      "computer vision",
+      "privacy"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0072",
+    "question": "What are **adversarial examples** revealing vision AI fragility?",
+    "answer": "Adding tiny carefully crafted pixel noise *invisible to human eyes* can trick a confident image classifier into mistaking a panda for a gibbon—proving deep neural vision differs fundamentally from robust human understanding!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "adversarial examples",
+      "fragility",
+      "vision ai"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "security",
+      "robustness",
+      "computer vision"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0073",
+    "question": "How do satellites pair computer vision with SAR imagery?",
+    "answer": "Deep-learning vision detectors scan cloud-penetrating radar tiles automatically to spot illegal fishing ships, oil slicks, flood boundaries, and wildfire scars within minutes of overpass!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "satellite vision sar",
+      "oil spill flood",
+      "earth observation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "remote sensing",
+      "AI",
+      "climate"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0074",
+    "question": "What is **edge detection** (Sobel / Canny filters) in classic image processing?",
+    "answer": "Sliding simple subtraction kernels (`[−1, 0, +1]`) spotlights sharp brightness jumps separating object outlines from smooth backgrounds—still essential before neural nets even existed!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "edge detection",
+      "sobel canny",
+      "image filter"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "computer vision",
+      "convolution",
+      "pixels"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0075",
+    "question": "What is **pose estimation** in AI?",
+    "answer": "Pinpointing human skeleton joint coordinates (`shoulders, elbows, hips, knees`) across video frames—used in sports biomechanics, physical therapy, sign-language translation, and interactive science installations!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "pose estimation",
+      "skeleton keypoints",
+      "vision"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "tracking",
+      "biomechanics",
+      "AI"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0076",
+    "question": "What is **LiDAR** and why do self-driving cars and Mars rovers combine it with cameras?",
+    "answer": "LiDAR fires rapid invisible laser pulses timing round-trip echoes to map crisp millimeter **3D point-cloud depth** day or night—complementing rich 2D color camera textures!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "lidar point cloud",
+      "3d depth",
+      "autonomous"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "cameras",
+      "robotics",
+      "mapping"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0077",
+    "question": "What is **depth estimation** from a single flat 2D photograph?",
+    "answer": "AI trained on stereo/LiDAR pairs learns subtle perspective cues—vanishing lines, shadows, occlusion overlaps, relative object sizes—predicting convincing depth maps even from one single camera!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Computer Vision",
+    "keywords": [
+      "monocular depth",
+      "3d cues",
+      "computer vision"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "stereo",
+      "robotics",
+      "AI"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0078",
+    "question": "What are the three core pillars of an autonomous robot ('Sense–Plan–Act')?",
+    "answer": "(1) **Sense**: cameras, LiDAR, IMUs, force sensors read surroundings. (2) **Plan**: localization (SLAM), pathfinding, AI task decisions avoid obstacles. (3) **Act**: motors, grippers, thrusters execute precise motion inside continuous feedback loops!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Robotics",
+    "keywords": [
+      "sense plan act",
+      "robotics loop",
+      "sensors actuators"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "autonomy",
+      "SLAM",
+      "control"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0079",
+    "question": "What is **SLAM** (Simultaneous Localization and Mapping) in robotics?",
+    "answer": "Solving a chicken-and-egg puzzle in real time: building an accurate map of an **unknown room or Martian crater** *while simultaneously pinpointing where the robot itself stands* inside that map!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Robotics",
+    "keywords": [
+      "slam",
+      "localization mapping",
+      "robotics"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "rovers",
+      "autonomous",
+      "LiDAR"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0080",
+    "question": "What is a **PID controller** used across rockets, drones, and thermostats?",
+    "answer": "A classic mathematical feedback loop balancing **P**roportional (push harder when far from goal), **I**ntegral (fix stubborn steady drift), and **D**erivative (brake gently to avoid overshooting!)—keeping quadcopters hovering level effortlessly!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Robotics",
+    "keywords": [
+      "pid controller",
+      "feedback loop",
+      "drones"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "control theory",
+      "robotics",
+      "rockets"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0081",
+    "question": "How does NASA's **Perseverance rover** land safely without real-time joystick control from Earth?",
+    "answer": "Radio signals take **4–22 minutes one-way** to Mars! Perseverance runs onboard **Terrain-Relative Navigation** vision AI during parachute descent—comparing live ground photos against orbital maps to dodge cliffs/boulders completely autonomously!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Robotics",
+    "keywords": [
+      "mars autonomous landing",
+      "terrain relative navigation",
+      "delay"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Perseverance",
+      "robotics",
+      "space AI"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0082",
+    "question": "What is **sim-to-real** transfer in robotics training?",
+    "answer": "Training clumsy walking robots on millions of simulated falls inside blazing-fast virtual physics engines (`Isaac/MuJoCo`) with randomized friction & mass (**domain randomization**), then deploying polished policies straight onto real physical hardware!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Robotics",
+    "keywords": [
+      "sim to real",
+      "domain randomization",
+      "robotics"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "reinforcement learning",
+      "simulation",
+      "robots"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0083",
+    "question": "What is **inverse kinematics (IK)** for robotic arms?",
+    "answer": "Forward kinematics computes where the hand lands given joint angles. **Inverse kinematics** solves the harder reverse puzzle: *which shoulder, elbow, and wrist angles place the gripper onto that exact cup coordinate* cleanly?",
+    "category": "Artificial Intelligence",
+    "subcategory": "Robotics",
+    "keywords": [
+      "inverse kinematics",
+      "robot arm",
+      "joint angles"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "geometry",
+      "robotics",
+      "control"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0084",
+    "question": "What is the **Moravec Paradox** in AI and robotics?",
+    "answer": "Surprising discovery: tasks humans find *hard* (calculus, grandmaster chess, legal essays) turned out **easy** for computers, while tasks 2-year-olds do effortlessly (tying shoelaces, walking across rocky rubble, folding laundry) remain **remarkably hard** for robots!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Robotics",
+    "keywords": [
+      "moravec paradox",
+      "easy vs hard robotics",
+      "dexterity"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI limits",
+      "evolution",
+      "motor skills"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0085",
+    "question": "What is **soft robotics**?",
+    "answer": "Instead of rigid steel pistons, soft robots build flexible silicone, fabric, or pneumatic tentacles—conforming safely around delicate deep-sea corals, ripe fruit, or human patients during rehabilitation!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Robotics",
+    "keywords": [
+      "soft robotics",
+      "pneumatic silicone",
+      "delicate"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "biomimicry",
+      "engineering",
+      "robotics"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0086",
+    "question": "How do **cooperative robotic swarms** operate without one central boss?",
+    "answer": "Simple local neighbor rules (stay together, avoid bumps, align heading) let dozens of tiny drones or ocean gliders map vast wildfires, reefs, or planetary caves resiliently—if one unit fails, the swarm keeps going!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Robotics",
+    "keywords": [
+      "swarm robotics",
+      "decentralized",
+      "drones"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "emergent",
+      "mapping",
+      "resilience"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0087",
+    "question": "What is a **cobots** (collaborative robot) vs an isolated factory cage robot?",
+    "answer": "Traditional industrial arms whip violently behind safety fences. **Cobots** embed sensitive torque/force sensors and rounded padding so they immediately pause softly on contact, safely sharing benches beside human workers!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Robotics",
+    "keywords": [
+      "cobot",
+      "collaborative robot",
+      "force sensing"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "safety",
+      "manufacturing",
+      "robotics"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0088",
+    "question": "Why is **sensor fusion** (e.g., Kalman Filter) vital in rockets, phones, and robots?",
+    "answer": "Every sensor lies slightly differently (GPS jumps, accelerometers drift, gyroscopes wander). **Kalman filtering** blends all noisy streams mathematically by confidence weights—delivering rock-steady position and tilt estimates!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Robotics",
+    "keywords": [
+      "sensor fusion",
+      "kalman filter",
+      "imu gps"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "navigation",
+      "robotics",
+      "noise"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0089",
+    "question": "What is **Natural Language Processing (NLP)**?",
+    "answer": "Teaching computers to parse, summarize, translate, search, classify, and converse fluently in messy ambiguous human languages—bridging rigid binary silicon and nuanced human prose!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "nlp",
+      "natural language processing",
+      "linguistics"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "LLM",
+      "search",
+      "translation"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0090",
+    "question": "What is **stemming vs lemmatization** in classic text search engines?",
+    "answer": "*Stemming* trims word endings crudely (`'exploring' → 'explor'`, `'galaxies' → 'galaxi'`). *Lemmatization* uses dictionary grammar to recover the real root word (`'better' → 'good'`, `'mice' → 'mouse'`). Both let COSMOS's offline search match paraphrased questions!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "stemming vs lemmatization",
+      "search engine",
+      "root word"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "NLP",
+      "COSMOS KB",
+      "information retrieval"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0091",
+    "question": "What is **TF-IDF / BM25** ranking in search engines?",
+    "answer": "Scoring keywords by rewarding words appearing **often inside a matching document** (*Term Frequency*) while down-weighting boring words appearing *everywhere* like `'the'`, `'planet'`, or `'what'` (*Inverse Document Frequency*)—powering lightning-fast offline search!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "tf-idf",
+      "bm25",
+      "search ranking"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "inverted index",
+      "NLP",
+      "information retrieval"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0092",
+    "question": "What is **named entity recognition (NER)**?",
+    "answer": "Scanning raw science text automatically to highlight and tag specific structured entities—**organizations** (`NASA, ISRO`), **locations** (`Mauna Loa`), **celestial bodies** (`Europa`), **dates**, and **measurements** (`425 ppm`)!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "ner",
+      "named entity recognition",
+      "tagging"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "NLP",
+      "knowledge graph",
+      "extraction"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0093",
+    "question": "What is **sentiment analysis** and its tricky sarcasm limit?",
+    "answer": "Classifying text tone as positive, negative, or neutral (useful for feedback triage or survey analysis)—still tripped up occasionally by subtle sarcasm, idioms, or mixed emotions (`'Oh brilliant, another cloudy eclipse!'`)!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "sentiment analysis",
+      "sarcasm limit",
+      "tone"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "NLP",
+      "classification",
+      "text"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0094",
+    "question": "What is **automatic speech recognition (ASR)** (like Whisper)?",
+    "answer": "Converting sound-wave microphones into crisp written transcripts by slicing audio frequencies (**spectrograms**) and decoding phonetic token sequences with deep Transformers—handling accents and background noise dramatically better than old rules!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "asr",
+      "speech to text",
+      "spectrogram"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Whisper",
+      "NLP",
+      "audio"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0095",
+    "question": "What is **machine translation** (why neural beat word-for-word lookup)?",
+    "answer": "Word-for-word dictionaries shatter idioms and grammar order. Neural sequence-to-sequence Transformers read *entire sentence meaning* across languages before composing natural fluent target phrasing!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "neural machine translation",
+      "idioms",
+      "nlp"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Transformers",
+      "languages",
+      "AI"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0096",
+    "question": "What is **cosine similarity** for comparing two document vectors?",
+    "answer": "Measuring the angle between two embedding arrows (`cos θ` from `-1` to `+1`): `1.0` means identical direction/topic regardless of whether one text is 10 words or 500 words long; `0.0` means unrelated perpendicular topics!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "cosine similarity",
+      "vector angle",
+      "embeddings"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "semantic search",
+      "RAG",
+      "linear algebra"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0097",
+    "question": "What is **stopwords removal** in search indexing?",
+    "answer": "Skipping ultra-frequent low-signal glue words (`'the', 'is', 'of', 'a', 'and'`) keeps inverted indexes compact and prevents random grammar matches from drowning out real scientific keywords like `'exoplanet'` or `'albedo'`!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "stopwords",
+      "search index",
+      "nlp"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "TF-IDF",
+      "inverted index",
+      "retrieval"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0098",
+    "question": "What is **Damerau–Levenshtein edit distance** for typo-tolerant search?",
+    "answer": "Counting the fewest single-letter fixes—insert, delete, substitute, or **adjacent letter swap** (`'blak' → 'black'`, `'galxy' → 'galaxy'`)—so COSMOS's offline knowledge engine handles student spelling typos gracefully!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "edit distance",
+      "typo tolerance",
+      "levenshtein"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "fuzzy search",
+      "NLP",
+      "COSMOS KB"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0099",
+    "question": "What is **semantic search** vs **exact keyword search**?",
+    "answer": "*Keyword search* matches exact literal words (`'heart attack'` misses `'myocardial infarction'`). *Semantic search* compares meaning vectors or scientific **synonym maps**—linking `'global warming'`, `'climate heating'`, and `'CO₂ forcing'` intelligently!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "semantic vs keyword search",
+      "synonyms",
+      "embeddings"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "RAG",
+      "NLP",
+      "retrieval"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0100",
+    "question": "What is an **inverted index** enabling millisecond search over thousands of Q&A records?",
+    "answer": "Just like a textbook's back index, an inverted index maps every stemmed word directly to the exact list of document IDs containing it—jumping straight to relevant records in **O(1)** lookup instead of scanning every paragraph slowly!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Natural Language Processing",
+    "keywords": [
+      "inverted index",
+      "fast search",
+      "book index"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "information retrieval",
+      "search engine",
+      "CS"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0101",
+    "question": "What is **algorithmic bias** and how does it sneak into seemingly 'objective' math?",
+    "answer": "AI models learn statistical reflections of historical training data. If past hiring records, medical studies, or face datasets under-represented specific genders, skin tones, or regions, models silently **reproduce and scale** those historic blind spots unless actively audited and balanced!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Ethics & Safety",
+    "keywords": [
+      "algorithmic bias",
+      "training data",
+      "fairness"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI ethics",
+      "audit",
+      "NIST"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0102",
+    "question": "What is the **black-box problem** and Explainable AI (XAI)?",
+    "answer": "Deep neural nets adjust millions/billions of opaque weights making it hard to trace *why* a specific cancer scan or credit denial triggered. **XAI** methods (SHAP, LIME, saliency heatmaps) expose which input clues influenced decisions—vital for medicine, science, and justice!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Ethics & Safety",
+    "keywords": [
+      "black box ai",
+      "explainable ai",
+      "xai",
+      "shap"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "trust",
+      "accountability",
+      "medicine"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0103",
+    "question": "What are **deepfakes** and how can viewers verify suspicious media?",
+    "answer": "AI-synthesized audio, photos, or videos mimicking real faces/voices convincingly. Protect yourself with **source provenance**: verify official primary channels, inspect inconsistent lighting/hands/audio timing, cross-check independent news outlets, and look for cryptographic Content Credentials (`C2PA`).",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Ethics & Safety",
+    "keywords": [
+      "deepfakes",
+      "media literacy",
+      "c2pa"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "misinformation",
+      "verification",
+      "AI ethics"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0104",
+    "question": "Why does training frontier AI models raise environmental energy and water concerns?",
+    "answer": "Giant data centers packing tens of thousands of GPUs consume megawatts of electricity and evaporative cooling water. Researchers mitigate footprint via renewable data centers, efficient compact **small models**, quantization, caching, and avoiding wasteful redundant re-runs!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Ethics & Safety",
+    "keywords": [
+      "ai energy footprint",
+      "data centers",
+      "water cooling"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "sustainability",
+      "efficiency",
+      "climate"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0105",
+    "question": "What is **human-in-the-loop (HITL)** design?",
+    "answer": "Keeping qualified humans actively reviewing, overriding, or approving consequential AI recommendations (clinical diagnosis, power-grid control, grading, scientific publication) rather than handing blind unchecked autonomy to statistical software!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Ethics & Safety",
+    "keywords": [
+      "human in the loop",
+      "oversight",
+      "safety"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI ethics",
+      "governance",
+      "NIST"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0106",
+    "question": "What is **prompt injection** security risk in AI applications?",
+    "answer": "Untrusted external text (e.g., hidden instructions inside a webpage or uploaded PDF) trying to hijack an AI assistant into ignoring system rules or leaking secrets. Safe apps isolate system instructions, sanitize tool calls, validate outputs, and enforce server-side auth!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Ethics & Safety",
+    "keywords": [
+      "prompt injection",
+      "ai security",
+      "guardrails"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "cybersecurity",
+      "LLM",
+      "NIST"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0107",
+    "question": "Why must AI copyright, attribution, and academic honesty matter for students?",
+    "answer": "Copying AI essays verbatim undermines learning *and* risks subtle hallucinations/plagiarism. Ethical use means **disclosing assistance**, fact-checking claims against primary sources, asking AI to *quiz or explain* rather than substitute your own thinking!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Ethics & Safety",
+    "keywords": [
+      "academic integrity ai",
+      "attribution",
+      "learning"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "students",
+      "ethics",
+      "verification"
+    ],
+    "source": [
+      {
+        "name": "IES Practice Guides",
+        "url": "https://ies.ed.gov/ncee/wwc/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0108",
+    "question": "What is **automation bias**?",
+    "answer": "Humans over-trusting confident polished computer outputs without double-checking obvious errors—even when their own eyes disagree! Critical thinking stays mandatory beside every dashboard and AI answer.",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Ethics & Safety",
+    "keywords": [
+      "automation bias",
+      "over trust",
+      "critical thinking"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI safety",
+      "aviation",
+      "medicine"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0109",
+    "question": "What is **differential privacy** in training AI on sensitive datasets?",
+    "answer": "Injecting carefully calibrated mathematical noise into aggregated training gradients guarantees individual participants' private records cannot be memorized or extracted back out—while preserving broad statistical scientific utility!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Ethics & Safety",
+    "keywords": [
+      "differential privacy",
+      "memorization",
+      "data protection"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI ethics",
+      "privacy",
+      "healthcare"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0110",
+    "question": "What does the NIST AI Risk Management Framework emphasize (**Govern, Map, Measure, Manage**)?",
+    "answer": "Four continuous safeguards ensuring trustworthy AI: clear **governance/accountability**, **mapping** real-world context & harms, **measuring** accuracy/bias/robustness rigorously, and **managing** incidents with human fallback plans!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Ethics & Safety",
+    "keywords": [
+      "nist ai rmf",
+      "govern map measure manage",
+      "trustworthy ai"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "safety",
+      "governance",
+      "standards"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0111",
+    "question": "How is AI accelerating **weather forecasting** (e.g., GraphCast, Pangu-Weather, GenCast)?",
+    "answer": "Instead of solving partial differential fluid equations slowly for hours on supercomputers, trained GNN/diffusion weather models forecast crisp 10-day global cyclones and heatwaves in **under 1 minute on a single chip**—complementing classic physics ensembles!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Scientific Applications",
+    "keywords": [
+      "ai weather forecast",
+      "graphcast",
+      "gencast"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "meteorology",
+      "supercomputer",
+      "climate"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0112",
+    "question": "How does AI help astronomers discover **exoplanets and gravitational lenses**?",
+    "answer": "Scanning millions of noisy Kepler/TESS light curves and Rubin telescope frames automatically flags faint repeating transit dips, rare microlensing spikes, and curved Einstein rings far faster than human eyes alone—always confirmed afterward by rigorous physics!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Scientific Applications",
+    "keywords": [
+      "ai exoplanet hunting",
+      "transit detection",
+      "astronomy"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "TESS",
+      "Vera Rubin",
+      "science"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0113",
+    "question": "How is AI helping control **nuclear fusion plasmas** inside tokamaks?",
+    "answer": "Superheated 150-million-°C plasma twists unstably in milliseconds. Deep reinforcement learning agents adjust dozens of surrounding magnetic coil voltages thousands of times per second—holding delicate plasma shapes stably far longer than rigid hand-tuned loops!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Scientific Applications",
+    "keywords": [
+      "ai fusion control",
+      "tokamak",
+      "reinforcement learning"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ITER",
+      "plasma",
+      "clean energy"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0114",
+    "question": "How is AI advancing **new battery, catalyst, and solar materials discovery**?",
+    "answer": "Graph neural networks (like GNoME) screen millions of hypothetical crystal structures computationally for stability, conductivity, and non-toxic elements—narrowing lab synthesis campaigns from decades down to months!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Scientific Applications",
+    "keywords": [
+      "ai materials discovery",
+      "gnome",
+      "batteries"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "catalysts",
+      "chemistry",
+      "GNN"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0115",
+    "question": "How does AI classify massive **Earth-observation satellite archives**?",
+    "answer": "Computer vision maps global deforestation scars, mangrove loss, methane super-emitters, urban heat islands, crop health, and glacial calving continuously across petabytes of Landsat/Sentinel/MODIS imagery!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Scientific Applications",
+    "keywords": [
+      "ai earth observation",
+      "methane",
+      "deforestation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Landsat",
+      "climate",
+      "NASA"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0116",
+    "question": "How is AI helping **earthquake early-warning and seismic science**?",
+    "answer": "ML denoising pulls faint early **P-waves** out of noisy city vibrations milliseconds faster and detects millions of tiny micro-tremors along buried faults—sharpening seismic maps (though exact long-range quake timing remains unpredictable!).",
+    "category": "Artificial Intelligence",
+    "subcategory": "Scientific Applications",
+    "keywords": [
+      "ai seismic p-wave",
+      "earthquake detection",
+      "faults"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "geology",
+      "early warning",
+      "limits"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0117",
+    "question": "How is AI used inside **drug discovery and medical imaging**?",
+    "answer": "Vision AI flags early retinal disease, lung nodules, and mammogram anomalies as a supportive second pair of eyes for radiologists, while generative chemistry proposes candidate antibiotic molecules targeting resistant superbugs!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Scientific Applications",
+    "keywords": [
+      "ai drug discovery",
+      "medical imaging",
+      "radiology"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AlphaFold",
+      "healthcare",
+      "antibiotics"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0118",
+    "question": "How is AI applied to **spacecraft autonomy and debris avoidance**?",
+    "answer": "Deep-space probes facing long radio lag use onboard vision for hazard avoidance, smart image compression (sending only cloud-free or volcano-active frames!), and predictive battery/antenna anomaly monitoring!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Scientific Applications",
+    "keywords": [
+      "spacecraft ai autonomy",
+      "smart downlink",
+      "nasa"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "Mars rover",
+      "deep space",
+      "efficiency"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0119",
+    "question": "How did AI sharpen the iconic **Event Horizon Telescope M87* black hole image**?",
+    "answer": "Sparse worldwide radio dishes leave giant sampling gaps. Machine learning algorithms (like PRIMO) trained on physics simulations helped reconstruct cleaner high-resolution ring detail—strictly cross-checked against classical imaging methods so zero fake features slip in!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Scientific Applications",
+    "keywords": [
+      "primo black hole",
+      "event horizon telescope",
+      "m87"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "radio astronomy",
+      "interferometry",
+      "AI"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0120",
+    "question": "Why should scientists NEVER trust an AI weather or physics model blindly without *out-of-distribution* tests?",
+    "answer": "Pure data-driven models excel matching patterns seen in past decades—yet unprecedented extreme warming or rare Carrington superstorms step **outside training history**! Hybrid physics + AI guardrails protect validity.",
+    "category": "Artificial Intelligence",
+    "subcategory": "Scientific Applications",
+    "keywords": [
+      "out of distribution",
+      "physics guardrail",
+      "climate extremes"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "scientific AI",
+      "uncertainty",
+      "validation"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0121",
+    "question": "What are the biggest fundamental limitations of today's Large Language Models?",
+    "answer": "No true physical sensory grounding, **hallucinations**, fragile multi-step arithmetic without tools, susceptibility to prompt bias/sycophancy, static knowledge cutoff unless paired with RAG/APIs, and lack of verified self-awareness or genuine causal intuition!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Limitations",
+    "keywords": [
+      "llm limitations",
+      "no grounding",
+      "cutoff"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "hallucination",
+      "RAG",
+      "AI reality"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0122",
+    "question": "What is **knowledge cutoff** in an LLM?",
+    "answer": "The date when pre-training web/book collection froze. Without live tools, RAG search, or external APIs (like NOAA SWPC or NASA NeoWs), an LLM genuinely **cannot know** today's solar flare, latest launch, or this morning's earthquake!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Limitations",
+    "keywords": [
+      "knowledge cutoff",
+      "stale data",
+      "live apis"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "RAG",
+      "COSMOS",
+      "LLM"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0123",
+    "question": "Why is **causal reasoning** harder for AI than statistical correlation?",
+    "answer": "Fitting past pixels/text reveals *what tends to appear together* (`rooster crowing ↔ sunrise`). Knowing *what happens if you silence the rooster* requires structural **causal models** and real-world intervention testing!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Limitations",
+    "keywords": [
+      "causal reasoning ai",
+      "correlation vs intervention",
+      "judea pearl"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "limits",
+      "science",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0124",
+    "question": "What is **model collapse** if future AI trains endlessly on AI-generated junk?",
+    "answer": "Just like photocopying a photocopy blurs ink until grey mush, repeatedly training new models on uncurated synthetic AI text erodes rare nuances, facts, and tail diversity—making **verified human & scientific primary sources** permanently priceless!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Limitations",
+    "keywords": [
+      "model collapse",
+      "synthetic data",
+      "primary sources"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "AI training",
+      "quality",
+      "knowledge"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0125",
+    "question": "What is **catastrophic forgetting** in neural networks?",
+    "answer": "Fine-tuning a trained network intensely on a *brand-new* narrow task overwrites old weight patterns rapidly—causing the model to abruptly forget earlier skills unless mixing replay data or using LoRA/RAG!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Limitations",
+    "keywords": [
+      "catastrophic forgetting",
+      "fine tuning",
+      "continual learning"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "neural networks",
+      "LoRA",
+      "memory"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0126",
+    "question": "Why does AI sometimes fail simple common-sense spatial physics puzzles?",
+    "answer": "Text-only predictors memorize linguistic clichés without running an actual 3D rigid-body physics simulator in their head—requiring multimodal video grounding or external simulation engines (like COSMOS's real physics builder!).",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Limitations",
+    "keywords": [
+      "spatial physics failure",
+      "no world model",
+      "llm"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "grounding",
+      "simulation",
+      "limits"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0127",
+    "question": "What is **data drift / concept drift** after deploying an AI model?",
+    "answer": "The real world changes! Instruments age, economies shift, sensors upgrade, climate baselines warm—steadily degrading a frozen model's accuracy unless monitored continuously and retrained responsibly on fresh validated data.",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Limitations",
+    "keywords": [
+      "data drift",
+      "concept drift",
+      "monitoring"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "MLOps",
+      "maintenance",
+      "accuracy"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0128",
+    "question": "Can an AI replace the human scientific method (hypothesis → real experiment → peer review)?",
+    "answer": "**NO!** AI turbocharges literature scanning, coding, pattern hunting, and simulation—yet nature itself remains the **ultimate referee**. Real telescopes, wet labs, field buoys, ethical judgement, and peer replication stay irreplaceable!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Limitations",
+    "keywords": [
+      "ai vs scientific method",
+      "nature is referee",
+      "experiments"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "science",
+      "humans",
+      "collaboration"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0129",
+    "question": "Why are **benchmark saturation and contamination** tricky when grading AI models?",
+    "answer": "If exact exam questions leak accidentally into web pre-training data, inflated 98% leaderboard scores measure *memorization*, not true reasoning! Independent **private held-out** evaluations reveal honest capability.",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Limitations",
+    "keywords": [
+      "benchmark contamination",
+      "memorization",
+      "evaluation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "leaderboards",
+      "AI testing",
+      "honesty"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0130",
+    "question": "Why does giving an AI model *no internet* NOT stop a local knowledge-base AI like COSMOS?",
+    "answer": "Because COSMOS separates **permanent verified knowledge storage (`2,000+ JSON Q&As` + inverted search index)** from optional online LLM phrasing! Even if every external API vanishes completely, local retrieval stays instantaneous and trustworthy!",
+    "category": "Artificial Intelligence",
+    "subcategory": "AI Limitations",
+    "keywords": [
+      "offline ai architecture",
+      "cosmos knowledge engine",
+      "local search"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "resilience",
+      "zero API",
+      "JSON"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0131",
+    "question": "What is **data cleaning and deduplication** before training a model?",
+    "answer": "Stripping corrupted HTML, spam, exact/near-duplicate paragraphs, bot loops, and toxic glitches before training—remembering **'garbage in, garbage out'**: clean smaller datasets routinely outperform huge noisy dumps!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Model Training",
+    "keywords": [
+      "garbage in garbage out",
+      "data cleaning",
+      "deduplication"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "pretraining",
+      "quality",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0132",
+    "question": "What is a **scaling law** in modern deep learning (Chinchilla law)?",
+    "answer": "Across orders of magnitude, model loss improves predictably as **compute, parameter count, and clean training tokens** scale together—revealing early smaller LLMs were starved of data relative to model size!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Model Training",
+    "keywords": [
+      "scaling laws",
+      "chinchilla",
+      "compute tokens"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "deep learning",
+      "training",
+      "research"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0133",
+    "question": "What is **pre-training vs instruction fine-tuning**?",
+    "answer": "*Pre-training* consumes trillions of raw unlabeled web/book tokens teaching language & broad world facts. *Fine-tuning* trains on tiny curated Q&A dialogues teaching the model to follow instructions cleanly and politely!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Model Training",
+    "keywords": [
+      "pretraining vs fine tuning",
+      "stages",
+      "llm"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "RLHF",
+      "tokens",
+      "alignment"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0134",
+    "question": "What is **gradient clipping**?",
+    "answer": "Capping unusually gigantic gradient spikes down to a safe ceiling length during backpropagation—stopping a single weird batch from blowing model weights straight into `NaN` chaos!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Model Training",
+    "keywords": [
+      "gradient clipping",
+      "exploding gradient",
+      "stability"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "training",
+      "deep learning",
+      "optimizer"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0135",
+    "question": "What is **early stopping** during training?",
+    "answer": "Monitoring validation error after every epoch: the moment **training loss keeps sinking** while **validation loss starts climbing back up**, stop immediately and rewind to the lowest-error checkpoint before overfitting ruins generalization!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Model Training",
+    "keywords": [
+      "early stopping",
+      "validation checkpoint",
+      "overfitting"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "training",
+      "regularization",
+      "ML"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0136",
+    "question": "What is **synthetic data** generation and its best safe use?",
+    "answer": "Using simulators, physics equations, or vetted models to synthesize extra labeled training scenarios (like rare autonomous-car snowstorms or faint exoplanet transits)—best when **grounded in physics** and audited against real holdout data!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Model Training",
+    "keywords": [
+      "synthetic data",
+      "rare events",
+      "simulation"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "training",
+      "physics",
+      "model collapse"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0137",
+    "question": "What is **weight decay** (L2) in deep-learning optimizers?",
+    "answer": "Gently multiplying weights by a tiny shrink factor (e.g., `0.9999`) every update step so models prefer clean distributed gentle weights instead of brittle extreme numbers!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Model Training",
+    "keywords": [
+      "weight decay",
+      "l2",
+      "adamw"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "regularization",
+      "generalization",
+      "training"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0138",
+    "question": "What is **mixed-precision training (BF16/FP32)**?",
+    "answer": "Running fast heavy matrix multiplies in compact 16-bit Brain Float (`BF16`) while accumulating delicate tiny weight updates inside accurate 32-bit (`FP32`) master weights—nearly doubling GPU training speed safely!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Model Training",
+    "keywords": [
+      "mixed precision",
+      "bf16 fp32",
+      "gpu speed"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "deep learning",
+      "training",
+      "hardware"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0139",
+    "question": "What is a **confusion of correlation** called **shortcut learning** (clever Hans effect)?",
+    "answer": "A vision AI diagnosing pneumonia accurately *not* from lungs—but by peeking at the **hospital X-ray machine logo** in the corner belonging to sicker ICU wards! Always inspect saliency maps for sneaky shortcuts!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Model Training",
+    "keywords": [
+      "shortcut learning",
+      "clever hans",
+      "saliency map"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "medical AI",
+      "XAI",
+      "validation"
+    ],
+    "source": [
+      {
+        "name": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0140",
+    "question": "What is **hyperparameter grid search vs random search vs Bayesian optimization**?",
+    "answer": "*Grid* tests every rigid combo (slow). *Random* samples flexibly (far better when only 1–2 knobs matter!). *Bayesian* learns intelligently from earlier trials to zoom rapidly onto optimal accuracy!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Model Training",
+    "keywords": [
+      "hyperparameter tuning",
+      "random vs grid",
+      "bayesian"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "ML",
+      "optimization",
+      "validation"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0141",
+    "question": "What is an **algorithm** in computer science and AI?",
+    "answer": "A clear, finite, step-by-step recipe taking defined inputs and producing guaranteed outputs (sorting numbers, Dijkstra shortest path, binary search, gradient descent)—distinct from *learned* weights inside neural models!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Data & Algorithms",
+    "keywords": [
+      "algorithm definition",
+      "step by step",
+      "recipe"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "CS",
+      "data structures",
+      "AI"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0142",
+    "question": "How does **binary search (`O(log n)`)** find one item in 1,000,000 sorted rows in only **20 steps**?",
+    "answer": "Instead of checking row 1, 2, 3… sequentially, check the exact **middle**—discarding half the remaining list every single guess (`2²⁰ > 1,000,000`)! Same power behind textbook lookup and database B-trees!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Data & Algorithms",
+    "keywords": [
+      "binary search",
+      "o(log n)",
+      "20 steps"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "algorithms",
+      "sorted",
+      "CS"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0143",
+    "question": "What is a **hash map (dictionary)** and why is it indispensable in search engines?",
+    "answer": "Passing a key word through a fast deterministic **hash function** computes its exact memory slot immediately in **`O(1)` constant time**—letting COSMOS look up exact Q&A questions or stemmed token postings instantly!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Data & Algorithms",
+    "keywords": [
+      "hash map",
+      "dictionary",
+      "o(1) lookup"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "data structures",
+      "inverted index",
+      "CS"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0144",
+    "question": "What is **recursion** in programming algorithms?",
+    "answer": "A function solving a big problem by calling a smaller copy of **itself** toward a clear stopping **base case** (factorial `n!`, traversing tree directories, quicksort/mergesort)—always guard the base case to avoid infinite stack overflow!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Data & Algorithms",
+    "keywords": [
+      "recursion",
+      "base case",
+      "stack overflow"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "algorithms",
+      "trees",
+      "CS"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0145",
+    "question": "What is **dynamic programming (memoization)**?",
+    "answer": "Remembering (`caching`) answers to repeated subproblems inside a table so you never recompute identical work millions of times—turning hopelessly slow exponential solvers into blazing polynomial speed!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Data & Algorithms",
+    "keywords": [
+      "dynamic programming",
+      "memoization",
+      "caching"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "algorithms",
+      "optimization",
+      "CS"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0146",
+    "question": "What is the difference between a **stack (LIFO)** and a **queue (FIFO)**?",
+    "answer": "*Stack* (**Last In, First Out**—stack of plates: browser Back button, Undo!). *Queue* (**First In, First Out**—ticket line: print jobs, BFS network exploration, API request queues!).",
+    "category": "Artificial Intelligence",
+    "subcategory": "Data & Algorithms",
+    "keywords": [
+      "stack vs queue",
+      "lifo fifo",
+      "data structures"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "algorithms",
+      "CS",
+      "Undo"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0147",
+    "question": "What is **Dijkstra's algorithm** for shortest paths?",
+    "answer": "Finding the lowest-cost route across weighted road or network graphs (GPS navigation, internet routing!) by greedily expanding the closest unvisited node step by step—guaranteed optimal when all edge weights are nonnegative!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Data & Algorithms",
+    "keywords": [
+      "dijkstra algorithm",
+      "shortest path",
+      "gps"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "graphs",
+      "algorithms",
+      "CS"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0148",
+    "question": "What is the **difference between breadth-first (BFS) and depth-first (DFS) search**?",
+    "answer": "*BFS* explores ripple-by-ripple outward using a **queue** (guaranteed fewest-hop shortest path!). *DFS* plunges all the way down one branch before backtracking using a **stack/recursion** (great for mazes and cycle checks!).",
+    "category": "Artificial Intelligence",
+    "subcategory": "Data & Algorithms",
+    "keywords": [
+      "bfs vs dfs",
+      "graph traversal",
+      "queue stack"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "algorithms",
+      "trees",
+      "CS"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0149",
+    "question": "What is **caching** and why does COSMOS cache its inverted search index in memory?",
+    "answer": "Storing precomputed expensive structures (tokenized inverted index + IDF weights) in RAM once on startup turns every subsequent student search into sub-millisecond reads instead of re-reading 2,000+ records off disk every click!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Data & Algorithms",
+    "keywords": [
+      "caching",
+      "in-memory index",
+      "latency"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "performance",
+      "COSMOS KB",
+      "engineering"
+    ],
+    "source": [
+      {
+        "name": "Stanford AI Index",
+        "url": "https://aiindex.stanford.edu/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "COSMOS-AI-0150",
+    "question": "What is a **circuit breaker** pattern in resilient AI/API engineering?",
+    "answer": "If an external service (like Gemini API) fails with an **invalid API key** or repeated outages, a circuit breaker **trips open** immediately—stopping wasteful retry storms and switching smoothly onto the reliable offline knowledge base until fixed!",
+    "category": "Artificial Intelligence",
+    "subcategory": "Data & Algorithms",
+    "keywords": [
+      "circuit breaker",
+      "invalid key",
+      "resilience"
+    ],
+    "difficulty": "beginner",
+    "audience": [
+      "student",
+      "general",
+      "enthusiast"
+    ],
+    "relatedConcepts": [
+      "fault tolerance",
+      "offline fallback",
+      "COSMOS"
+    ],
+    "source": [
+      {
+        "name": "NASA AI/ML",
+        "url": "https://science.nasa.gov/"
+      }
+    ],
+    "verified": true,
+    "updatedAt": "2026-12-20"
+  }
+]
